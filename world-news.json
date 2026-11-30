@@ -1,50 +1,50 @@
 {
   "paper_name": "Field Notes",
-  "fetched_at": "2026-11-27T08:00:00+08:00",
-  "notes": "Friday 27 Nov 2026 world issue (Taipei ~08:00). Window: Wed 25 – Thu 26 Nov (US/Europe, Thanksgiving). Economy: US Q3 GDP revised up to 4.3%, Trump demands probe; Hernández de Cos to lead ECB; South Korea hikes rates; Norse Atlantic grounds flights. Tech: Nvidia chip sellers bar Chinese renters; S&P warns of Nvidia downgrade; Musk pledges SpaceX shares to US children; judge blocks FCC review of ABC licenses. Politics: Zelensky tells BBC US not pushing Russia hard enough; two Italians killed in Kuwait strike; Kim vows more nukes; Myanmar rejects parts of ICJ ruling. Literature (US): Woodward's Secrets; Lit Hub thankful list; Debs biography American Socialist; Capote's A Christmas Memory. Society: $40 HIV shot reaches Africa; Congo Ebola tops 12,000 cases; Iranian women protesters on death row; judge upholds Mamdani rent freeze.",
+  "fetched_at": "2026-11-30T08:00:00+08:00",
+  "notes": "Monday 30 Nov 2026 world issue (Taipei ~08:00). Window: Fri 27 – Sun 29 Nov (US/Europe weekend after Thanksgiving). Economy: United Fidelity Bank seized; OPEC+ fails to agree 2027 plans; IEA warns of higher energy prices; Trump-backed WLFI token crashes. Tech: Congress to question Jensen Huang about Alice Huang; OpenAI counter-sues Apple; SpaceX denies Iran Starlink report; College Board hack. Politics: Spain's right wins majority; Duterte ICC trial begins; Zelensky presses US on Putin; Switzerland eases arms exports. Literature (US): Horizontal Crocodile; Sarah Wynn-Williams on Meta gag order; November's best-reviewed fiction; relational intelligence essay. Society: Myanmar airstrikes on wedding; 2,000 migrants reach Crete; Nigerian child brides make films; US menopause hormone surge.",
   "stories": [
     {
       "id": "wd-fin-1",
       "section": "world",
       "category": "economy",
-      "headline": "US economy grew faster than first thought; Trump calls the fix a 'record setting error' and wants a probe",
-      "dek": "New numbers say the US economy grew at a 4.3% yearly pace in the summer, not 3.4%. Trump says the first number was 'fake' and hurt his party in the midterms. He gave no evidence.",
-      "caveman": "GDP is the total value of everything a country makes and sells. The US government first guesses it fast, using partial data, then fixes the number as more data comes in. On Wednesday, the Commerce Department said the economy grew at a 4.3% yearly rate in July–September, up from its first guess of 3.4%. On Thanksgiving, President Trump posted that this was a 'RECORD SETTING ERROR' that should be 'immediately investigated', suggesting the lower first number came out just before the November midterm elections, which Democrats won big. CNBC checked: the 0.9-point change is the biggest since 2020, but it is tied for only 16th largest since 1990, and the first number was already better than experts expected. The White House says the strong growth shows Trump's policies work.",
-      "why_it_matters": "Government statistics only work if people trust them. Attacking them without proof can make it harder for everyone, from businesses to voters, to know what is really happening.",
-      "camps": "Trump and his supporters say the early number was too low at a politically sensitive moment. Economists say revisions are normal and happen to every president; the original release was already strong. Some Wall Street voices add that a hot economy plus high inflation means the Fed is very likely to raise interest rates again in December.",
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html",
-      "published": "2026-11-26",
+      "headline": "US regulators shut down United Fidelity Bank, the biggest American bank failure since 2024",
+      "dek": "The Indiana-based lender had about $5.9 billion in assets. Another bank, First Citizens, takes over all deposits, so customers keep their money.",
+      "caveman": "A bank 'fails' when regulators decide it no longer has enough safe money to pay back the people who put money in it. On Friday, the US Office of the Comptroller of the Currency said United Fidelity Bank, based in Evansville, Indiana, was in 'unsafe or unsound condition' and closed it. It had 22 branches in Indiana, Illinois, Florida, Colorado and the US Virgin Islands. The FDIC, the government insurer for bank deposits, arranged for First Citizens Bank of North Carolina to take over all of its deposits and assets. The branches reopen under the First Citizens name by Monday, and accounts move over automatically. Deposits are insured up to $250,000 per person per bank. It is the seventh US bank failure of 2026 and the largest since Republic First in 2024. The FDIC expects the failure to cost its insurance fund about $1.83 billion. The exact cause has not yet been explained.",
+      "why_it_matters": "Bank failures can make people nervous about where they keep their savings. Deposit insurance is the reason most customers here lose nothing.",
+      "camps": "Regulators and First Citizens stress that customers are protected and nothing changes for now. Critics of looser bank rules say several failures in one year show supervisors should look harder at mid-sized lenders. Others note that the insurance fund is paid for by banks, not taxpayers directly.",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/us-news/2026/nov/29/united-fidelity-bank-seized",
+      "published": "2026-11-29",
       "image": "images/wd-fin-1.jpg",
-      "image_alt": "President Trump speaks at the White House turkey pardon on Nov. 24",
-      "image_credit": "Photo: Aaron Schwartz / Bloomberg / Getty Images (via CNBC)",
+      "image_alt": "A \"Closed\" sign",
+      "image_credit": "Photo: Dado Ruvić / Reuters (via The Guardian)",
       "terms": [
         {
-          "term": "GDP",
-          "explain": "Gross domestic product: the total value of goods and services a country produces. The main way to measure if an economy is growing.",
+          "term": "bank failure",
+          "explain": "When regulators close a bank because it cannot safely pay back depositors.",
           "aliases": [
-            "gross domestic product"
+            "failed bank",
+            "seized"
           ]
         },
         {
-          "term": "revision",
-          "explain": "A correction to an official number after more data arrives.",
+          "term": "FDIC",
+          "explain": "Federal Deposit Insurance Corporation: the US agency that insures bank deposits and handles failed banks.",
           "aliases": [
-            "revised",
-            "advance estimate"
+            "Federal Deposit Insurance Corp"
           ]
         },
         {
-          "term": "annualized rate",
-          "explain": "Growth in one quarter, stretched out to show what it would be over a full year.",
+          "term": "deposit insurance",
+          "explain": "A government promise to pay back your bank savings, up to a limit, if the bank fails.",
+          "aliases": [
+            "insured"
+          ]
+        },
+        {
+          "term": "assets",
+          "explain": "Everything a company owns that has value, like loans and investments.",
           "aliases": []
-        },
-        {
-          "term": "midterms",
-          "explain": "US elections held halfway through a president's four-year term, for Congress and many state offices.",
-          "aliases": [
-            "midterm elections"
-          ]
         }
       ]
     },
@@ -52,40 +52,42 @@
       "id": "wd-fin-2",
       "section": "world",
       "category": "economy",
-      "headline": "Spain's Pablo Hernández de Cos will be the next head of the European Central Bank",
-      "dek": "He will replace Christine Lagarde and be the first Spaniard to run the bank that sets interest rates for the countries using the euro.",
-      "caveman": "The European Central Bank (ECB) is like the Federal Reserve for the euro. It decides interest rates for the countries that use the euro, from Germany to Spain. On Thursday, EU governments agreed that Pablo Hernández de Cos, a former governor of Spain's central bank, will take over from Christine Lagarde. He beat Klaas Knot, the former Dutch central bank chief. It was a package deal: France's Laurence Boone and Germany's Markus Brunnermeier will also join the ECB's top board. France and Germany both backed Hernández de Cos, who is expected to keep the bank on its current path. EU leaders will make it official in December. Spain's prime minister Pedro Sánchez, who faces an election this weekend he is expected to lose, called it proof Spain is 'leading in Europe as never before'.",
-      "why_it_matters": "The ECB's choices change mortgage rates, savings and jobs for about 350 million people, and they ripple into world markets, including Asia.",
-      "camps": "Supporters say he is an experienced, steady pick who will not shake markets. Critics of these deals say top EU jobs are traded between big countries behind closed doors, rather than chosen in an open contest.",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/business/2026/nov/26/spain-pablo-hernandez-de-cos-next-ecb-president",
-      "published": "2026-11-26",
+      "headline": "OPEC+ oil group fails to agree on 2027 plans as Iraq digs in and the Iran war strains the alliance",
+      "dek": "Members kept current output targets for early 2027 but could not settle a review of how much oil each country can pump.",
+      "caveman": "OPEC+ is a club of oil-producing countries, including Saudi Arabia and Russia, that agree on how much oil each member pumps. Pumping less pushes prices up; pumping more pushes them down. At Sunday's meeting the group planned to use its first-ever review of each member's production capacity to set quotas for 2027. But Iraq challenged the review's findings and has warned it might leave if its quota is not raised. In the end, current targets stay in place for the first three months of 2027, and the statement did not list next year's quotas, which is unusual. Decisions were pushed to June 2027 or earlier. CNBC says the war with Iran and pressure from Washington are deepening splits, and the United Arab Emirates already left OPEC+ in May.",
+      "why_it_matters": "Oil prices affect what everyone pays for fuel, transport, heating and many goods. A divided OPEC+ makes future prices harder to predict.",
+      "camps": "Some members want quotas to reflect how much they can really produce, which favours fast-growing producers like Iraq. Others fear a free-for-all would crash prices. The US, a big rival producer, benefits when the group is split.",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/11/29/opec-oil-output-iran-war.html",
+      "published": "2026-11-29",
       "image": "images/wd-fin-2.jpg",
-      "image_alt": "Pablo Hernández de Cos",
-      "image_credit": "Photograph: Rodrigo Jimenez / EPA (via The Guardian)",
+      "image_alt": "A worker beside oil pipelines at Saudi Aramco's Ras Tanura facility",
+      "image_credit": "Photo: Getty Images (via CNBC)",
       "terms": [
         {
-          "term": "European Central Bank",
-          "explain": "The central bank for the eurozone; it sets interest rates for countries using the euro.",
+          "term": "OPEC+",
+          "explain": "The Organization of the Petroleum Exporting Countries plus allies such as Russia, who coordinate oil output.",
           "aliases": [
-            "ECB"
+            "OPEC"
           ]
         },
         {
-          "term": "central bank",
-          "explain": "A public bank that controls a country's money supply and interest rates.",
-          "aliases": []
-        },
-        {
-          "term": "eurozone",
-          "explain": "The group of EU countries that use the euro as their money.",
+          "term": "quota",
+          "explain": "The maximum amount of oil each member agrees to produce.",
           "aliases": [
-            "euro"
+            "output target"
           ]
         },
         {
-          "term": "executive board",
-          "explain": "The small top team that runs the ECB day to day.",
+          "term": "production capacity",
+          "explain": "How much oil a country is physically able to pump.",
+          "aliases": [
+            "capacity"
+          ]
+        },
+        {
+          "term": "barrel",
+          "explain": "The standard unit for oil, about 159 litres.",
           "aliases": []
         }
       ]
@@ -94,42 +96,43 @@
       "id": "wd-fin-3",
       "section": "world",
       "category": "economy",
-      "headline": "South Korea raises interest rates to a two-year high as its chip-powered economy booms",
-      "dek": "The Bank of Korea lifted its main rate to 3.25% and now expects growth of 3.9% this year and 4.1% next year.",
-      "caveman": "When an economy grows fast, prices can rise too fast. A central bank fights that by raising interest rates, which makes borrowing more expensive and cools spending. On Thursday, South Korea's central bank raised its key rate by 0.25 percentage points to 3.25%, the highest in two years. Inflation was 2.8% in October, above the 2% goal, and the bank expects it to stay high for a while. The big reason the economy is strong: computer chips. South Korea makes much of the world's memory chips used in AI. The bank raised its growth forecast to 3.9% for 2026 and 4.1% for 2027, and its governor said chipmakers' profits could reach 700 trillion won. He hinted that more rate rises may come.",
-      "why_it_matters": "South Korea and Taiwan both ride the AI chip boom. What happens there is a preview of the choices Taiwan's central bank faces: strong growth, but rising prices.",
-      "camps": "Supporters say acting early stops inflation from getting stuck. Others worry higher rates hurt households with big mortgages and small businesses that are not part of the chip boom, which can widen the gap between winners and losers.",
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/11/26/bok-rate-decision-korea-gdp-inflation.html",
-      "published": "2026-11-26",
+      "headline": "Energy chief warns Europe's bills could climb 'even higher' if this winter is harsh",
+      "dek": "The head of the International Energy Agency says the world's energy system will not go back to how it was before the Iran war.",
+      "caveman": "Fatih Birol leads the International Energy Agency (IEA), which advises rich countries on energy. On BBC's Sunday with Laura Kuenssberg, he said prices for oil, gas and fertiliser have all risen a lot since the Iran war began in February, and a cold European winter could push them 'even higher'. He called the conflict 'the largest energy security threat in history'. 'The vase is broken,' he said: even if the war ends, he sees no 'credible pathway' back to the old system. In the UK, household energy bills are already set to jump about 26% in January 2027 because of the gas price surge.",
+      "why_it_matters": "Energy prices feed into almost everything, from heating and food to transport. Poorer households spend a bigger share of their money on energy, so they get hit hardest.",
+      "camps": "Birol and many climate groups argue the shock shows why countries should speed up clean, home-grown energy. Others push for more domestic oil and gas drilling to protect supply. Governments are split on how much to help households with bills.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo",
+      "published": "2026-11-29",
       "image": "images/wd-fin-3.jpg",
-      "image_alt": "Sign at the Bank of Korea in Seoul",
-      "image_credit": "Photo: Kim Jae-Hwan / LightRocket / Getty Images (via CNBC)",
+      "image_alt": "Fatih Birol, head of the International Energy Agency, speaking to the BBC",
+      "image_credit": "Image: BBC",
       "terms": [
         {
-          "term": "interest rate",
-          "explain": "The price of borrowing money. Higher rates make loans more expensive.",
+          "term": "IEA",
+          "explain": "International Energy Agency: a body that tracks energy markets and advises member countries.",
           "aliases": [
-            "benchmark rate",
-            "rate hike"
+            "International Energy Agency"
           ]
         },
         {
-          "term": "inflation",
-          "explain": "When prices in general go up over time.",
+          "term": "energy security",
+          "explain": "Having enough affordable energy without dangerous supply shocks.",
           "aliases": []
         },
         {
-          "term": "basis points",
-          "explain": "One hundredth of one percent. 25 basis points = 0.25%.",
+          "term": "wholesale price",
+          "explain": "The price energy companies pay in bulk, before it reaches your bill.",
           "aliases": [
-            "basis point"
+            "wholesale"
           ]
         },
         {
-          "term": "forecast",
-          "explain": "An official guess about the future.",
-          "aliases": []
+          "term": "price cap",
+          "explain": "In the UK, a government-set limit on what suppliers can charge households per unit of energy.",
+          "aliases": [
+            "energy cap"
+          ]
         }
       ]
     },
@@ -137,43 +140,45 @@
       "id": "wd-fin-4",
       "section": "world",
       "category": "economy",
-      "headline": "Budget airline Norse Atlantic grounds all flights and may go bankrupt",
-      "dek": "The Norwegian low-cost long-haul airline says it will file for bankruptcy if it cannot find quick funding. High fuel prices from the Iran war hit it hard.",
-      "caveman": "Norse Atlantic flew big Boeing 787 planes on long trips, like London to Orlando, Cape Town and Bangkok, at low prices. On Wednesday it suspended every flight. It says it is talking to investors about a takeover, but if it cannot get short-term money quickly, its board plans to file for bankruptcy. A big problem: fuel. Many airlines 'hedge', meaning they lock in fuel prices in advance. Norse did not, so when the war involving Iran made fuel prices roughly double at one point, it was fully exposed. It lost $94.6m in the first half of the year. Passengers are stuck: one traveller in South Africa now faces an expensive ticket home. Consumer group Which? says not to cancel bookings yet, because that can cancel your right to a refund. Pakistan International Airlines, which rented Norse planes, also had to cancel UK flights.",
-      "why_it_matters": "Cheap long-haul flights are popular, but this shows how fragile the model is when costs jump. Travellers can be left stranded overnight.",
-      "camps": "Some say low-cost long-haul airlines are simply a bad business that keeps failing (like Spirit Airlines in May). Others argue the real cause is the fuel shock from war, and that passengers need stronger legal protection when airlines collapse.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c9kgmd0ldy0lo",
-      "published": "2026-11-26",
+      "headline": "Trump-family crypto token WLFI loses more than half its value in a day; World Liberty blames Binance",
+      "dek": "The token fell from about 3.7 cents to 1.6 cents. Binance says it is reviewing what happened.",
+      "caveman": "World Liberty Financial is a cryptocurrency company backed by President Trump and his family. It sells a 'governance token' called WLFI. On Saturday, WLFI dropped more than 50%, from about $0.037 to about $0.016. In September 2025 it traded above $0.30. World Liberty said Binance, a big crypto exchange, automatically closed out 'perpetual futures' bets linked to the token, which set off the crash. Binance said it was reviewing the trading data. Binance's founder, Changpeng Zhao, was pardoned by Trump in October 2025 after pleading guilty to money-laundering-related charges. A lawsuit filed last month accuses Trump and World Liberty of 'corruptly profiting' from more than $2 billion in crypto deals; World Liberty calls the claims meritless and the White House says there are no conflicts of interest.",
+      "why_it_matters": "When a sitting president's family runs a crypto business, people worry about mixing public power and private profit. Ordinary buyers of such tokens can lose money fast.",
+      "camps": "Supporters say World Liberty is a legal business and the crash was caused by an exchange's technical move. Critics, including Democrats who will soon control Congress, see it as a conflict of interest worth investigating. Crypto experts warn that thinly traded tokens can swing wildly.",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
+      "published": "2026-11-28",
       "image": "images/wd-fin-4.jpg",
-      "image_alt": "A Norse Atlantic Airways plane",
-      "image_credit": "Photo: Getty Images (via BBC News)",
+      "image_alt": "World Liberty Financial logo shown on a phone screen",
+      "image_credit": "Photo: Getty Images (via CNBC)",
       "terms": [
         {
-          "term": "bankruptcy",
-          "explain": "A legal process for a company that cannot pay its debts. It may shut down or be sold.",
+          "term": "cryptocurrency",
+          "explain": "Digital money that runs on computer networks instead of banks.",
           "aliases": [
-            "file for bankruptcy"
+            "crypto"
           ]
         },
         {
-          "term": "hedge",
-          "explain": "Locking in a price ahead of time to protect against sudden changes.",
+          "term": "token",
+          "explain": "A digital coin issued by a project; it can be bought and sold.",
           "aliases": [
-            "hedging"
+            "WLFI"
           ]
         },
         {
-          "term": "long-haul",
-          "explain": "Very long flights, usually over 6 hours, often between continents.",
+          "term": "perpetual futures",
+          "explain": "Bets on a coin's future price that never expire; they can be closed suddenly if prices swing.",
           "aliases": [
-            "low-cost long-haul"
+            "perps"
           ]
         },
         {
-          "term": "takeover",
-          "explain": "When one company or investor buys control of another.",
-          "aliases": []
+          "term": "pardon",
+          "explain": "When a president cancels the punishment for a federal crime.",
+          "aliases": [
+            "pardoned"
+          ]
         }
       ]
     },
@@ -181,43 +186,45 @@
       "id": "wd-tech-1",
       "section": "world",
       "category": "technology",
-      "headline": "Nvidia chip sellers tell cloud firms: no chips if you rent them to Chinese companies",
-      "dek": "A new US rule that started Nov. 19 closes a loophole that let Chinese firms rent top AI chips in data centers abroad.",
-      "caveman": "US rules already ban selling Nvidia's best AI chips to China. But Chinese companies found a workaround: they rented computing power from data centers in other countries, like in Southeast Asia, that use those chips. On Nov. 16 the Trump administration announced a rule to stop this 'remote access', and it took effect Nov. 19. Now, sources told CNBC, sellers are telling 'neoclouds' (newer companies that rent out AI computing) that they cannot buy Nvidia chips if any of that power will be rented to Chinese firms. Before, Nvidia's own line was no sales to customers renting more than half their chips to Chinese companies. Some sellers are now hunting for new buyers for chips first meant for those deals. Congress is also working on a Remote Access Security Act that would give the government even more power over cloud services.",
-      "why_it_matters": "This decides who gets to build the most powerful AI. Taiwan makes most of these chips, so the rules shape TSMC's and Taiwanese server makers' business too.",
-      "camps": "Supporters say the US must stop China from using American chips for AI and military use, through any back door. Critics say the rules are hard to enforce, hurt US and partner companies' sales, and may push China to build its own chips faster.",
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/11/26/neoclouds-nvidia-china-ai.html",
-      "published": "2026-11-26",
+      "headline": "Congress will ask Nvidia's Jensen Huang what he told Alice Huang, whom US intelligence calls a Chinese asset",
+      "dek": "House intelligence Democrats question him in private Tuesday; the Senate banking committee questions him in public Thursday.",
+      "caveman": "Jensen Huang runs Nvidia, the company that makes the most important chips for artificial intelligence. US intelligence believes Alice Huang (no relation), with whom he allegedly had an affair, was recruited by Chinese spy services; China denies this. Bloomberg has reported that two Chinese firms installed powerful Nvidia Blackwell chips in a Shanghai data centre linked to her, even though the US bans selling top chips to China. On CNN, Jim Himes, the incoming Democratic chair of the House intelligence committee, said lawmakers will ask Huang 'what information did you give her', and whether she pushed him to sell chips to companies passing them to China. Himes said he doubts Alice Huang will return to the US. White House economic adviser Kevin Hassett said that if top chips reached China, controls must be tightened, but added those chips will soon be outdated.",
+      "why_it_matters": "The case mixes national security, the world's most valuable chipmaker and Taiwan's chip supply chain. Its outcome could change who gets to buy AI chips.",
+      "camps": "Republican and Democratic China hawks say Trump's push to restore Huang as CEO ignored security risks. The White House plays down the damage. Huang has not been charged with any crime and is expected to give his side at the hearings.",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang",
+      "published": "2026-11-29",
       "image": "images/wd-tech-1.jpg",
-      "image_alt": "Nvidia logo",
-      "image_credit": "Photo: Getty Images (via CNBC)",
+      "image_alt": "Jensen Huang and Alice Huang at Computex in Taipei in June 2024",
+      "image_credit": "Photo: Ann Wang / Reuters (via The Guardian)",
       "terms": [
         {
+          "term": "intelligence committee",
+          "explain": "A group of lawmakers who oversee the spy agencies and hear secret briefings.",
+          "aliases": [
+            "House intelligence committee"
+          ]
+        },
+        {
+          "term": "asset",
+          "explain": "In spying, a person who secretly gives information to a foreign intelligence service.",
+          "aliases": [
+            "intelligence asset"
+          ]
+        },
+        {
           "term": "export controls",
-          "explain": "Government rules limiting what products can be sold to certain countries.",
+          "explain": "Government rules limiting what can be sold to certain countries.",
           "aliases": [
-            "export control"
+            "chip controls"
           ]
         },
         {
-          "term": "neocloud",
-          "explain": "A newer company that rents out AI computing power, often built on Nvidia chips.",
+          "term": "hearing",
+          "explain": "A formal session where lawmakers question a witness.",
           "aliases": [
-            "neoclouds"
+            "testify"
           ]
-        },
-        {
-          "term": "GPU",
-          "explain": "Graphics processing unit: the type of chip that powers most AI today.",
-          "aliases": [
-            "GPUs"
-          ]
-        },
-        {
-          "term": "loophole",
-          "explain": "A gap in a rule that lets people avoid it legally.",
-          "aliases": []
         }
       ]
     },
@@ -225,44 +232,44 @@
       "id": "wd-tech-2",
       "section": "world",
       "category": "technology",
-      "headline": "S&P warns it may cut Nvidia's credit rating over 'governance' worries after the Huang drama",
-      "dek": "The ratings agency says Jensen Huang's ouster and return exposed weak board oversight and no succession plan.",
-      "caveman": "A credit rating is like a report card on how safe it is to lend a company money. Nvidia has AA, the third-best grade. On Wednesday, S&P Global Ratings put Nvidia on 'CreditWatch negative', meaning it could drop one step, to AA-, within 90 days. Why? Nvidia's CEO Jensen Huang was pushed out and then brought back days later, amid questions about possible export-control violations. S&P said this showed problems with how the company is run: some board members have sat there since 1993, which may make them less independent, and there is no clear plan for who takes over if the boss leaves. S&P calls this 'key man' risk. Moody's, another ratings agency, had already lowered its outlook on Nvidia on Nov. 18.",
-      "why_it_matters": "Nvidia is the world's most important AI chip company and a huge customer for Taiwan's TSMC and suppliers. Trouble at the top can shake markets everywhere.",
-      "camps": "S&P says the company's money is fine, but the people in charge of checking the boss need fixing. Huang's supporters point to decades of huge results, and Huang himself told staff this week that Nvidia doesn't need a succession plan. A one-step cut would be small, but it can raise Nvidia's borrowing costs.",
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/11/26/nvidia-market-governance-risk.html",
-      "published": "2026-11-26",
+      "headline": "OpenAI counter-sues Apple, saying the iPhone maker used an ex-employee to steal its secrets",
+      "dek": "Apple sued OpenAI first in July, claiming former Apple workers took its secrets. Now OpenAI says the theft went the other way.",
+      "caveman": "Trade secrets are private business information, like product plans, that a company keeps hidden from rivals. In July, Apple sued OpenAI, the maker of ChatGPT, and two former Apple workers, claiming a 'pattern of theft'. On Friday, OpenAI hit back with its own claims. It says one employee who joined OpenAI from Apple sent 'dozens of OpenAI documents' about a new device and future hardware plans to his personal phone numbers, and presented OpenAI's plans to senior Apple staff 'at Apple's request'. OpenAI also claims Apple encourages workers to mix work files with personal iCloud accounts, so it can later accuse people who leave of theft. OpenAI is building AI personal devices that it says could 'outcompete Apple' on its own turf. Apple denied the claims, calling them 'a transparent attempt to distract'.",
+      "why_it_matters": "The fight shows how fiercely tech giants are racing to build the next big gadget after the smartphone, and how lawsuits are now part of that race.",
+      "camps": "Apple says OpenAI hired its people to get its know-how. OpenAI says Apple is trying to block a new competitor. Neither side's claims have been tested in court yet; judges will decide.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo",
+      "published": "2026-11-28",
       "image": "images/wd-tech-2.jpg",
-      "image_alt": "Nvidia logo on a phone screen with Jensen Huang in the background",
-      "image_credit": "Photo: VCG / Getty Images (via CNBC)",
+      "image_alt": "Apple and OpenAI logos",
+      "image_credit": "Image: Reuters (via BBC)",
       "terms": [
         {
-          "term": "credit rating",
-          "explain": "A grade showing how likely a borrower is to pay back debt.",
+          "term": "trade secret",
+          "explain": "Valuable private business information that a company protects from rivals.",
           "aliases": [
-            "rating",
-            "AA"
+            "trade secrets"
           ]
         },
         {
-          "term": "governance",
-          "explain": "How a company is run and checked: its board, rules and oversight of bosses.",
+          "term": "counter-sue",
+          "explain": "To file your own lawsuit back against the person or company suing you.",
           "aliases": [
-            "corporate governance"
+            "countersuit",
+            "counterclaim"
           ]
         },
         {
-          "term": "succession plan",
-          "explain": "A plan for who will take over if the leader leaves.",
-          "aliases": [
-            "succession planning"
-          ]
-        },
-        {
-          "term": "key man risk",
-          "explain": "The danger that a company depends too much on one person.",
+          "term": "iCloud",
+          "explain": "Apple's online storage service.",
           "aliases": []
+        },
+        {
+          "term": "hardware",
+          "explain": "Physical devices, as opposed to software or apps.",
+          "aliases": [
+            "device"
+          ]
         }
       ]
     },
@@ -270,42 +277,41 @@
       "id": "wd-tech-3",
       "section": "world",
       "category": "technology",
-      "headline": "Elon Musk pledges two SpaceX shares to every child in America, worth about $18bn in total",
-      "dek": "One share comes from SpaceX and one from Musk himself, going into the government's new 'Trump Accounts' for kids.",
-      "caveman": "'Trump Accounts' are a new US government program that gives every American under 18 an investment account, to help them build wealth from a young age. The White House says almost 70 million have been opened. On Wednesday, SpaceX said it will put one new share into every active account next month, and Musk, the world's richest person, said he will add one of his own when his 'lockup' ends in June. At $127.44 a share, the total is nearly $18bn. Musk is worth around $824bn. Other rich people have done similar things: SpaceX president Gwynne Shotwell gave shares to 2 million children. Rival AI company Anthropic, which went public this month, said it will set aside 5% of its shares (about $54bn) for a 'public good' fund.",
-      "why_it_matters": "Each gift is small per child (about $255), but it tests a new idea: giving every kid a piece of the stock market from birth.",
-      "camps": "Fans say it's a generous way to give ordinary kids a stake in big tech's success. Critics say it also links children's savings to one company's stock price, promotes Musk and a program tied to Trump's name, and is tiny compared with what taxes on billionaires could pay for.",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/technology/2026/nov/26/elon-musk-pledges-to-give-two-spacex-shares-to-every-child-in-the-us",
-      "published": "2026-11-26",
+      "headline": "SpaceX denies Washington Post report that Iran used Starlink against US forces; Trump says 'it's possible'",
+      "dek": "SpaceX demands a retraction. The Pentagon disputes parts of the story but does not deny Iran used the satellite service.",
+      "caveman": "Starlink is Elon Musk's SpaceX satellite internet: small dishes connect to thousands of satellites, so it works almost anywhere. On Saturday the Washington Post, citing four people familiar with the matter, reported that Iran used Starlink to support attacks on US forces, that Musk learned of it in March, and that a classified military report described it. On Sunday SpaceX called the report 'patently false', saying it had no evidence 'either internally or from the Pentagon', and demanded an apology. Pentagon spokesman Sean Parnell said there was no record of such a report reaching the defence secretary's office, but did not address whether Iran used Starlink. Asked about it, President Trump said: 'It's possible that they would, yeah.'",
+      "why_it_matters": "Satellite internet is now a weapon of war. Who can use it, and whether one billionaire's company can control that, matters for every country.",
+      "camps": "SpaceX and Musk's supporters say the Post got it wrong. The newspaper stands by its sources. Democrats, who take control of Congress in January, plan to look harder at Musk's businesses, which also hold big government contracts.",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+      "published": "2026-11-29",
       "image": "images/wd-tech-3.jpg",
-      "image_alt": "Elon Musk",
-      "image_credit": "Photograph: Evelyn Hockstein / Reuters (via The Guardian)",
+      "image_alt": "Starlink logo displayed on a screen",
+      "image_credit": "Photo: Getty Images (via CNBC)",
       "terms": [
         {
-          "term": "share",
-          "explain": "A small piece of ownership in a company.",
-          "aliases": [
-            "shares",
-            "stock"
-          ]
-        },
-        {
-          "term": "Trump Accounts",
-          "explain": "A US government program creating investment accounts for children under 18.",
-          "aliases": [
-            "Trump account"
-          ]
-        },
-        {
-          "term": "lockup",
-          "explain": "A period after a company goes public when insiders are not allowed to sell or move their shares.",
+          "term": "Starlink",
+          "explain": "SpaceX's satellite internet service.",
           "aliases": []
         },
         {
-          "term": "philanthropy",
-          "explain": "Giving money to help others or society.",
+          "term": "retraction",
+          "explain": "When a news outlet officially takes back a story it published.",
+          "aliases": [
+            "retract"
+          ]
+        },
+        {
+          "term": "classified",
+          "explain": "Secret government information that only approved people may see.",
           "aliases": []
+        },
+        {
+          "term": "Pentagon",
+          "explain": "The US Department of Defense (the Trump administration also calls it the Department of War).",
+          "aliases": [
+            "Department of War"
+          ]
         }
       ]
     },
@@ -313,40 +319,41 @@
       "id": "wd-tech-4",
       "section": "world",
       "category": "technology",
-      "headline": "Judge blocks Trump's FCC from rushing a review of ABC's TV licenses, calling it a threat to free speech",
-      "dek": "'This is not a close case,' the judge wrote. The FCC says the ruling is 'wrong on the facts and wrong on the law.'",
-      "caveman": "TV stations that broadcast over the air need a license from the FCC, the US agency that regulates TV and radio. Normally licenses are reviewed every few years. But in April the FCC, led by Trump pick Brendan Carr, started reviewing ABC's local station licenses early, years ahead of schedule, citing ABC's diversity programs. Disney, which owns ABC, sued. On Wednesday, Judge Loren AliKhan paused the early review. She said losing a license would be an 'existential' punishment, so even the threat can scare a broadcaster into changing what it says. She noted ABC had already changed how it handled guests on 'The View' and 'Jimmy Kimmel Live!' and how it covers Trump. ABC called it a win for the First Amendment.",
-      "why_it_matters": "Who controls TV licenses can control what news people see. This case tests whether the government can use paperwork to pressure the media.",
-      "camps": "ABC and press-freedom groups say the FCC was punishing a network for coverage Trump dislikes. The FCC says it is enforcing rules about fair hiring and the court got it wrong. Some note the judge was appointed by Biden, while the FCC chair was appointed by Trump. This is a temporary order; the full case continues.",
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/11/26/fcc-disney-abc-stations-judge-block.html",
-      "published": "2026-11-26",
-      "image": "images/wd-tech-4.jpg",
-      "image_alt": "ABC television network logo",
-      "image_credit": "Photo: Fred Prouser / Reuters (file, via CNBC)",
+      "headline": "College Board, which runs the SAT, says hackers likely used AI to break into student accounts",
+      "dek": "A key financial aid form, the CSS Profile, was taken offline in the busiest weeks of college applications.",
+      "caveman": "The College Board is the nonprofit behind the SAT test and Advanced Placement (AP) exams. It said on Friday that hackers got into the systems students use to create accounts and to file the CSS Profile, a form many colleges use to give out financial aid. The hackers saw basic details such as names and emails for some users, and in some cases reset their passwords. The group says it found no sign that test scores were accessed. A spokesperson told NPR the attack 'has the markings' of ARTEX, an open-source AI tool the FBI warned has been used in attacks since August. As of Sunday the CSS Profile was still offline. Families pay $25 for the first school and $16 for each extra one.",
+      "why_it_matters": "Students racing to meet application deadlines can't file aid forms, and those forms hold sensitive family income and tax details.",
+      "camps": "The College Board says it acted fast and tightened security. Critics, pointing to its roughly $1.2 billion yearly revenue and high executive pay, say it should do more to protect families who pay to use its services. Security experts warn AI tools are making hacking faster and cheaper.",
+      "source_name": "NPR",
+      "source_url": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts",
+      "published": "2026-11-29",
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
       "terms": [
         {
-          "term": "FCC",
-          "explain": "Federal Communications Commission: the US agency that oversees TV, radio and phone networks.",
+          "term": "College Board",
+          "explain": "The US nonprofit that runs the SAT and AP exams.",
           "aliases": []
         },
         {
-          "term": "broadcast license",
-          "explain": "Government permission for a station to use public airwaves.",
+          "term": "CSS Profile",
+          "explain": "A financial aid form many US colleges use to decide how much help a student gets.",
           "aliases": [
-            "license"
+            "College Scholarship Service"
           ]
         },
         {
-          "term": "First Amendment",
-          "explain": "The part of the US Constitution that protects free speech and a free press.",
+          "term": "open-source",
+          "explain": "Software whose code anyone can see, copy and change.",
           "aliases": []
         },
         {
-          "term": "preliminary injunction",
-          "explain": "A temporary court order that stops something while the case is decided.",
+          "term": "hack",
+          "explain": "Breaking into a computer system without permission.",
           "aliases": [
-            "injunction"
+            "hackers",
+            "cyberattack"
           ]
         }
       ]
@@ -355,43 +362,52 @@
       "id": "wd-pol-1",
       "section": "world",
       "category": "politics",
-      "headline": "Zelensky tells the BBC the US isn't pushing Russia hard enough, and calls Trump's 'friend' Putin a killer",
-      "dek": "Ukraine's president says US delays on anti-missile weapons are costing lives, while peace talks have made 'no obvious progress.'",
-      "caveman": "Russia's full-scale invasion of Ukraine is nearing its fifth year. Trump's envoys are trying to broker a peace deal, but the latest talks in Abu Dhabi went nowhere: 'The more we know, the more problems,' Zelensky said. In an interview in Kyiv, he said it was 'strange' that Trump posted a photo hugging Vladimir Putin and calling him 'my friend', because Putin is 'an aggressor, and a killer.' Zelensky said the US is too focused on the Middle East and is delaying Patriot missile-defense deliveries, while Russian missiles hit power plants and bridges and civilian deaths are at a record high. He said being 'very neutral' between attacker and victim is 'not right.' Trump, for his part, said on Thursday he had urged Putin to 'pull back all military aggression' in Europe and that a peace deal was 'a strong possibility.'",
-      "why_it_matters": "The war decides the safety of millions of Ukrainians and the future of Europe's borders. How the US balances friendliness with Russia against support for Ukraine is a key question.",
-      "camps": "Ukraine and many European leaders want more pressure on Russia and faster weapons. The Trump administration says it is staying neutral so it can broker a deal both sides accept. Russia has gone back to its toughest demands, so a deal still looks far away.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo",
-      "published": "2026-11-26",
+      "headline": "Spain's Sánchez concedes: conservatives and far-right Vox win a majority, putting the far right near power for the first time since Franco",
+      "dek": "The People's Party came first and, with Vox, passed the 176 seats needed to govern. Housing costs dominated the campaign.",
+      "caveman": "Spain has 350 seats in its parliament; a government needs 176 votes. In Sunday's snap election, the centre-right People's Party (PP) won about 134 seats, Prime Minister Pedro Sánchez's Socialists about 115, and the far-right Vox about 53, up from 33 in 2023 (counts with about 92% of votes in, per Reuters). PP plus Vox is a majority. Sánchez called PP leader Alberto Núñez Feijóo to congratulate him. If Vox joins the government, it would be the first time the far right has been in power since the Franco dictatorship ended in the 1970s. Sánchez called the early vote after the right-wing parties blocked his housing laws, such as limits on rent rises and evictions. Home prices in Spain nearly doubled in ten years, and protests grew after an 87-year-old woman died two weeks after being evicted in Madrid.",
+      "why_it_matters": "Spain was one of Europe's few big countries led by the left and a loud critic of Trump. The result is an early test of whether mainstream conservatives across Europe will govern with the far right.",
+      "camps": "PP leader Feijóo campaigned on alleged government corruption and inflation; critics also blamed Sánchez for the Ceuta migrant crisis and two deadly train crashes. Sánchez points to 2.7% growth, more than twice the euro zone rate, and warned the right would cut cost-of-living help. PP and Vox want to repeal the 2023 housing law and scrap rent caps; Vox also wants Spanish citizens put first for subsidised housing. Analysts expect warmer ties with Washington.",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
+      "published": "2026-11-29",
       "image": "images/wd-pol-1.jpg",
-      "image_alt": "Volodymyr Zelensky speaking to the BBC in Kyiv",
-      "image_credit": "Image: BBC News",
+      "image_alt": "Supporters wave flags at a People's Party rally in Spain",
+      "image_credit": "Photo: AFP / Getty Images (via CNBC)",
       "terms": [
         {
-          "term": "envoy",
-          "explain": "A person sent by a government to negotiate for it.",
+          "term": "snap election",
+          "explain": "An election called earlier than planned.",
           "aliases": [
-            "envoys"
+            "early election"
           ]
         },
         {
-          "term": "Patriot",
-          "explain": "A US-made air-defense system that can shoot down missiles.",
+          "term": "far right",
+          "explain": "Political groups that are strongly nationalist and anti-immigration, to the right of normal conservatives.",
           "aliases": [
-            "interceptors"
+            "Vox"
           ]
         },
         {
-          "term": "ballistic missile",
-          "explain": "A fast missile that flies high in an arc before falling on its target; hard to stop.",
+          "term": "majority",
+          "explain": "More than half the seats, enough to pass laws and choose a government.",
           "aliases": [
-            "ballistic missiles"
+            "absolute majority"
           ]
         },
         {
-          "term": "full-scale invasion",
-          "explain": "Russia's all-out attack on Ukraine that began in February 2022.",
-          "aliases": []
+          "term": "Franco",
+          "explain": "Francisco Franco, the dictator who ruled Spain from 1939 to 1975.",
+          "aliases": [
+            "Franco dictatorship"
+          ]
+        },
+        {
+          "term": "concede",
+          "explain": "To publicly accept that you lost.",
+          "aliases": [
+            "concedes"
+          ]
         }
       ]
     },
@@ -399,40 +415,38 @@
       "id": "wd-pol-2",
       "section": "world",
       "category": "politics",
-      "headline": "Two Italian workers killed in a drone strike in Kuwait; Iran denies it was behind the attack",
-      "dek": "Kuwait and Italy blame Iran. Iran's foreign minister calls the incident 'suspicious' and a 'precooked recipe for war.'",
-      "caveman": "Since late February, the US and Israel have been at war with Iran, and Iran has fired missiles and drones at Israel and at Gulf countries that host US troops. On Thursday, two Italian technicians working for German arms maker Rheinmetall died after a strike on a facility in Kuwait. Kuwait said drones from Iran were shot down and falling pieces injured four people, including the two Italians, a Kuwaiti and a Pakistani. Iran says it did not attack: its military said 'no military or offensive operations' happened, and Foreign Minister Abbas Araghchi offered condolences and said Iran would help find out what happened. Kuwait called it 'heinous Iranian aggression.' A week earlier, Kuwait said it stopped Iranian drones aimed at an airbase used by US forces.",
-      "why_it_matters": "Every death like this raises the risk that the war spreads to more countries, which could push up oil prices worldwide, including in Taiwan.",
-      "camps": "Kuwait and Italy say the evidence points to Iran. Iran denies it and hints someone may be trying to drag it into a wider war. Investigations are under way, so the facts may still change.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c39w9y5dx4k5o",
-      "published": "2026-11-26",
+      "headline": "Philippines ex-president Duterte becomes the first Asian leader on trial at the International Criminal Court",
+      "dek": "He faces crimes-against-humanity charges over his 'war on drugs'. Police counted more than 6,000 deaths; rights groups say far more.",
+      "caveman": "The International Criminal Court (ICC) in The Hague, Netherlands, tries people accused of the worst crimes, like genocide and crimes against humanity. On Monday it starts the trial of Rodrigo Duterte, 81, who was president of the Philippines from 2016 to 2022. As mayor of Davao and then president, he ran a brutal 'war on drugs', openly urging people to kill drug users. Police reported over 6,000 deaths in anti-drug operations; independent groups say the real number is much higher. Most victims were poor men from slum neighbourhoods. Duterte was arrested in Manila last year and flown to The Hague, where he has been held in a detention cell. The trial is expected to be long, with about 100 prosecution witnesses.",
+      "why_it_matters": "It is a rare case of a former head of state facing international justice, and it gives victims' families a chance to be heard.",
+      "camps": "Victims' families and rights groups call it long-awaited accountability. Duterte's many supporters in the Philippines say he made streets safer and call the case foreign interference. His defence questions whether the court has the right to try him.",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs",
+      "published": "2026-11-29",
       "image": "images/wd-pol-2.jpg",
-      "image_alt": "A Rheinmetall facility in Kuwait",
-      "image_credit": "Photo: Reuters (via BBC News)",
+      "image_alt": "Rodrigo Duterte at an ICC hearing in September",
+      "image_credit": "Photo: Piroschka Van De Wouw / Reuters (via The Guardian)",
       "terms": [
         {
-          "term": "drone",
-          "explain": "An aircraft with no pilot on board, controlled remotely or by computer.",
+          "term": "ICC",
+          "explain": "International Criminal Court: a court in The Hague that tries individuals for the gravest crimes.",
           "aliases": [
-            "drones"
+            "International Criminal Court"
           ]
         },
         {
-          "term": "Gulf states",
-          "explain": "Countries along the Persian Gulf, such as Kuwait, Saudi Arabia, Qatar and the UAE.",
-          "aliases": [
-            "Gulf"
-          ]
-        },
-        {
-          "term": "shrapnel",
-          "explain": "Sharp pieces thrown out by an explosion.",
+          "term": "crimes against humanity",
+          "explain": "Widespread, organised attacks on civilians, such as mass killings.",
           "aliases": []
         },
         {
-          "term": "escalation",
-          "explain": "When a conflict gets bigger or more dangerous.",
+          "term": "war on drugs",
+          "explain": "Duterte's violent anti-drug campaign, in which thousands were killed.",
+          "aliases": []
+        },
+        {
+          "term": "extrajudicial killing",
+          "explain": "Killing by police or others without any trial.",
           "aliases": []
         }
       ]
@@ -441,43 +455,43 @@
       "id": "wd-pol-3",
       "section": "world",
       "category": "politics",
-      "headline": "North Korea's Kim tours nuclear sites and vows more weapons, after ignoring Trump's offer to meet",
-      "dek": "State media showed Kim walking past rows of what look like centrifuges for making bomb fuel.",
-      "caveman": "North Korea already has nuclear weapons and keeps building more. During his recent trip to Asia, President Trump said he would like to meet Kim Jong Un. Kim did not answer. Instead, North Korea's state news agency said Thursday that Kim visited two factories that make nuclear materials, one brand new and one being expanded, plus a nuclear research institute. Photos showed rows of machines that experts think are centrifuges, used to make weapons-grade uranium, and halls displaying what may be warheads. Kim said he needs more nuclear weapons to deal with threats from the US and South Korea. Experts say he wants to show off his growing arsenal and make clear he will not trade it away in talks.",
-      "why_it_matters": "North Korea is a near neighbor of Japan and South Korea, and its weapons affect security across East Asia, including Taiwan.",
-      "camps": "Some say talks with Kim are still worth trying to lower the danger. Others say his message shows he will never give up nuclear weapons, so the focus should be on deterrence and sanctions. Note: these photos come from North Korean state media, which is propaganda and can be staged.",
-      "source_name": "NPR",
-      "source_url": "https://www.npr.org/2026/11/26/g-s1-155955/north-korea-kim-nuclear-weapons-trump",
-      "published": "2026-11-26",
+      "headline": "Zelensky asks the US to pressure Putin harder and says Putin 'can't be a friend'",
+      "dek": "Trump defends calling Putin a friend, saying it helps make a deal. Europe failed to agree on a new $49 billion loan for Ukraine.",
+      "caveman": "Russia invaded Ukraine almost five years ago, and the war goes on despite US efforts to broker peace. In a BBC interview, Ukraine's President Volodymyr Zelensky said he wants the US to push Russia's Vladimir Putin harder. He called it 'strange' that President Trump referred to Putin as 'my friend' at a recent summit in China, comparing it to calling Hitler a friend in World War II. Trump replied that being friendly helps: 'We want to make a deal. We want to stop the killing.' The Kremlin said Zelensky was 'insulting' Putin. Zelensky also complained that paid-for Patriot air-defence missiles are not arriving and that military Starlink isn't working properly. Meanwhile, EU leaders failed on Thursday to agree on a new $49 billion loan for Ukraine's needs next year.",
+      "why_it_matters": "Whether the US and Europe keep backing Ukraine decides how the war ends, and what message it sends to other countries thinking about invading neighbours.",
+      "camps": "Trump's team says warm ties with Putin are the path to peace. Ukraine and many Europeans say Putin only responds to pressure. Some European parties want to send less money to Ukraine, and elections next year could strengthen them.",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/11/28/zelenskyy-trump-putin-war.html",
+      "published": "2026-11-28",
       "image": "images/wd-pol-3.jpg",
-      "image_alt": "Kim Jong Un inspecting a nuclear materials facility, in a photo released by North Korean state media",
-      "image_credit": "Photo: Korean Central News Agency / Korea News Service via AP (via NPR)",
+      "image_alt": "Ukrainian President Volodymyr Zelensky",
+      "image_credit": "Photo: Getty Images (via CNBC)",
       "terms": [
         {
-          "term": "centrifuge",
-          "explain": "A fast-spinning machine used to enrich uranium, the fuel for nuclear bombs and power plants.",
-          "aliases": [
-            "centrifuges"
-          ]
-        },
-        {
-          "term": "weapons-grade uranium",
-          "explain": "Uranium enriched enough to make a nuclear bomb.",
-          "aliases": [
-            "uranium"
-          ]
-        },
-        {
-          "term": "warhead",
-          "explain": "The explosive part of a missile.",
-          "aliases": [
-            "warheads"
-          ]
-        },
-        {
-          "term": "KCNA",
-          "explain": "Korean Central News Agency, North Korea's official state news service.",
+          "term": "Kremlin",
+          "explain": "Russia's seat of government; often used to mean Putin's government.",
           "aliases": []
+        },
+        {
+          "term": "Patriot",
+          "explain": "A US-made air-defence system that shoots down missiles.",
+          "aliases": [
+            "Patriot missiles"
+          ]
+        },
+        {
+          "term": "broker",
+          "explain": "To help two sides reach an agreement.",
+          "aliases": [
+            "mediate"
+          ]
+        },
+        {
+          "term": "EU",
+          "explain": "European Union, a group of 27 European countries.",
+          "aliases": [
+            "European Union"
+          ]
         }
       ]
     },
@@ -485,39 +499,45 @@
       "id": "wd-pol-4",
       "section": "world",
       "category": "politics",
-      "headline": "Myanmar's leader says he won't obey 'inappropriate' parts of the ICJ genocide ruling",
-      "dek": "Last week the UN's top court found Myanmar guilty of genocide against the Rohingya. Min Aung Hlaing says the word 'genocide' hurt the country's reputation.",
-      "caveman": "The Rohingya are a mostly Muslim minority in Myanmar. In 2017 the army launched 'clearance operations' in Rakhine State; the International Court of Justice (ICJ) found about 10,000 Rohingya were killed and over 700,000 fled to Bangladesh. Last week the court ruled, nine votes to six, that Myanmar committed genocide, the first country ever found to break the 1948 Genocide Convention. It ordered Myanmar to pay reparations, with the amount to be set later. Now Min Aung Hlaing, who seized power in a 2021 coup and is now president, says Myanmar will act like 'a responsible country' but will not follow parts it thinks are 'inappropriate.' He didn't say which. Myanmar still denies genocide and says soldiers were responding to attacks by armed groups.",
-      "why_it_matters": "If countries can ignore the world's top court, international law becomes weaker, and victims like the Rohingya may never get justice.",
-      "camps": "Rights groups say the ruling must be enforced, for example through sanctions. Myanmar's government says the army was fighting militants, not targeting a people. The ICJ has no police of its own, so enforcement depends on other countries.",
+      "headline": "Neutral Switzerland votes to loosen its strict rules on selling weapons abroad",
+      "dek": "54.3% voted yes to allow arms sales to 36 Western countries even when they are at war. Ukraine still cannot get Swiss weapons.",
+      "caveman": "Switzerland is famous for being 'neutral', meaning it does not take sides in wars. Until now it refused to export weapons to countries in an armed conflict, and required buyers to ask before passing Swiss weapons on to someone else. In Sunday's national vote, 54.3% backed a change: sales will be allowed to 36 countries, including EU members, the US, UK, Japan, Canada and Australia, even if they are at war, and without the resale check. Supporters said the change was vital to keep Switzerland's arms industry alive. Opponents said it undermines neutrality. The government says exports to Ukraine remain banned, because neutrality law also blocks arming a country at war with Russia.",
+      "why_it_matters": "Europe is rearming fast. Even famously neutral countries are rethinking their rules, which shows how much the security mood has changed.",
+      "camps": "Supporters, including the arms industry, say Swiss factories and jobs were at risk as buyers turned elsewhere. Opponents, including peace groups and many on the left, say Swiss weapons could end up in wars, damaging Switzerland's role as a neutral peacemaker.",
       "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c61wr87wyg5wo",
-      "published": "2026-11-26",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo",
+      "published": "2026-11-29",
       "image": "images/wd-pol-4.jpg",
-      "image_alt": "Myanmar's president Min Aung Hlaing",
-      "image_credit": "Photo: Getty Images (via BBC News)",
+      "image_alt": "A \"Yes\" campaign poster for the Swiss arms export vote",
+      "image_credit": "Image: Reuters (via BBC)",
       "terms": [
         {
-          "term": "ICJ",
-          "explain": "International Court of Justice: the UN's top court for disputes between countries.",
+          "term": "neutrality",
+          "explain": "A policy of not taking sides in wars between other countries.",
           "aliases": [
-            "International Court of Justice"
+            "neutral"
           ]
         },
         {
-          "term": "genocide",
-          "explain": "Acts meant to destroy, in whole or in part, a national, ethnic, racial or religious group.",
-          "aliases": []
+          "term": "arms export",
+          "explain": "Selling weapons to another country.",
+          "aliases": [
+            "arms exports"
+          ]
         },
         {
-          "term": "Rohingya",
-          "explain": "A mostly Muslim minority group from Myanmar's Rakhine State.",
-          "aliases": []
+          "term": "referendum",
+          "explain": "A vote where all citizens decide directly on a law or policy.",
+          "aliases": [
+            "national vote"
+          ]
         },
         {
-          "term": "reparations",
-          "explain": "Payments to make up for serious harm done.",
-          "aliases": []
+          "term": "re-export",
+          "explain": "When a buyer passes weapons on to a third country.",
+          "aliases": [
+            "resale"
+          ]
         }
       ]
     },
@@ -525,36 +545,38 @@
       "id": "wd-lit-1",
       "section": "world",
       "category": "literature",
-      "headline": "Hot: Bob Woodward's memoir Secrets, a 500-page ode to old-school reporting",
-      "dek": "The Watergate reporter, now 83, turns his famous digging on himself. The Guardian calls it 'entertaining, propulsive and juicy.'",
-      "caveman": "Bob Woodward is probably the most famous reporter in America. In the 1970s, he and Carl Bernstein at the Washington Post uncovered the Watergate scandal, which led President Richard Nixon to resign. His new memoir, Secrets, written with his assistant Claire McMullen, looks back at his whole career. He traces his urge to dig back to age 11, when he found out his parents' marriage was falling apart: 'You have to snoop, I concluded.' The book tells how he first met Mark Felt, the FBI man later known as the secret source 'Deep Throat', while Woodward was still in the navy, and how his first tryout at the Post failed. The Guardian's reviewer says the real hero of the book is 'shoe leather': knocking on doors, asking again and again, and really listening. It reproduces interview transcripts and memos, and admits he sometimes thought he was the cat when he was really the mouse.",
-      "why_it_matters": "At a time of quick hot takes online, a best-selling book about slow, careful reporting is a reminder of why journalism matters.",
-      "camps": "Fans see a master class from a legend. Critics of Woodward over the years have said he gets too close to powerful insiders and relies heavily on unnamed sources; this book is his own account of how those relationships worked.",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/books/2026/nov/25/secrets-by-bob-woodward-with-claire-mcmullen-review-the-worlds-most-famous-reporter-reveals-all",
-      "published": "2026-11-25",
+      "headline": "Hot: 'Horizontal Crocodile', a picture book that's very long on jokes (and on crocodile)",
+      "dek": "Author Scott Rothman and illustrator Brian Won turned a doodle and an Elvis song into a funny, warm kids' book.",
+      "caveman": "Picture books are a big part of US publishing, and NPR spotlighted a new one this weekend. Writer Scott Rothman and illustrator Brian Won first worked together on Warm and Fuzzy (2025). Won had a drawing of a crocodile he loved but didn't know what to do with. Rothman pitched what he calls a 'terrible' idea: a crocodile who goes shopping for couches, 'because couches are also horizontal'. From there they filled the book with long things: a long toothbrush, a long sandwich, a long screwdriver. Won even sent the Elvis Presley song 'Long Black Limousine' as a mood soundtrack, and his first drawing was the crocodile riding in a long limo driven by a lizard. 'Horizontal-ness' became their 'North Star'. NPR says the book is long on both jokes and heart.",
+      "why_it_matters": "Good picture books are often a child's first art gallery and first joke book. This one shows how a silly idea can turn into a story about fitting in.",
+      "camps": "Fans of the book praise its playful design and warmth. Picture books rarely get the same critical attention as adult novels, which some critics say undervalues how hard they are to make well.",
+      "source_name": "NPR",
+      "source_url": "https://www.npr.org/2026/11/29/nx-s1-5907875/picture-this-horizontal-crocodile-scott-rothman-brian-won",
+      "published": "2026-11-29",
       "image": "images/wd-lit-1.jpg",
-      "image_alt": "Bob Woodward at the Washington Post",
-      "image_credit": "Photograph: Wally McNamee / Corbis / Getty Images (via The Guardian)",
+      "image_alt": "Illustration from the picture book Horizontal Crocodile",
+      "image_credit": "Image: Simon & Schuster Books for Young Readers (via NPR)",
       "terms": [
         {
-          "term": "memoir",
-          "explain": "A book in which the author tells true stories from their own life.",
+          "term": "picture book",
+          "explain": "A children's book where pictures tell the story as much as words do.",
           "aliases": []
         },
         {
-          "term": "Watergate",
-          "explain": "A 1970s scandal over a break-in at Democratic Party offices and its cover-up, which forced President Nixon to resign.",
+          "term": "illustrator",
+          "explain": "The artist who draws the pictures for a book.",
           "aliases": []
         },
         {
-          "term": "Deep Throat",
-          "explain": "The nickname of Mark Felt, the secret FBI source who helped Woodward and Bernstein.",
-          "aliases": []
+          "term": "pitch",
+          "explain": "To suggest an idea to someone, hoping they will like it.",
+          "aliases": [
+            "pitched"
+          ]
         },
         {
-          "term": "shoe leather",
-          "explain": "Slang for reporting done in person, by going out, knocking on doors and talking to people.",
+          "term": "North Star",
+          "explain": "A guiding idea that keeps a project on track.",
           "aliases": []
         }
       ]
@@ -563,44 +585,45 @@
       "id": "wd-lit-2",
       "section": "world",
       "category": "literature",
-      "headline": "Hot and not: what Lit Hub's editors are thankful for this year (small presses, yes; AI, no)",
-      "dek": "A Thanksgiving list from America's big literary website cheers small presses, booksellers and short books, and hopes AI's tide is going out.",
-      "caveman": "Literary Hub (Lit Hub) is one of the most-read book websites in the US. For Thanksgiving, its staff shared what they are thankful for in the book world. Hot: small presses 'and all the cool and weird things they're taking a chance on'; booksellers working through their busiest season; poetry archives from the Library of Congress; a short book you can read in an afternoon; Marilynne Robinson, called 'an autumn writer'; authors who take risks. They also cheered that the big book awards are 'no longer being afraid of support for Palestine,' noting National Book Award wins for Paradiso 17 and Huna. Not: AI. One editor is thankful for 'the tide continuing to turn against AI' and hopes its high-water mark comes soon. And the best feeling of all? A friend reads the book you recommended and tells you they liked it.",
-      "why_it_matters": "Lists like this show the mood of US literary culture right now: love for independent publishing, and growing pushback against AI in writing.",
-      "camps": "Many writers and readers share Lit Hub's worry that AI copies authors' work without permission and floods the market with cheap text. Others see AI as a useful tool and think the backlash will fade. The comment about Palestine reflects a debate in publishing too: some celebrate the awards' openness, while others feel prizes should stay out of politics.",
-      "source_name": "Literary Hub",
-      "source_url": "https://lithub.com/what-im-thankful-for-literarily/",
-      "published": "2026-11-25",
+      "headline": "Not quiet: 'Careless People' author Sarah Wynn-Williams writes about living under Meta's gag order",
+      "dek": "Her bestselling memoir about Facebook (now Meta) is still blocked from promotion by an arbitrator's order. She is suing in California.",
+      "caveman": "Sarah Wynn-Williams was a senior policy director at Facebook from 2011 to 2017. In March 2025 she published Careless People, a memoir that describes a toxic work culture, including sexual harassment, and a company that she says ended up 'helping some of the worst people in the world do terrible things'. It became a No 1 bestseller in the US and UK. Meta called the book a mix of 'out-of-date' and 'false' claims. Instead of suing for defamation, Meta used a private arbitration process: an arbitrator ordered her not to promote the book because of a non-disparagement clause in her severance deal, and Meta claims $50,000 for every violation. At a festival in May she sat silent on stage on legal advice. In June she sued Meta in California federal court, citing the First Amendment. In a Guardian essay, she writes about memory, silence and why she thinks it is time to speak out against big tech.",
+      "why_it_matters": "The case asks whether companies can use private contracts to stop former workers from telling the public what they saw.",
+      "camps": "Supporters, including free-speech advocates, see an attempt to silence a whistleblower. Meta says she broke an agreement she signed when accepting a large settlement and that she is using courts to sell books. A judge has not yet ruled on her lawsuit.",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/books/2026/nov/27/careless-people-author-sarah-wynn-williams-the-silence-is-mine-it-doesnt-have-to-be-yours",
+      "published": "2026-11-27",
       "image": "images/wd-lit-2.jpg",
-      "image_alt": "Books with a Thanksgiving cornucopia",
-      "image_credit": "Image: Literary Hub",
+      "image_alt": "Portrait of Sarah Wynn-Williams",
+      "image_credit": "Photo: Vicki Couchman / Sunday Times / News Licensing (via The Guardian)",
       "terms": [
         {
-          "term": "small press",
-          "explain": "A small, independent publisher, often willing to try unusual books.",
+          "term": "memoir",
+          "explain": "A true story a person writes about their own life.",
+          "aliases": []
+        },
+        {
+          "term": "gag order",
+          "explain": "An order that stops someone from speaking about something.",
           "aliases": [
-            "small presses",
-            "independent publishing"
+            "gag"
           ]
         },
         {
-          "term": "National Book Award",
-          "explain": "One of the top US literary prizes, given each November.",
+          "term": "arbitration",
+          "explain": "A private process where a hired decision-maker settles a dispute instead of a public court.",
           "aliases": [
-            "NBA",
-            "NBAs"
+            "arbitrator"
           ]
         },
         {
-          "term": "bookseller",
-          "explain": "A person who works in or runs a bookstore.",
-          "aliases": [
-            "booksellers"
-          ]
+          "term": "non-disparagement",
+          "explain": "A contract promise not to say negative things about a company.",
+          "aliases": []
         },
         {
-          "term": "Thanksgiving",
-          "explain": "A US holiday on the fourth Thursday of November, about giving thanks, usually with a big family meal.",
+          "term": "whistleblower",
+          "explain": "Someone who reveals wrongdoing inside an organisation.",
           "aliases": []
         }
       ]
@@ -609,42 +632,41 @@
       "id": "wd-lit-3",
       "section": "world",
       "category": "literature",
-      "headline": "Hot: a new biography of Eugene V. Debs, America's best-known socialist, lands as socialism is back in US politics",
-      "dek": "Shawn Gude's American Socialist tells how a young railroad union man from Indiana became a five-time presidential candidate.",
-      "caveman": "Eugene V. Debs (1855–1926) was a labor leader who ran for US president five times as a Socialist, once from a prison cell. Lit Hub published an excerpt from American Socialist: The Life and Legacy of Eugene V. Debs by Shawn Gude, a former editor at the left-wing magazine Jacobin, out from Simon & Schuster. The excerpt opens in Indianapolis in 1877: Debs, not yet 22, walks to the Indiana State House to give the opening speech at his railroad firemen's union convention, in a country still hurting from a huge economic crash. The book follows how he came to see the system of his day as 'despotic' and argued for a 'co-operative commonwealth', a democratic society built by 'the solidarity of ordinary people', not one great man. It arrives as democratic socialists like New York mayor Zohran Mamdani are winning elections.",
-      "why_it_matters": "To understand today's arguments about unions, workers and inequality in America, it helps to know the people who started them.",
-      "camps": "Admirers see Debs as a hero for workers' rights and free speech (he was jailed for opposing World War I). Critics of socialism argue its ideas don't work in practice. Note the author comes from the left; reviews will show how balanced the book is.",
+      "headline": "Critics' favourites: November's best-reviewed fiction, led by Louise Kennedy's 'Stations' and American Tom Drury's 'West of Loveland'",
+      "dek": "Book Marks, Lit Hub's review tracker, counts how many US critics rave about each book. Kennedy got 13 raves out of 13.",
+      "caveman": "Book Marks is Lit Hub's site that collects book reviews from US newspapers and magazines and scores them as Rave, Positive, Mixed or Pan. Its November list of best-reviewed fiction puts Stations by Irish writer Louise Kennedy (published in the US by Riverhead) at number one with 13 raves; one critic placed her next to Sally Rooney and Eimear McBride. Second is Long Wave by British author Daisy Johnson (6 raves, 2 positive, 2 mixed, 1 pan), which a reviewer called 'perhaps her strongest work yet'. Third is West of Loveland by American novelist Tom Drury (6 raves, 1 positive), praised as 'richly imagined' and 'deeply humane'. The list is a quick guide to which new novels US critics are most excited about this month.",
+      "why_it_matters": "Review scores help readers, libraries and bookshops decide what to pick up, and can turn a quiet book into a hit.",
+      "camps": "Fans of aggregators say they cut through noise. Critics of the format say counting raves flattens what reviews actually argue, and that well-connected publishers get more reviews in the first place.",
       "source_name": "Literary Hub",
-      "source_url": "https://lithub.com/the-radicalization-of-eugene-v-debs-and-the-country-he-radicalized-in-return/",
+      "source_url": "https://lithub.com/novembers-best-reviewed-fiction-2026/",
       "published": "2026-11-25",
       "image": "images/wd-lit-3.jpg",
-      "image_alt": "Eugene V. Debs giving a speech",
+      "image_alt": "Cover of Daisy Johnson's novel Long Wave",
       "image_credit": "Image: Literary Hub",
       "terms": [
         {
-          "term": "biography",
-          "explain": "A book about the life of a real person, written by someone else.",
+          "term": "Book Marks",
+          "explain": "Lit Hub's website that collects and scores book reviews.",
           "aliases": []
         },
         {
-          "term": "socialism",
-          "explain": "The idea that workers and the public, not just private owners, should share control of the economy.",
+          "term": "rave",
+          "explain": "A very enthusiastic review.",
           "aliases": [
-            "socialist",
-            "democratic socialist"
+            "raves"
           ]
         },
         {
-          "term": "labor union",
-          "explain": "A group of workers who join together to bargain for better pay and conditions.",
-          "aliases": [
-            "union"
-          ]
-        },
-        {
-          "term": "excerpt",
-          "explain": "A short piece taken from a longer book.",
+          "term": "pan",
+          "explain": "A very negative review.",
           "aliases": []
+        },
+        {
+          "term": "fiction",
+          "explain": "Made-up stories, such as novels and short stories.",
+          "aliases": [
+            "novel"
+          ]
         }
       ]
     },
@@ -652,38 +674,38 @@
       "id": "wd-lit-4",
       "section": "world",
       "category": "literature",
-      "headline": "Still hot after 70 years: Truman Capote reads his own 'A Christmas Memory' in NPR's holiday tradition",
-      "dek": "NPR brings back the author's recording of his 1956 short story, now with a new illustrated comic adaptation.",
-      "caveman": "Truman Capote is the Southern writer behind Breakfast at Tiffany's and In Cold Blood. His short story 'A Christmas Memory' is about a 7-year-old boy called Buddy and his elderly cousin Sook, his best friend, in the rural South. Every November, when Sook announces 'it's fruitcake weather!', the two of them gather pecans, scrape together their small savings to buy ingredients, bake fruitcakes to give away, and cut down a Christmas tree. It is funny and gentle, but also sad, because it is about poverty, loneliness and a love that can't last. This week NPR again shared Capote reading the story in his own unmistakable voice, alongside a comic adaptation drawn by NPR's Jackie Lay.",
-      "why_it_matters": "Some books become part of how a country celebrates its holidays. This short story is a good way into classic American literature in under an hour.",
-      "camps": "Readers love its warmth and simple beauty. Some critics see it as sentimental. Capote's own life was complicated: brilliant, famous, and later troubled. The story is widely read in US schools.",
-      "source_name": "NPR",
-      "source_url": "https://www.npr.org/2026/11/25/nx-s1-6037810/truman-capote-reads-a-christmas-memory",
-      "published": "2026-11-25",
+      "headline": "An NYU psychologist asks: are we losing 'relational intelligence', the skill of dealing with people face to face?",
+      "dek": "Tessa West blames headphones, endless scrolling and too much email, and recommends books by Sherry Turkle and Cal Newport.",
+      "caveman": "Tessa West is a psychology professor at New York University. In a Guardian Books essay, she describes a student walking past her building's doorman as if he were invisible, headphones in, eyes forward. She calls the skill we are losing 'relational intelligence': reading people, handling conflict and giving feedback. She blames the pandemic, too much time online and a preference for messages over talking. Her fix is not just personal willpower, which she says is 'no match for the designers and engineers of Silicon Valley', but collective habits: more eye contact and real conversation with friends and co-workers. She recommends Sherry Turkle's Alone Together, Cal Newport's Digital Minimalism and The Social Biome by Andy J Merolla and Jeffrey A Hall.",
+      "why_it_matters": "Social skills shape friendships, workplaces and even politics. Books about tech and loneliness are a growing US nonfiction trend.",
+      "camps": "West sees a real decline. Other researchers argue every generation fears the young are losing social skills, and that online life also builds new kinds of connection. Most agree the design of apps plays a role.",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/books/2026/nov/29/are-we-in-the-middle-of-a-crisis-of-relational-intelligence",
+      "published": "2026-11-29",
       "image": "images/wd-lit-4.jpg",
-      "image_alt": "Illustrated title art for 'A Christmas Memory' by Truman Capote",
-      "image_credit": "Illustration: Jackie Lay / NPR",
+      "image_alt": "Illustration of white earbuds shaped like quotation marks",
+      "image_credit": "Illustration: Elia Barbieri / The Guardian",
       "terms": [
         {
-          "term": "short story",
-          "explain": "A piece of fiction short enough to read in one sitting.",
-          "aliases": []
-        },
-        {
-          "term": "adaptation",
-          "explain": "A new version of a story in a different form, like a film or comic.",
+          "term": "relational intelligence",
+          "explain": "The ability to understand and get along with other people.",
           "aliases": [
-            "comic adaptation"
+            "social skills"
           ]
         },
         {
-          "term": "fruitcake",
-          "explain": "A heavy cake full of dried fruit and nuts, a traditional Christmas gift in the US South.",
+          "term": "asynchronous",
+          "explain": "Communication that does not happen at the same time, like email.",
           "aliases": []
         },
         {
-          "term": "sentimental",
-          "explain": "Full of tender feelings, sometimes too sweet.",
+          "term": "nonfiction",
+          "explain": "Books about real facts and events.",
+          "aliases": []
+        },
+        {
+          "term": "Silicon Valley",
+          "explain": "The California region that is home to many big tech companies.",
           "aliases": []
         }
       ]
@@ -692,43 +714,42 @@
       "id": "wd-soc-1",
       "section": "world",
       "category": "society",
-      "headline": "A cheap HIV-prevention shot, $40 a year instead of $28,000, starts arriving in Africa",
-      "dek": "The first generic lenacapavir landed in Zambia; Uganda is next. Two injections a year protect almost 100% against HIV.",
-      "caveman": "HIV is the virus that causes AIDS. There is still no cure, so stopping new infections is key. Lenacapavir is an injection given twice a year that is nearly 100% effective at preventing HIV. In a 2024 study of more than 5,000 teenage girls and young women in Uganda and South Africa, none who got the shot caught HIV. The original version, made by US drug company Gilead, costs about $28,000 a year in the US. Now a generic (a cheaper copy allowed under a deal) costs just $40 a person a year. The Global Fund says the first shipment arrived in Zambia on Wednesday, with Uganda next and Zimbabwe early next year. Over 189,000 people in 10 countries have already had a first shot, and the plan is to reach at least 3 million people by the end of 2028, working with the US government.",
-      "why_it_matters": "About 41 million people live with HIV, two-thirds of them in sub-Saharan Africa, and young women are hit hardest. A cheap shot every six months is much easier than a daily pill that people may hide or forget.",
-      "camps": "Health groups call it a 'major breakthrough'. But many worry that big US aid cuts under the Trump administration, including the shutdown of USAID, could undo decades of progress, because many African HIV programs depend on foreign money.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmly7jve72r2o",
-      "published": "2026-11-26",
+      "headline": "Myanmar military airstrikes hit a wedding and a market, killing at least 30, days after a genocide ruling",
+      "dek": "About 20 people died at the wedding of a couple who had already fled the fighting. The attacks came a week after the world court found Myanmar committed genocide.",
+      "caveman": "Myanmar's army took power in a 2021 coup, removing Aung San Suu Kyi's elected government, and has been fighting a civil war ever since. The conflict monitor Acled says more than 100,000 people have been killed. On Saturday, a military airstrike hit a wedding venue in Moe Bye district, in the north-east, killing about 20 people. The bride and groom had been displaced by the war. A foundation that helps displaced people confirmed 21 dead, five of them children, and more than 40 wounded. Two more bombings in western Rakhine state killed others. On Thursday, the opposition 'national unity government' said a strike in central Myanmar killed 29. A witness told AFP: 'I found 17 dead bodies... I didn't know who to rescue first.' These attacks came a week after the International Court of Justice ruled that Myanmar had committed genocide against Rohingya Muslims.",
+      "why_it_matters": "Bombing weddings, schools and markets hits civilians directly. It also tests whether international court rulings can protect anyone.",
+      "camps": "Rights groups and the opposition call these war crimes and urge more sanctions and an arms embargo. Myanmar's military government has rejected parts of the genocide ruling and did not comment on these strikes in the report. Its critics say outside powers that still sell it weapons and fuel share responsibility.",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens",
+      "published": "2026-11-28",
       "image": "images/wd-soc-1.jpg",
-      "image_alt": "Lenacapavir injection for HIV prevention",
-      "image_credit": "Photo: AFP via Getty Images (via BBC News)",
+      "image_alt": "The charred remains of the wedding venue in Moe Bye, Myanmar",
+      "image_credit": "Photo: AFP / Getty Images (via The Guardian)",
       "terms": [
         {
-          "term": "HIV",
-          "explain": "A virus that attacks the body's immune system. Without treatment it can lead to AIDS.",
-          "aliases": [
-            "AIDS"
-          ]
-        },
-        {
-          "term": "generic drug",
-          "explain": "A cheaper copy of a brand-name medicine with the same active ingredient.",
-          "aliases": [
-            "generic"
-          ]
-        },
-        {
-          "term": "PrEP",
-          "explain": "Pre-exposure prophylaxis: medicine taken before possible contact with HIV to prevent infection.",
-          "aliases": [
-            "pre-exposure prophylaxis"
-          ]
-        },
-        {
-          "term": "Global Fund",
-          "explain": "An international partnership that pays for fighting AIDS, TB and malaria in poorer countries.",
+          "term": "coup",
+          "explain": "When the army or a group seizes power illegally.",
           "aliases": []
+        },
+        {
+          "term": "displaced",
+          "explain": "Forced to leave home because of war or disaster.",
+          "aliases": [
+            "displaced people"
+          ]
+        },
+        {
+          "term": "genocide",
+          "explain": "Acts meant to destroy a national, ethnic, racial or religious group.",
+          "aliases": []
+        },
+        {
+          "term": "ICJ",
+          "explain": "International Court of Justice: the UN's top court for disputes between countries.",
+          "aliases": [
+            "International Court of Justice",
+            "world court"
+          ]
         }
       ]
     },
@@ -736,42 +757,42 @@
       "id": "wd-soc-2",
       "section": "world",
       "category": "society",
-      "headline": "Congo's Ebola outbreak passes 12,000 cases, the fastest-growing ever, as fighting forces aid workers to flee",
-      "dek": "Nearly half of those infected have died. There is no approved vaccine or treatment for this type of Ebola.",
-      "caveman": "Ebola is a deadly virus spread by touching the blood or body fluids of someone who is sick or has died from it. An outbreak declared in May in eastern Democratic Republic of Congo has now passed 12,021 confirmed cases, government data showed Thursday, and nearly half have died. It is the fastest-growing Ebola outbreak in history and Congo's deadliest, on track to pass the 11,000 deaths of the 2014–2016 West Africa outbreak. It is caused by a rare type, Bundibugyo, for which there is no approved vaccine or medicine. Stopping Ebola needs quick testing, isolating patients, tracking contacts and safe burials. But eastern Congo has more than 100 armed groups. New fighting near the city of Bunia has sent people fleeing, and about a dozen health workers, including two from the WHO, were trapped for three days in a hospital before being evacuated.",
-      "why_it_matters": "Diseases don't stop at borders. War, poor roads and distrust can turn a health emergency into a disaster.",
-      "camps": "Health agencies want more money and safe access for medical teams. Some residents distrust outsiders because of misinformation and years of conflict, which aid groups say must be handled with respect, not force. Both the army and rebels are being urged to protect health workers.",
-      "source_name": "NPR",
-      "source_url": "https://www.npr.org/2026/11/26/g-s1-155957/congo-ebola-responders",
-      "published": "2026-11-26",
+      "headline": "About 2,000 migrants reach Crete by small boat in one weekend; a mayor reminds Greece 'they are human beings'",
+      "dek": "Greece's migration minister called it the hardest weekend of the year. Two bodies were found near the tiny island of Gavdos.",
+      "caveman": "Many people fleeing war or poverty in Africa and the Middle East try to reach Europe by sea, often in crowded, unsafe boats. Crete, Greece's largest island, has become a key arrival point for boats leaving North Africa. Greek officials say about 2,000 migrants arrived there between Friday and Sunday. The coastguard rescued more than 1,000 people near Crete and Gavdos, where two bodies were found on Saturday. Local facilities were overwhelmed, so hundreds were sheltered in a gymnasium in Heraklion, Crete's capital. A regional official said nearly 2,000 people were stuck at the port, 'exposed to the cold'. Heraklion's mayor, Alexis Kalokairinos, said: 'They are human beings, and human beings retain their human rights wherever they are.' Migration Minister Thanos Plevris called it the most difficult weekend of the year.",
+      "why_it_matters": "How Europe treats people arriving by sea is one of its biggest moral and political questions, and it shapes elections across the continent.",
+      "camps": "Greece's government has taken a hard line, saying it must protect its borders and that smugglers profit from crossings. Aid groups and local officials say people still need shelter and fair asylum checks, and warn that harsh policies push migrants onto more dangerous routes.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo",
+      "published": "2026-11-29",
       "image": "images/wd-soc-2.jpg",
-      "image_alt": "Relatives and health workers prepare to bury an Ebola victim in Beni, North Kivu, on Nov. 24",
-      "image_credit": "Photo: AP (via NPR)",
+      "image_alt": "Migrants sheltering in a gymnasium in Heraklion, Crete",
+      "image_credit": "Image: Reuters (via BBC)",
       "terms": [
         {
-          "term": "Ebola",
-          "explain": "A severe, often deadly disease caused by a virus spread through body fluids.",
+          "term": "migrant",
+          "explain": "A person who moves to another country, for safety, work or a better life.",
           "aliases": [
-            "Bundibugyo"
+            "migrants"
           ]
         },
         {
-          "term": "outbreak",
-          "explain": "A sudden rise in cases of a disease in one area.",
+          "term": "asylum",
+          "explain": "Protection a country gives to people fleeing danger at home.",
+          "aliases": [
+            "asylum seeker"
+          ]
+        },
+        {
+          "term": "coastguard",
+          "explain": "The service that patrols the sea and rescues people in trouble.",
           "aliases": []
         },
         {
-          "term": "WHO",
-          "explain": "World Health Organization, the UN's health agency.",
+          "term": "smuggler",
+          "explain": "Someone paid to move people across borders illegally.",
           "aliases": [
-            "World Health Organization"
-          ]
-        },
-        {
-          "term": "isolation",
-          "explain": "Keeping sick people apart from others so the disease doesn't spread.",
-          "aliases": [
-            "isolating"
+            "smugglers"
           ]
         }
       ]
@@ -780,41 +801,40 @@
       "id": "wd-soc-3",
       "section": "world",
       "category": "society",
-      "headline": "Young women protesters face death sentences in Iran in numbers not seen for decades",
-      "dek": "Six women have been sentenced to death this year over January's protests, a UN expert says. Families describe beatings and forced confessions.",
-      "caveman": "Protests over the economy that began in late December grew in January into Iran's biggest uprising against its religious rulers since 1979. A US-based rights group says more than 7,000 people were killed in the crackdown; Iran's government says 3,117 died, including security forces, and blames the US and Israel. Now, rights groups say, women protesters are being sentenced to death at a rate not seen in decades. Twin sisters Taraneh and Romina Rahimi, 21, were arrested after joining protests. Their cousin told BBC Persian that Taraneh signed a confession after interrogators threatened to rape her sister in front of her; she was sentenced to death for 'moharebeh' ('waging war against God'), and Romina got 25 years. Both deny the charges. Others on death row include a civil engineer who drove injured protesters to safety and a 23-year-old convicted of blasphemy over a social media post.",
-      "why_it_matters": "The death penalty for protesters is one of the clearest tests of human rights. Women's voices from inside Iranian prisons rarely reach the outside world.",
-      "camps": "Amnesty International calls it a 'horrific rise' in political executions. Iran's embassy says the claims are 'misleading', denies torture, and says death sentences were for murder or armed violence, not peaceful protest. Court documents are mostly not public, which makes the facts hard to check.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm8x0ve4yd7wo",
-      "published": "2026-11-26",
+      "headline": "Married as children, Nigerian teenage girls make documentaries that are changing minds at home",
+      "dek": "One father, watching his daughter speak on screen, called off her forced marriage and kept her in school.",
+      "caveman": "In northern Nigeria, many girls are married off young, which usually ends their schooling. Ruqqaya Muhammad was married at 13 at her grandfather's insistence; within two years her days were filled with chores, her husband's needs and their baby son. Then a small group from Abuja, the Paged Initiative, led by former radio journalist Ummi Bukar, came to her city, Zaria, with an idea: train married teenage girls to make short documentaries about what blocks girls' education. The girls got permission from local leaders, convinced shy neighbours to be interviewed and made two films, Gobe Ma Fi Kyau ('Tomorrow will be Better') and Cikas ('Challenges'). Screenings in makeshift cinemas caused a stir. In one case, a father who saw his daughter talk on screen about the sadness of nearly being forced to marry called off the wedding. Muhammad, now 17, says she is intensely happy.",
+      "why_it_matters": "Child marriage keeps millions of girls out of school worldwide. Change that comes from girls' own voices, inside their communities, can be powerful.",
+      "camps": "Campaigners say stories told by girls themselves persuade families better than outside lectures. Some community and religious leaders defend early marriage as tradition or protection. Experts add that schools, money and laws also need to change, not just minds.",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/global-development/2026/nov/29/nigeria-kaduna-zaria-paged-girls-education-child-brides-film",
+      "published": "2026-11-29",
       "image": "images/wd-soc-3.jpg",
-      "image_alt": "Twin sisters Romina and Taraneh Rahimi",
-      "image_credit": "Photo: supplied by family (via BBC News)",
+      "image_alt": "Nigerian teenage girls interview a subject for their short film",
+      "image_credit": "Photo: Paged Initiative (via The Guardian)",
       "terms": [
         {
-          "term": "death row",
-          "explain": "The group of prisoners who have been sentenced to death and are waiting for execution.",
+          "term": "child marriage",
+          "explain": "Marriage where one or both people are under 18.",
           "aliases": [
-            "death penalty"
+            "child brides",
+            "forced marriage"
           ]
         },
         {
-          "term": "moharebeh",
-          "explain": "A charge in Iranian law meaning roughly 'waging war against God'; it can carry the death penalty.",
+          "term": "documentary",
+          "explain": "A film about real people and events.",
           "aliases": []
         },
         {
-          "term": "crackdown",
-          "explain": "When a government uses force to stop protests or opposition.",
+          "term": "Hausa",
+          "explain": "A major language and ethnic group in northern Nigeria.",
           "aliases": []
         },
         {
-          "term": "UN special rapporteur",
-          "explain": "An independent expert chosen by the UN to report on human rights in a country.",
-          "aliases": [
-            "rapporteur"
-          ]
+          "term": "screening",
+          "explain": "A showing of a film to an audience.",
+          "aliases": []
         }
       ]
     },
@@ -822,38 +842,41 @@
       "id": "wd-soc-4",
       "section": "world",
       "category": "society",
-      "headline": "Judge upholds Mayor Mamdani's rent freeze for about 1 million New York apartments",
-      "dek": "Landlords had sued to block it. The judge said the freeze had 'a rational basis', but also called the mayor's campaign slogan 'reckless.'",
-      "caveman": "About 1 million New York City apartments are 'rent-stabilized', meaning a city board decides how much rents can go up each year. Zohran Mamdani, a democratic socialist, won the mayor's race promising to 'freeze the rent' for these homes. In June, the city's rent guidelines board voted for a freeze on one- and two-year leases starting on or after Oct. 1. A group of landlords sued, saying the process was a 'sham' that ignored rising costs. On Wednesday, Manhattan judge Brendan Lantry threw out the case. He said his job wasn't to decide if the freeze was wise, only if it was reasonable, and it was. He did criticize Mamdani's slogan, noting that mayors can't freeze rents by themselves; only the board can. Mamdani said: 'Housing is not a luxury. It is a basic necessity.'",
-      "why_it_matters": "Rent is the biggest bill for most city families. This shows how a city can use its rules to make housing more affordable, and the fights that follow.",
-      "camps": "Tenants and Mamdani see a win for affordability. Landlords say freezing rent while taxes, insurance and repair costs rise will squeeze building owners and could mean worse upkeep. The landlords' lawyer says they are considering next steps, including a possible appeal.",
+      "headline": "US menopause hormone prescriptions jump 141%, leaving many women hunting for scarce estrogen patches",
+      "dek": "Influencers and a change in federal warnings drove demand. Doctors say the treatment is right for many women, but not all.",
+      "caveman": "Menopause is when a woman's periods stop, usually around age 50, and hormone levels drop. That can cause hot flashes, poor sleep and other problems. Menopause hormone therapy (MHT) replaces some of those hormones, often through skin patches. A new study in the medical journal Jama found US prescriptions rose from 2 million in July 2023 to 4.9 million in June 2026, up 141%. Now patients face shortages, especially of estrogen patches. Lead author Dana Sarnak of Johns Hopkins says the surge creates headaches for patients and doctors. In 2002 a big study, the Women's Health Initiative, linked hormones to breast cancer, heart disease and stroke, and use 'plummeted'. Science has since become more nuanced, social media influencers promote the treatment, and US regulators removed the strongest 'black-box' warnings.",
+      "why_it_matters": "For decades many women's menopause symptoms were ignored or under-treated. Better access is progress, but shortages and hype can leave people without care or with the wrong advice.",
+      "camps": "Many doctors welcome more open talk about menopause and say MHT helps many women. Others, like Northwestern's Lauren Streicher, warn influencers oversimplify: 'For many women... it's appropriate... For many women, it's not.' Patients want supply problems fixed fast.",
       "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/us-news/2026/nov/25/new-york-judge-upholds-mamdani-rent-freeze",
-      "published": "2026-11-25",
-      "image": "images/wd-soc-4.jpg",
-      "image_alt": "Apartment buildings in a Brooklyn neighborhood of New York City",
-      "image_credit": "Photograph: Spencer Platt / Getty Images (via The Guardian)",
+      "source_url": "https://www.theguardian.com/society/2026/nov/29/menopause-hormone-therapy-estrogen-patches-surge-prescription-shortages",
+      "published": "2026-11-29",
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
       "terms": [
         {
-          "term": "rent-stabilized",
-          "explain": "A type of New York apartment where yearly rent increases are limited by a city board.",
+          "term": "menopause",
+          "explain": "The time when a woman's periods stop for good, usually around age 45-55.",
+          "aliases": []
+        },
+        {
+          "term": "hormone therapy",
+          "explain": "Medicine that replaces hormones the body makes less of.",
           "aliases": [
-            "rent stabilization"
+            "MHT",
+            "HRT"
           ]
         },
         {
-          "term": "rent freeze",
-          "explain": "A rule that rent cannot go up for a period of time.",
-          "aliases": []
+          "term": "estrogen",
+          "explain": "A key female hormone.",
+          "aliases": [
+            "oestrogen"
+          ]
         },
         {
-          "term": "rent guidelines board",
-          "explain": "The New York City panel that sets allowed rent increases for stabilized apartments.",
-          "aliases": []
-        },
-        {
-          "term": "appeal",
-          "explain": "Asking a higher court to change a lower court's decision.",
+          "term": "black-box warning",
+          "explain": "The FDA's strongest safety warning on a medicine label.",
           "aliases": []
         }
       ]
