@@ -1,58 +1,52 @@
 {
   "paper_name": "Field Notes",
-  "fetched_at": "2026-12-01T08:00:00+08:00",
-  "notes": "Tuesday 1 Dec 2026 world issue (Taipei ~08:00). Window: Mon 30 Nov (US/Europe). Economy: US crude's biggest monthly drop since 2020; Trump family WLFI token crash; Ghana limits withdrawals after cyber-attacks; UK chancellor urges fixing energy bills. Tech (US): Jensen Huang faces Congress; Anthropic's theoretical lattice-encryption attack; Amazon's AI office apps; Tesla-SpaceX merger talks. Politics: Spain's right wins, Sánchez quits as party leader; Duterte ICC trial; Kim Jong Un to China; Senate Democrats' leader vote. Literature (US): Isabel Allende archive to NYPL; Carla Lalli's Food Is a Feeling; December paperbacks; book-to-screen picks. Society: global backlash on women's rights; secret UAE-US strikes in Somalia; Canary Islands crossing survivors; Russell Brand accuser on rape myths.",
+  "fetched_at": "2026-12-02T08:00:00+08:00",
+  "notes": "Wednesday 2 Dec 2026 world issue (Taipei ~08:00). Window: Tue 1 Dec (US/Europe). Economy: Warren Buffett dies at 96; Ford ends car production in Germany; US job openings at 2.5-year high; AEI-Brookings report on immigration crackdown's cost. Tech (US): Jensen Huang's Congress interview; Amazon's open-weight Ergo model; Microsoft Outlook outage cost; Meta's $299 Muse Charm. Politics: Schumer keeps Senate Democratic leadership; Russian strikes hit Kyiv and UK ambassador's home; India votes to expand parliament; Kim Jong Un's state visit to China. Literature (US): NPR December picks; Kellman Prize to Admir Skodo; Zachary Mason's AI-narrated Fabrications; Lit Hub new releases. Society: 220+ migrants die off Mauritania; B'Tselem on Gaza schools; IOM quits Cameroon deportee support; NHS domestic abuse guidance.",
   "stories": [
     {
       "id": "wd-fin-1",
       "section": "world",
       "category": "economy",
-      "headline": "US oil price posts its biggest monthly drop since March 2020",
-      "dek": "US crude fell almost 21% in November as Middle East exports came back. A weekend OPEC+ meeting ended without a deal on next year's targets.",
-      "caveman": "Oil is priced in two main 'benchmarks': Brent (used around the world) and WTI (the US one). On Monday, WTI closed at $82.40 a barrel and Brent at $95.66. Over November, WTI lost nearly 21% and Brent more than 18%. That is a big turnaround: at the end of October, Brent had hit $117 because people feared the US-Israeli war with Iran would get worse. Since then, oil exports from the Middle East have been recovering, so there is more oil to go around. The International Energy Agency even expects a surplus, meaning more oil than buyers need. Prices did not fall even further because tankers have been attacked in the Strait of Hormuz and Saudi energy sites have been hit. On Sunday, the OPEC+ group of oil countries could not agree on next year's production targets after Iraq disputed a study of how much each country can pump.",
-      "why_it_matters": "Cheaper oil can mean cheaper petrol, flights and shipping, and lower inflation, which matters to central banks deciding interest rates.",
-      "camps": "Drivers and airlines welcome lower prices. Oil producers and their budgets suffer, and OPEC+ looks divided. Climate groups note that cheap oil can slow the shift to cleaner energy, while analysts warn prices could jump again if the Iran war flares up.",
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
-      "published": "2026-11-30",
+      "headline": "Warren Buffett, the 'Oracle of Omaha', dies at 96",
+      "dek": "He turned a failing textile company, Berkshire Hathaway, into a $1.1tn giant and became the most famous investor alive.",
+      "caveman": "An 'investor' buys pieces of companies (shares) hoping they grow in value. Warren Buffett died on Tuesday aged 96, his company Berkshire Hathaway said. Over about 70 years, he and his partner Charlie Munger turned Berkshire from a struggling New England textile mill into a $1.1 trillion group that owns many businesses and big stakes in others. His style was 'value investing': buy good companies at fair prices and hold them for a long time, instead of chasing quick wins. He explained money in plain, folksy language, which made him loved by ordinary people. He stepped down as Berkshire's chair earlier this year. He helped steady markets after the 2008-09 financial crisis and pushed other billionaires to sign the Giving Pledge, a promise to give most of their wealth to charity. Bloomberg estimated his wealth at $158bn.",
+      "why_it_matters": "Buffett shaped how millions of people think about saving and investing. His death also raises questions about Berkshire's future without him.",
+      "camps": "Fans praise his patience, honesty and giving. Critics note that his fortune grew in a system that taxes investment gains lightly, a problem Buffett himself often pointed out, saying he paid a lower tax rate than his secretary.",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/business/2026/dec/01/warren-buffett-dies",
+      "published": "2026-12-01",
       "image": "images/wd-fin-1.jpg",
-      "image_alt": "Rows of white oil storage tanks",
-      "image_credit": "Photo: Getty Images (via CNBC)",
+      "image_alt": "Warren Buffett smiling in Omaha, Nebraska, in 2015",
+      "image_credit": "Photo: Steve Pope / Getty Images (via The Guardian)",
       "terms": [
         {
-          "term": "barrel",
-          "explain": "The standard unit for oil: about 159 litres.",
+          "term": "investor",
+          "explain": "A person who buys things like shares hoping they will grow in value.",
           "aliases": [
-            "bbl"
+            "investing"
           ]
         },
         {
-          "term": "Brent",
-          "explain": "The main world oil price, based on North Sea oil.",
+          "term": "Berkshire Hathaway",
+          "explain": "Buffett's company, which owns many businesses and shares in others.",
           "aliases": [
-            "Brent crude"
+            "Berkshire"
           ]
         },
         {
-          "term": "WTI",
-          "explain": "West Texas Intermediate: the main US oil price.",
-          "aliases": [
-            "West Texas Intermediate"
-          ]
+          "term": "value investing",
+          "explain": "Buying good companies at fair prices and holding them a long time.",
+          "aliases": []
         },
         {
-          "term": "OPEC+",
-          "explain": "A group of oil-producing countries, led by Saudi Arabia and Russia, that agrees how much oil to pump.",
-          "aliases": [
-            "OPEC"
-          ]
+          "term": "conglomerate",
+          "explain": "One big company that owns many different businesses.",
+          "aliases": []
         },
         {
-          "term": "surplus",
-          "explain": "Having more of something than people want to buy.",
-          "aliases": [
-            "oversupply"
-          ]
+          "term": "Giving Pledge",
+          "explain": "A promise by very rich people to give most of their money to charity.",
+          "aliases": []
         }
       ]
     },
@@ -60,41 +54,43 @@
       "id": "wd-fin-2",
       "section": "world",
       "category": "economy",
-      "headline": "Trump family's crypto token loses more than half its value in a weekend",
-      "dek": "World Liberty Financial's WLFI token hit a record low. It is now down over 90% since it started trading last year.",
-      "caveman": "A 'crypto token' is a kind of digital money or digital share that people buy and sell online. World Liberty Financial is a crypto company co-founded by Donald Trump, his sons Donald Jr and Eric, and the family of Steve Witkoff, Trump's Middle East envoy. Its main token, WLFI, fell by more than 50% between Friday and Saturday to a record low of $0.015, according to CoinMarketCap, and dropped to $0.012 on Monday. Since it began trading last year, it has lost more than 90% of its value. The company blamed the crypto exchange Binance, saying Binance automatically closed a big WLFI bet called a 'perpetual futures position' on Friday. Its 'stablecoin', which is supposed to always be worth $1, also briefly slipped. Separately, CNBC reported that lenders in a $105m World Liberty crypto pool were left with almost nothing.",
-      "why_it_matters": "When a sitting president's family runs a business that ordinary people invest in, big losses raise questions about risk and conflicts of interest.",
-      "camps": "Supporters say crypto is volatile and investors know the risks. Critics, including many Democrats and ethics experts, say Trump has blurred lines between government and family business, and that small investors pay the price. Crypto fans argue the drop reflects one exchange's actions, not the project's future.",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/us-news/2026/nov/30/trump-family-crypto-venture-token-value",
-      "published": "2026-11-30",
+      "headline": "Ford will stop making cars in Germany after nearly a century",
+      "dek": "Its Cologne factory, which now builds electric cars, will close production by 2028. About 2,300 jobs are affected.",
+      "caveman": "Ford, the American carmaker, says it will stop building cars at its big factory in Cologne, Germany, because it cannot make the plant profitable. Henry Ford laid the first stone there in 1930, and it made famous models like the Capri and the Fiesta. After the Fiesta ended in 2023, Ford spent £1.5bn turning the plant into a modern electric-car factory that could make up to 250,000 cars a year. But Ford says high labour, energy and material costs, plus the cost of following rules, make Germany 'a highly expensive place to build vehicles'. Production should stop in 2028. Ford will keep engineering, parts and sales teams nearby. Chinese brands like BYD and Chery are quickly winning customers in Europe, and other German factories, including Volkswagen sites, are also under pressure.",
+      "why_it_matters": "Germany's car industry is a pillar of Europe's economy. Losing factories means lost jobs and shows how hard Chinese competition is hitting old carmakers.",
+      "camps": "Ford blames costs and regulation. Unions will push to save jobs. Some economists say Europe's carmakers were too slow on cheap electric cars; others want tougher protection against Chinese imports, which could mean higher prices for buyers.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko",
+      "published": "2026-12-01",
       "image": "images/wd-fin-2.jpg",
-      "image_alt": "Eric Trump and Donald Trump Jr at the Nasdaq MarketSite in New York",
-      "image_credit": "Photo: Bloomberg / Getty Images (via The Guardian)",
+      "image_alt": "Workers on the production line at Ford's Cologne car plant",
+      "image_credit": "Photo: EPA (via BBC News)",
       "terms": [
         {
-          "term": "crypto token",
-          "explain": "A digital asset that can be bought and sold online, like a digital coin or share.",
+          "term": "profitable",
+          "explain": "Making more money than it costs to run.",
           "aliases": [
-            "cryptocurrency",
-            "token"
+            "profit"
           ]
         },
         {
-          "term": "stablecoin",
-          "explain": "A crypto coin designed to always be worth the same as a real currency, like $1.",
-          "aliases": []
-        },
-        {
-          "term": "crypto exchange",
-          "explain": "A website or app where people buy and sell crypto, like Binance.",
+          "term": "electric vehicle",
+          "explain": "A car that runs on a battery instead of petrol.",
           "aliases": [
-            "exchange"
+            "EV",
+            "electric car"
           ]
         },
         {
-          "term": "conflict of interest",
-          "explain": "When someone in power could gain personally from their official decisions.",
+          "term": "labour costs",
+          "explain": "How much a company pays its workers.",
+          "aliases": [
+            "labor costs"
+          ]
+        },
+        {
+          "term": "market share",
+          "explain": "The part of all sales in a market that one company wins.",
           "aliases": []
         }
       ]
@@ -103,45 +99,44 @@
       "id": "wd-fin-3",
       "section": "world",
       "category": "economy",
-      "headline": "Ghana limits bank and mobile-money withdrawals after cyber-attacks on its financial system",
-      "dek": "Hackers hit financial companies over the weekend. The central bank says no customer money was touched, but people are struggling to pay digitally.",
-      "caveman": "A 'cyber-attack' is when hackers break into computer systems to steal, block or damage things. Ghana's central bank, the Bank of Ghana, said attacks over the weekend targeted financial service providers. For days, many people could not use digital payments or get into their accounts. To stop a rush of money leaving banks, the central bank put a temporary limit on how much people can take out of banks and 'mobile money' wallets (accounts on your phone, very common in Ghana). It told banks to stay open longer, use smart fraud-detection tools that block suspicious payments, and promised that no customer's money had been tampered with. It also warned people never to share their bank details.",
-      "why_it_matters": "Many Ghanaians rely on phones, not cash or cards, to pay for daily things. Cyber-attacks on banks show how fragile digital money systems can be anywhere.",
-      "camps": "Authorities say the limits protect customers and stop panic. Business owners and families say limits make daily life hard. Security experts note that attacks on banks are rising around the world, partly because AI tools make hacking faster.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go",
-      "published": "2026-11-30",
+      "headline": "US job openings rise to their highest in about two and a half years, but hiring slows",
+      "dek": "There were 7.74 million open jobs in October. Fewer people quit, a sign workers feel less sure about finding new jobs.",
+      "caveman": "Every month the US government counts how many jobs companies are trying to fill. In October there were 7.74 million job openings, up 214,000 from September and the most since May 2024, the Bureau of Labor Statistics said. Finance jobs jumped the most, by 161,000. But actual hiring fell by 104,000 to 5.36 million, and layoffs also dropped. 'Quits' (people leaving jobs on their own) fell by nearly 200,000. Economists call this a 'low-hire, low-fire' market: companies are not firing many people, but they are not hiring fast either, and workers stay put. There is now about 1.1 open job for every unemployed person. Economist Heather Long said the weak spot is the many Americans who have been searching for six months or more. A bigger jobs report comes out on Friday.",
+      "why_it_matters": "Jobs data guide the US central bank's interest-rate decisions, which affect loans, markets and currencies around the world, including Taiwan's.",
+      "camps": "Optimists see more opportunities across many industries. Pessimists point to slower hiring, fewer quits and long-term unemployment, saying it is still hard to land a job even when openings rise.",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
+      "published": "2026-12-01",
       "image": "images/wd-fin-3.jpg",
-      "image_alt": "A person holding banknotes",
-      "image_credit": "Photo: Bloomberg via Getty Images (via BBC News)",
+      "image_alt": "A recruiter talks with job seekers at a job fair in Florida beside a \"We're hiring\" sign",
+      "image_credit": "Photo: Getty Images (via CNBC)",
       "terms": [
         {
-          "term": "central bank",
-          "explain": "A country's main bank that manages money and watches over other banks.",
+          "term": "job openings",
+          "explain": "Jobs that companies are trying to fill.",
           "aliases": [
-            "Bank of Ghana"
+            "vacancies"
           ]
         },
         {
-          "term": "mobile money",
-          "explain": "A way to store and send money using a phone account instead of a bank card.",
+          "term": "quits",
+          "explain": "Workers who leave their job by choice.",
           "aliases": [
-            "mobile money wallet"
+            "quits rate"
           ]
         },
         {
-          "term": "withdrawal",
-          "explain": "Taking money out of your account.",
+          "term": "layoffs",
+          "explain": "When companies let workers go.",
           "aliases": [
-            "withdraw"
+            "layoff"
           ]
         },
         {
-          "term": "cyber-attack",
-          "explain": "When hackers break into computers to steal, block or damage things.",
+          "term": "Bureau of Labor Statistics",
+          "explain": "The US government office that counts jobs and prices.",
           "aliases": [
-            "hack",
-            "hackers"
+            "BLS"
           ]
         }
       ]
@@ -150,44 +145,45 @@
       "id": "wd-fin-4",
       "section": "world",
       "category": "economy",
-      "headline": "UK finance minister to tell families: think about fixing your energy price before bills jump 26% in January",
-      "dek": "The energy price cap is rising because the Iran war pushed up gas prices. A typical yearly bill could go from £1,723 to £2,166.",
-      "caveman": "In the UK, most homes pay for gas and electricity under a 'price cap', a maximum rate set by the regulator Ofgem. Ofgem says the cap will rise 26% in January, after gas prices surged because of the Iran war. Chancellor John Healey (the UK's finance minister) is expected to write to millions of families advising them to think about a 'fixed' deal, which locks in a price for a year or more, so they are protected from the rise. From 4 January, the government will also pay millions of households £100 to help with winter costs, on top of an existing tax cut on electricity. The opposition Conservatives want wind farm subsidies and the carbon tax on fossil fuels scrapped to lower bills.",
-      "why_it_matters": "Energy bills hit poorer families hardest. This also shows how a war far away can quickly raise prices in people's homes.",
-      "camps": "The government says fixing gives families certainty. Consumer groups warn fixed deals are not right for everyone and can cost more if prices fall. The Conservatives blame green policies for high bills; climate groups say the real problem is dependence on gas, and more renewables would help.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o",
-      "published": "2026-11-30",
+      "headline": "Report: Trump's immigration crackdown is slowing the US economy and may shrink the population",
+      "dek": "Researchers from a conservative and a liberal think tank say fewer immigrants means less spending and slower growth.",
+      "caveman": "A 'think tank' is a group of experts who study policy. Researchers from the American Enterprise Institute (usually seen as right-leaning) and the Brookings Institution (usually seen as centre-left) wrote together that the drop in immigration under President Trump will cut US economic growth by about 0.2 percentage points this year. They think more people likely left the US than arrived in 2025 and 2026. If so, the US population could shrink in 2026, something not seen in records going back to at least 1961. Fewer new workers means fewer people buying things, and consumer spending drives most US growth. Immigrants already in the US may also save more because they feel unsure. The researchers say their number is probably too small, because they did not count long-term benefits of immigration.",
+      "why_it_matters": "Immigration is one of the most heated topics in US politics. This report puts a price on the crackdown, from experts on both sides of politics.",
+      "camps": "The Trump administration says tough enforcement protects jobs and security. Critics, including many economists, say immigrants fill key jobs and pay taxes, and losing them hurts growth. Some note that a smaller workforce can keep unemployment low even when the economy is weaker.",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
+      "published": "2026-12-01",
       "image": "images/wd-fin-4.jpg",
-      "image_alt": "Chancellor John Healey speaking in front of a British flag",
-      "image_credit": "Photo: Reuters (via BBC News)",
+      "image_alt": "An ICE agent stands outside a detention centre in Newark, New Jersey",
+      "image_credit": "Photo: AFP via Getty Images (via CNBC)",
       "terms": [
         {
-          "term": "price cap",
-          "explain": "The highest rate energy companies may charge most UK households, set by Ofgem.",
-          "aliases": [
-            "energy price cap"
-          ]
-        },
-        {
-          "term": "Ofgem",
-          "explain": "The UK's energy regulator.",
+          "term": "think tank",
+          "explain": "A group of experts who research and suggest policies.",
           "aliases": []
         },
         {
-          "term": "fixed tariff",
-          "explain": "An energy deal where your price per unit stays the same for a set time.",
+          "term": "GDP",
+          "explain": "Gross domestic product: the total value of everything a country produces in a year.",
           "aliases": [
-            "fix",
-            "fixed deal",
-            "fixed rate"
+            "gross domestic product"
           ]
         },
         {
-          "term": "Chancellor",
-          "explain": "The UK's finance minister, in charge of taxes and spending.",
+          "term": "net migration",
+          "explain": "People moving into a country minus people moving out.",
+          "aliases": []
+        },
+        {
+          "term": "consumer spending",
+          "explain": "Money people spend on goods and services.",
+          "aliases": []
+        },
+        {
+          "term": "ICE",
+          "explain": "Immigration and Customs Enforcement, the US agency that arrests and deports immigrants.",
           "aliases": [
-            "Chancellor of the Exchequer"
+            "Immigration and Customs Enforcement"
           ]
         }
       ]
@@ -196,42 +192,49 @@
       "id": "wd-tech-1",
       "section": "world",
       "category": "technology",
-      "headline": "Nvidia's Jensen Huang faces Congress this week over his affair with an alleged Chinese spy",
-      "dek": "Huang talks to House leaders behind closed doors Tuesday and testifies publicly to the Senate Banking Committee Thursday. Democrats are upset one intelligence panel was cut out.",
-      "caveman": "Nvidia makes the chips that power most AI, and is one of the most valuable companies in the world. Its CEO, Jensen Huang, resigned and then was brought back after reports that he had a romantic relationship with Alice Huang, whom US intelligence officials believe spies for China's Ministry of State Security, The New York Times reported. Alice Huang was also an executive at Megaspeed, a company accused of helping blocked Chinese firms get Nvidia's AI chips. On Tuesday, Huang and Nvidia's top lawyer will answer questions privately from leaders of two House committees. On Thursday he testifies in public to the Senate Banking Committee. On Monday, top Intelligence Committee Democrat Jim Himes said Republican chairman Rick Crawford had pulled his committee out of the interviews, which Democrats called a mistake. Nvidia also said Monday it is tightening controls to track its top chips and stop illegal re-routing.",
-      "why_it_matters": "Lawmakers want to know if America's most advanced AI chips leaked to China, which the US sees as a security risk. Taiwan, where most of these chips are made, is watching closely.",
-      "camps": "Republicans and Democrats both say they want answers, but are fighting about who gets to ask. Nvidia says it follows export rules and is tightening tracking. Critics, including commentators who call it crony capitalism, say the company and the White House have been too close.",
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html",
-      "published": "2026-11-30",
+      "headline": "Jensen Huang tells Congress he doesn't think he gave secrets to an alleged Chinese spy",
+      "dek": "Nvidia's boss faced closed-door questions about his affair with Alice Huang and whether his chips reached China.",
+      "caveman": "Nvidia makes the chips that power most AI. Its boss, Jensen Huang, was forced to resign last month after news of affairs outside his marriage, including one with Alice Huang (no relation), a former executive at Megaspeed, a Singapore customer of Nvidia. She is accused of working with Chinese intelligence. Huang later returned as CEO. On Tuesday he went to Capitol Hill for a closed-door interview with two committees. In a written statement he said, 'I do not believe that I ever provided sensitive or confidential information' to her, and that he did not think she was a spy. He said Nvidia had not knowingly sold restricted chips to anyone sending them to China. He also apologised for being unfaithful to his wife. China calls the spying claims 'groundless'. President Trump, who helped bring Huang back, said the statement 'sounded... very truthful'.",
+      "why_it_matters": "Advanced AI chips are a big part of the US-China rivalry. If they leak to China, it could affect military power, and it matters a lot to Taiwan, where most of these chips are made.",
+      "camps": "Huang and Trump say he did nothing wrong and the company needs stability. Lawmakers, including Democrat Ro Khanna, want to know 'what Jensen knew' and what Nvidia's board knew. Some Democrats complained that the House intelligence committee leaders were left out of the interview.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o",
+      "published": "2026-12-01",
       "image": "images/wd-tech-1.jpg",
-      "image_alt": "Nvidia CEO Jensen Huang surrounded by people and reporters",
-      "image_credit": "Photo: Reuters (via CNBC)",
+      "image_alt": "Jensen Huang walking past police officers in a hallway on Capitol Hill",
+      "image_credit": "Image: BBC News",
       "terms": [
         {
-          "term": "testify",
-          "explain": "To answer questions officially, under oath, for example in front of Congress.",
+          "term": "Nvidia",
+          "explain": "A US company that makes the chips most AI systems run on.",
+          "aliases": []
+        },
+        {
+          "term": "closed-door",
+          "explain": "A meeting the public and press cannot watch.",
           "aliases": [
-            "testimony"
+            "behind closed doors"
           ]
         },
         {
           "term": "export controls",
-          "explain": "Government rules that block certain products, like top AI chips, from being sold to some countries.",
+          "explain": "Government rules that stop certain goods being sold to certain countries.",
           "aliases": [
-            "chip curbs"
+            "restricted chips"
           ]
         },
         {
-          "term": "Senate Banking Committee",
-          "explain": "A group of US senators who oversee banks, trade and export rules.",
-          "aliases": []
+          "term": "intelligence asset",
+          "explain": "Someone secretly working for a spy agency.",
+          "aliases": [
+            "spy"
+          ]
         },
         {
-          "term": "Ministry of State Security",
-          "explain": "China's main spy agency.",
+          "term": "Capitol Hill",
+          "explain": "Where the US Congress works in Washington.",
           "aliases": [
-            "MSS"
+            "Congress"
           ]
         }
       ]
@@ -240,45 +243,45 @@
       "id": "wd-tech-2",
       "section": "world",
       "category": "technology",
-      "headline": "Anthropic finds a theoretical way to crack a 'quantum-proof' type of encryption",
-      "dek": "Outside researchers confirmed the attack on lattice-based encryption works on paper, but it would need a quantum computer bigger than the universe allows.",
-      "caveman": "Encryption is the math that scrambles your data so only the right person can read it. 'Lattice-based' encryption is a newer kind that experts thought even future quantum computers could not break, so governments and companies have been switching to it. Three independent researchers told NPR that the AI company Anthropic has found a way to attack it, described in a paper not yet published. One called it a surprise. But here is the catch: the attack would need a quantum computer with an enormous number of 'qubits' (quantum bits), needing more atoms than exist in the observable universe. So experts say there is no real danger to anyone's data today, and maybe never. Still, it shows AI models are now helping find weak spots in the math the internet relies on.",
-      "why_it_matters": "Banks, messaging apps and governments are moving to lattice-based security. Any crack, even a theoretical one, makes experts double-check the plan.",
-      "camps": "Anthropic and some researchers say finding weaknesses early is how security gets stronger. Others worry that AI that can find holes in encryption could also help attackers, and want more public oversight. Many cryptographers stress the result is impractical and the public should not panic.",
-      "source_name": "NPR",
-      "source_url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
-      "published": "2026-11-30",
+      "headline": "Amazon releases an American 'open-weight' AI model as the US weighs limits on Chinese ones",
+      "dek": "The model, Ergo, can be downloaded and run anywhere. Amazon says customers are nervous about relying on Chinese models.",
+      "caveman": "An 'open-weight' AI model is one whose inner settings (the 'weights') are shared, so companies can download it and run it on their own computers instead of paying to use it online. Amazon Web Services (AWS), Amazon's cloud business, announced its open-weight model Ergo at its re:Invent conference in Las Vegas. Many businesses have been using cheaper open models from Chinese companies like DeepSeek. But the US government has looked at adding Chinese AI labs to a blacklist, which would mean US companies need a licence to use their models, and at making companies disclose when they use Chinese models. An AWS boss, Peter DeSantis, said customers worry: 'Will I even have access if I use a non-U.S. open-weight model in three months, six months?' AWS still sells models from Anthropic, OpenAI and others.",
+      "why_it_matters": "Who controls widely used AI models is now a national-security question. Businesses everywhere, including in Taiwan, may have to choose sides.",
+      "camps": "Supporters say US models are safer for security and supply. Critics worry that pushing out cheaper Chinese models raises costs and mixes politics with technology. Open-source fans welcome any new open model.",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
+      "published": "2026-12-01",
       "image": "images/wd-tech-2.jpg",
-      "image_alt": "The Anthropic logo on a screen with green code",
-      "image_credit": "Image via NPR",
+      "image_alt": "Attendees walk through the expo hall at Amazon Web Services' re:Invent conference in Las Vegas",
+      "image_credit": "Photo: Getty Images (via CNBC)",
       "terms": [
         {
-          "term": "encryption",
-          "explain": "Scrambling data with math so only people with the right key can read it.",
+          "term": "open-weight model",
+          "explain": "An AI model whose settings are shared so anyone can download and run it.",
           "aliases": [
-            "encrypt",
-            "cryptography"
+            "open model",
+            "open-source model"
           ]
         },
         {
-          "term": "lattice-based encryption",
-          "explain": "A newer kind of encryption built on complex multi-dimensional math grids, meant to resist quantum computers.",
+          "term": "cloud",
+          "explain": "Renting computing power and storage over the internet.",
           "aliases": [
-            "lattice"
+            "cloud computing"
           ]
         },
         {
-          "term": "quantum computer",
-          "explain": "A new kind of computer using quantum physics that could solve some problems much faster.",
+          "term": "entity list",
+          "explain": "A US blacklist of foreign companies that need a licence to deal with.",
           "aliases": [
-            "quantum"
+            "blacklist"
           ]
         },
         {
-          "term": "qubit",
-          "explain": "The basic unit of information in a quantum computer.",
+          "term": "AWS",
+          "explain": "Amazon Web Services, Amazon's cloud computing business.",
           "aliases": [
-            "qubits"
+            "Amazon Web Services"
           ]
         }
       ]
@@ -287,43 +290,43 @@
       "id": "wd-tech-3",
       "section": "world",
       "category": "technology",
-      "headline": "Amazon launches AI-powered Docs, Sheets and Slides apps to take on Microsoft Office",
-      "dek": "AWS showed the apps at its re:Invent conference. Amazon says Word 'simply was not the right tool' for working with AI agents.",
-      "caveman": "For decades, most offices have written documents in Microsoft Word, made spreadsheets in Excel and slides in PowerPoint. Google has competing apps, but Microsoft still leads. Now Amazon Web Services (AWS), Amazon's huge cloud-computing business, is launching its own: Quick Docs, plus spreadsheet and slide tools, built around AI from the start. AWS executive Swami Sivasubramanian told CNBC the team started after seeing that when people work with AI 'agents' (AI helpers that do tasks), Word was not a good fit. An internal version got 'huge traction' at Amazon within weeks. The launch, at the AWS re:Invent conference in Las Vegas, comes weeks after a long outage of Microsoft's Outlook email app. Microsoft's cloud, Azure, has also been catching up with AWS.",
-      "why_it_matters": "Office software is used by almost every worker. More competition could mean better tools or lower prices, but also another account to manage.",
-      "camps": "Amazon pitches the apps as built for the AI era. Microsoft and Google have years of users and features. Some analysts think it will be hard to change office habits; others say the Outlook outage showed the risk of depending on one company for everything.",
+      "headline": "'We let the world down': Microsoft says its Outlook outage could cost nearly $500 million",
+      "dek": "The almost daylong email failure in November will slow sales growth, and Microsoft will pay customers credits.",
+      "caveman": "In November, Microsoft's Outlook email service went down for almost a whole day. On Tuesday, Judson Althoff, who runs Microsoft's business with companies, said it could cost nearly $500 million in lost revenue, cutting growth in its Microsoft 365 business by 1 to 2 percentage points. 'Our brand trades on trust... we let the world down,' he said, adding that Europe and Asia had a worse experience than the US. Microsoft has 'service-level agreements' (SLAs) that promise customers their services will work almost all the time; when they don't, customers get credits (money off). Microsoft said it would pay. Its stock fell 2% on Tuesday, the worst in the Dow index. CEO Satya Nadella apologised in November.",
+      "why_it_matters": "Millions of offices depend on a few giant tech companies. When one breaks, work stops worldwide, which shows the risk of relying on a single provider.",
+      "camps": "Microsoft says it fixed the network problems and is owning the mistake. Critics say big tech has become too central to daily life, and rivals like Amazon and Google see a chance to win customers.",
       "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
-      "published": "2026-11-30",
+      "source_url": "https://www.cnbc.com/2026/12/01/microsoft-outlook-outage-revenue-impact.html",
+      "published": "2026-12-01",
       "image": "images/wd-tech-3.jpg",
-      "image_alt": "The AWS logo glowing on a stage",
-      "image_credit": "Photo: Getty Images (via CNBC)",
+      "image_alt": "Judson Althoff, CEO of Microsoft's commercial business, speaking on CNBC",
+      "image_credit": "Image: CNBC",
       "terms": [
-        {
-          "term": "AWS",
-          "explain": "Amazon Web Services: Amazon's business renting computing power and storage over the internet.",
-          "aliases": [
-            "Amazon Web Services"
-          ]
-        },
-        {
-          "term": "cloud computing",
-          "explain": "Using computers in big data centres over the internet instead of your own machine.",
-          "aliases": [
-            "cloud"
-          ]
-        },
-        {
-          "term": "AI agent",
-          "explain": "An AI program that can carry out tasks for you, not just answer questions.",
-          "aliases": [
-            "agents"
-          ]
-        },
         {
           "term": "outage",
           "explain": "A time when a service stops working.",
+          "aliases": [
+            "downtime"
+          ]
+        },
+        {
+          "term": "revenue",
+          "explain": "Money a company takes in from sales, before costs.",
           "aliases": []
+        },
+        {
+          "term": "service-level agreement",
+          "explain": "A contract promising how reliably a service will work.",
+          "aliases": [
+            "SLA"
+          ]
+        },
+        {
+          "term": "Dow",
+          "explain": "The Dow Jones Industrial Average, an index of 30 big US companies.",
+          "aliases": [
+            "Dow Jones"
+          ]
         }
       ]
     },
@@ -331,42 +334,42 @@
       "id": "wd-tech-4",
       "section": "world",
       "category": "technology",
-      "headline": "Tesla and SpaceX are getting closer to a merger, reports say, creating a $3.2 trillion Musk giant",
-      "dek": "The Wall Street Journal says the two Elon Musk companies are nearing a deal, possibly before Tesla's December 3 annual meeting.",
-      "caveman": "A 'merger' is when two companies join into one. Elon Musk runs both Tesla (electric cars, robots, batteries) and SpaceX (rockets and Starlink satellite internet). Together they would be worth about $3.2 trillion at today's prices. The Wall Street Journal reported Monday that the companies are 'getting closer to striking a deal', and some reports say it could come this week, before Tesla's annual shareholder meeting on December 3. One analyst estimated Tesla shareholders could get a 35% premium, meaning extra value for their shares. On the betting site Kalshi, the odds of a deal announced by mid-January jumped to 74%. Any deal would need approval from shareholders and regulators in the US, Europe and China.",
-      "why_it_matters": "It would put a huge share of America's space, car and AI business under one person, which matters for competition and national security.",
-      "camps": "Supporters say combining rockets, AI chips, robots and energy makes a stronger company. Critics worry about too much power in one person's hands, conflicts of interest, and whether Tesla shareholders get a fair deal. Regulators in Washington, Brussels and Beijing are expected to look hard.",
+      "headline": "Meta will sell a $299 pocket AI gadget, the Muse Charm, testing whether people want AI hardware",
+      "dek": "The palm-sized device works with Meta's Muse AI 'agent' app and comes with a year of free 5G service in the US.",
+      "caveman": "An 'AI agent' is an AI helper that can do tasks for you, like sorting emails or finding travel deals. Meta, the company behind Facebook and Instagram, said on Tuesday its Muse Charm will cost $299, including a year of free Verizon 5G service in the US. Mark Zuckerberg first showed it in September. The Charm is a small, buzzer-like gadget with a 2-inch screen, a microphone, a speaker, front and back cameras, a fingerprint lock and up to 24 hours of battery. Meta says the microphone and camera only turn on when users activate them, and will not record on their own. For Meta, it is a way to depend less on Apple's and Google's app stores. But past AI pendants, like the Humane AI Pin, flopped, and experts doubt people want another device when phones and smart glasses can do similar things.",
+      "why_it_matters": "Big tech companies are racing to find the 'next phone' for AI. Whoever wins controls how billions of people use AI, and collects their data.",
+      "camps": "Fans of gadgets like a phone-free AI helper. Sceptics say it is a solution looking for a problem. Privacy groups worry about cameras and microphones on yet another device from a company with a history of privacy fines.",
       "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/11/30/tesla-spacex-merger-investors.html",
-      "published": "2026-11-30",
+      "source_url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
+      "published": "2026-12-01",
       "image": "images/wd-tech-4.jpg",
-      "image_alt": "A SpaceX Starship rocket on its launch tower",
+      "image_alt": "Mark Zuckerberg presents the Muse Charm at Meta's Connect event in Menlo Park, California",
       "image_credit": "Photo: Reuters (via CNBC)",
       "terms": [
         {
-          "term": "merger",
-          "explain": "When two companies combine into one.",
+          "term": "AI agent",
+          "explain": "An AI helper that can carry out tasks for you, not just answer questions.",
           "aliases": [
-            "merge"
+            "AI agents"
           ]
         },
         {
-          "term": "shareholder",
-          "explain": "Someone who owns part of a company through its shares (stock).",
+          "term": "pendant",
+          "explain": "A small object worn on a chain or carried around.",
           "aliases": [
-            "shareholders"
+            "AI pin"
           ]
         },
         {
-          "term": "premium",
-          "explain": "Extra money paid above the current price, often in a buyout.",
+          "term": "5G",
+          "explain": "The latest generation of fast mobile internet.",
           "aliases": []
         },
         {
-          "term": "regulator",
-          "explain": "A government body that sets and enforces rules for an industry.",
+          "term": "app store",
+          "explain": "The shop on a phone where you download apps, run by Apple or Google.",
           "aliases": [
-            "regulators"
+            "gatekeepers"
           ]
         }
       ]
@@ -375,41 +378,48 @@
       "id": "wd-pol-1",
       "section": "world",
       "category": "politics",
-      "headline": "Spain's right wins power as Pedro Sánchez quits as Socialist leader; far-right Vox eyes a share of government",
-      "dek": "Conservatives and the far right together won over 48.6% and a likely 10-seat majority. Vox could be in government for the first time in 51 years.",
-      "caveman": "Spain held a national election on Sunday. The conservative People's Party (PP), led by Alberto Núñez Feijóo, won the most votes, gaining over a million more than three years ago. Together with the anti-immigration far-right party Vox and a small ally in Navarra, the right is heading for a 10-seat majority in parliament. Prime Minister Pedro Sánchez, a Socialist who has led Spain since 2018, said his 'progressive bloc' was not strong enough and resigned as party leader; he also said he will not stay on as a member of parliament. Feijóo promised to govern for everyone. Now the PP and Vox will talk about forming a 'coalition', a government made of more than one party. That would put a far-right party in power for the first time since the Franco dictatorship ended.",
-      "why_it_matters": "Spain is one of Europe's biggest economies and had been a leading left-wing government. A shift right could change its policies on migration, climate and relations with Trump.",
-      "camps": "Right-wing voters say Spain wanted change after years of Sánchez and corruption investigations touching his party and family. The left and many civil-rights groups warn that bringing Vox into power could roll back rights for women, LGBTQ people and migrants. The PP says it will lead and set the limits.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo",
-      "published": "2026-11-30",
+      "headline": "Senate Democrats keep Chuck Schumer as leader, and many young voters are furious",
+      "dek": "Schumer beat progressive challenger Chris Van Hollen 38 to 12, weeks after young voters helped Democrats win big.",
+      "caveman": "Each party in the US Senate picks a leader who sets its strategy. On Tuesday, Senate Democrats re-elected Chuck Schumer of New York, 38 votes to 12, over Chris Van Hollen of Maryland. Van Hollen had support from Bernie Sanders and several newly elected senators. Because Democrats won big in the 3 November elections, Schumer is set to become majority leader, the most powerful job in the Senate. After the vote, the two men appeared together and promised to work on a 'populist agenda' (policies aimed at ordinary working people). But youth groups were angry. The climate group Sunrise Movement said 'young people voted for change' and called the choice a rejection of those voters, listing demands such as stopping new data centres, ending unchecked funding for Israel's war in Gaza and Medicare for All.",
+      "why_it_matters": "The Senate passes laws and approves judges. Who leads Democrats there shapes how hard they push back against President Trump and what they try to pass.",
+      "camps": "Schumer's backers say experience matters to run a new majority and win deals. Progressives and many Gen Z voters say he stands for the 'status quo' and want a fighter. Moderates worry a sharp left turn could cost seats later.",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/us-news/2026/dec/01/chuck-schumer-democrats-young-voters",
+      "published": "2026-12-01",
       "image": "images/wd-pol-1.jpg",
-      "image_alt": "Side-by-side photos of conservative leader Alberto Núñez Feijóo and Socialist Pedro Sánchez",
-      "image_credit": "Photo: Getty Images / Reuters (via BBC News)",
+      "image_alt": "Senator Chuck Schumer at the US Capitol",
+      "image_credit": "Photo: Michael Brochstein / ZUMA Press Wire / Shutterstock (via The Guardian)",
       "terms": [
         {
-          "term": "coalition",
-          "explain": "A government formed by two or more parties working together.",
-          "aliases": [
-            "coalition government"
-          ]
-        },
-        {
-          "term": "far right",
-          "explain": "Political groups further right than mainstream conservatives, often strongly anti-immigration and nationalist.",
-          "aliases": [
-            "far-right"
-          ]
-        },
-        {
-          "term": "majority",
-          "explain": "More than half the seats in parliament, enough to pass laws.",
+          "term": "Senate",
+          "explain": "The upper chamber of the US Congress; 100 senators, two per state.",
           "aliases": []
         },
         {
-          "term": "Vox",
-          "explain": "A Spanish far-right party founded in 2013.",
+          "term": "majority leader",
+          "explain": "The leader of the party with the most seats in the Senate; controls which bills get votes.",
+          "aliases": [
+            "Senate majority leader"
+          ]
+        },
+        {
+          "term": "progressive",
+          "explain": "Someone on the left who wants bigger changes, like stronger climate action or public health care.",
+          "aliases": [
+            "progressives"
+          ]
+        },
+        {
+          "term": "Medicare for All",
+          "explain": "A plan for one government health insurance that covers everyone in the US.",
           "aliases": []
+        },
+        {
+          "term": "populist",
+          "explain": "Politics that claims to fight for ordinary people against elites.",
+          "aliases": [
+            "populism"
+          ]
         }
       ]
     },
@@ -417,42 +427,42 @@
       "id": "wd-pol-2",
       "section": "world",
       "category": "politics",
-      "headline": "Former Philippine president Duterte pleads not guilty as his crimes-against-humanity trial opens",
-      "dek": "Prosecutors at the International Criminal Court say he used police and hitmen to kill drug suspects. Rights groups estimate up to 30,000 died in his 'war on drugs'.",
-      "caveman": "Rodrigo Duterte, 81, was president of the Philippines from 2016 to 2022, and before that mayor of the city of Davao. As president he openly told police to shoot suspected drug dealers and users. Now he is on trial at the International Criminal Court (ICC) in The Hague, the Netherlands, accused of crimes against humanity, including murder. The charges cover 49 incidents, with 76 murders and two attempted murders between 2011 and 2019. Prosecutors say he sat 'at the apex' of a death squad in Davao and showed videos of him boasting about the killings. He pleaded not guilty to all charges. Rights groups say most victims were poor small-time sellers, not big drug bosses, and some believe as many as 30,000 people were killed. Many Filipinos watched the trial on livestream.",
-      "why_it_matters": "It is a rare case of a former national leader standing trial at the ICC. It tests whether leaders can be held accountable for mass killings.",
-      "camps": "Victims' families and human rights groups call it long-awaited justice. Duterte's supporters, still many in the Philippines, say he made streets safer and call the trial foreign interference. His lawyers argue the ICC has no right to try him because the Philippines left the court in 2019.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo",
-      "published": "2026-11-30",
+      "headline": "Russian strikes on Kyiv kill at least five and damage the British ambassador's home",
+      "dek": "The UK says all staff are safe and calls the attack 'reckless'. It seems shrapnel from a downed drone hit the residence.",
+      "caveman": "Russia has been at war with Ukraine since its full invasion in 2022. Early on Tuesday, Kyiv, Ukraine's capital, woke to explosions after a night of air-raid alarms and three waves of missile warnings. At least five people were killed. The home of the UK's ambassador (top diplomat), Neil Crompton, was damaged. UK Prime Minister Andy Burnham said all staff were safe and accused Russia of a 'complete disregard for peace'. Defence Secretary Wes Streeting said the house was probably not targeted: a drone was shot down and its shrapnel (flying metal pieces) fell on it. The UK said staff would not be moved out of Kyiv. Russia also hit a key Ukrainian bridge in a daytime attack the same day, the BBC reported.",
+      "why_it_matters": "Attacks on cities in winter hit power, heat and ordinary families. Damage near foreign embassies also raises the risk of the war pulling in other countries.",
+      "camps": "Ukraine and its allies call the strikes war crimes against civilians and want more air defence. Russia says it targets military and energy sites. Some in Europe push harder for peace talks, while others say pressure on Moscow must grow first.",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/dec/01/russia-launches-mass-missile-and-drone-strikes-on-ukraine",
+      "published": "2026-12-01",
       "image": "images/wd-pol-2.jpg",
-      "image_alt": "Rodrigo Duterte at the International Criminal Court",
-      "image_credit": "Image via BBC News",
+      "image_alt": "A firefighter puts out a burning car after a Russian missile strike in Kyiv",
+      "image_credit": "Photo: Thomas Peter / Reuters (via The Guardian)",
       "terms": [
         {
-          "term": "International Criminal Court",
-          "explain": "A world court in The Hague that tries people for genocide, war crimes and crimes against humanity.",
+          "term": "ambassador",
+          "explain": "A country's top diplomat in another country.",
           "aliases": [
-            "ICC"
+            "embassy"
           ]
         },
         {
-          "term": "crimes against humanity",
-          "explain": "Serious crimes, like murder, carried out as part of a wide attack on ordinary people.",
+          "term": "shrapnel",
+          "explain": "Sharp metal pieces that fly out from an explosion.",
           "aliases": []
         },
         {
-          "term": "extrajudicial killing",
-          "explain": "Killing someone without any trial or legal process.",
+          "term": "air defence",
+          "explain": "Weapons that shoot down missiles and drones.",
           "aliases": [
-            "extrajudicial killings"
+            "air defense"
           ]
         },
         {
-          "term": "plead not guilty",
-          "explain": "To formally say in court that you did not commit the crime.",
+          "term": "drone",
+          "explain": "An aircraft with no pilot on board; some carry explosives.",
           "aliases": [
-            "pleaded not guilty"
+            "drones"
           ]
         }
       ]
@@ -461,24 +471,71 @@
       "id": "wd-pol-3",
       "section": "world",
       "category": "politics",
-      "headline": "Kim Jong Un heads to China to meet Xi Jinping, two weeks before Xi meets Trump",
-      "dek": "North Korea's leader left by private train. Some think Beijing may help set up a new Trump-Kim meeting, but experts say China's influence is limited.",
-      "caveman": "North Korea is a closed country with nuclear weapons, and China is its most important friend. State media in both countries say North Korean leader Kim Jong Un is visiting China at the invitation of President Xi Jinping, his third trip there since last October. He left by private train on Tuesday and is expected home Thursday. The timing matters: in two weeks Xi flies to the G20 summit in Florida to meet US President Donald Trump, who has often said he wants to meet Kim again. Their last big talks, in Hanoi in 2019, collapsed. Since then North Korea has built more nuclear weapons and missiles. Last week, its state media showed Kim inspecting nuclear warheads and called its nuclear status 'irreversible'.",
-      "why_it_matters": "North Korea's nukes threaten South Korea, Japan and beyond. Any new US-North Korea talks could change security in East Asia, including around Taiwan.",
-      "camps": "Some analysts see China positioning itself as a peace-maker before meeting Trump. South Korean expert Lim Eul-chul says China's ability to mediate is 'limited' because the US and North Korea are so far apart. Critics warn that talks without real disarmament steps could reward North Korea.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo",
-      "published": "2026-11-30",
+      "headline": "India's lower house votes to grow parliament by 50% and redraw the electoral map",
+      "dek": "Seats would rise from 543 to 850, with a third saved for women. Critics fear the new map will favour Modi's party.",
+      "caveman": "India's parliament has a lower house of elected MPs. On Tuesday it passed, with 363 votes, a package of bills to increase the number of MPs from 543 to 850 (50% more in every state) and let a committee redraw constituencies (voting districts) using the 2011 census. A third of seats would be reserved for women. Because it changes the constitution, it needed a two-thirds majority. Prime Minister Narendra Modi's BJP won after some opposition parties switched sides, following two days of chaotic debate. The government says it is needed because India's population has grown to almost 1.5 billion, and seats were last set using 1971 numbers, so each MP now represents about 2.5 million people. The upper house still has to approve it.",
+      "why_it_matters": "India is the world's biggest democracy. How its map is drawn decides how much power each region, and each party, has for decades.",
+      "camps": "The government calls it fair representation and a big step for women. Opponents, especially from southern states that slowed population growth, fear losing influence to the north where the BJP is strong, and warn of 'gerrymandering'.",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/dec/01/india-passes-bill-increase-number-mps-redraw-political-map-modi",
+      "published": "2026-12-01",
       "image": "images/wd-pol-3.jpg",
-      "image_alt": "Kim Jong Un speaking at a podium in front of North Korean flags",
-      "image_credit": "Image via BBC News",
+      "image_alt": "Indian Prime Minister Narendra Modi speaking in front of an Indian flag",
+      "image_credit": "Photo: Pyotr Kovalev / Pool Sputnik Kremlin / AP (via The Guardian)",
       "terms": [
         {
-          "term": "state media",
-          "explain": "News outlets controlled by the government.",
+          "term": "lower house",
+          "explain": "The main elected chamber of a parliament.",
           "aliases": [
-            "KCNA"
+            "Lok Sabha"
           ]
+        },
+        {
+          "term": "delimitation",
+          "explain": "Redrawing the borders of voting districts.",
+          "aliases": [
+            "redraw constituencies"
+          ]
+        },
+        {
+          "term": "gerrymandering",
+          "explain": "Drawing voting maps on purpose to help one party win.",
+          "aliases": []
+        },
+        {
+          "term": "constitutional amendment",
+          "explain": "A change to a country's highest law; usually needs a big majority.",
+          "aliases": []
+        },
+        {
+          "term": "BJP",
+          "explain": "Bharatiya Janata Party, Modi's Hindu-nationalist ruling party.",
+          "aliases": [
+            "Bharatiya Janata Party"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wd-pol-4",
+      "section": "world",
+      "category": "politics",
+      "headline": "Xi Jinping promises 'firm support' to Kim Jong Un on his first state visit to China",
+      "dek": "It is the first state visit by a North Korean leader since Kim's grandfather in 1982, and comes before Xi meets Trump at the G20.",
+      "caveman": "A 'state visit' is the most formal kind of visit between countries, with full ceremonies. North Korea's leader Kim Jong Un arrived in Beijing by armoured train and walked a red carpet with his wife, Ri Sol-ju, at the Great Hall of the People. Chinese leader Xi Jinping said China's 'firm support' for Kim 'will not change'. Kim has visited China before, but those were 'working visits', often kept secret. The last North Korean state visit was by his grandfather Kim Il Sung in 1982. The trip comes after Xi, Trump and Putin met in Shenzhen in November, where, the BBC understands, a Trump-Kim meeting was tried but did not happen. Xi will go to Florida for the G20 summit in two weeks. Meanwhile, North Korea keeps growing its nuclear weapons and calls them an 'irreversible reality'.",
+      "why_it_matters": "North Korea's nuclear weapons threaten East Asia, including Japan and South Korea. China is North Korea's main friend, so their closeness affects any peace talks.",
+      "camps": "Some analysts think China wants to be the go-between for Washington and Pyongyang. Others say China's influence over Kim is limited. Human rights groups note that warm ties ignore North Korea's harsh treatment of its people.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo",
+      "published": "2026-12-01",
+      "image": "images/wd-pol-4.jpg",
+      "image_alt": "Kim Jong Un and Xi Jinping shake hands, with their wives beside them, in front of Chinese and North Korean flags",
+      "image_credit": "Photo: Reuters (via BBC News)",
+      "terms": [
+        {
+          "term": "state visit",
+          "explain": "The most formal visit by a leader to another country.",
+          "aliases": []
         },
         {
           "term": "denuclearisation",
@@ -489,57 +546,13 @@
         },
         {
           "term": "G20",
-          "explain": "A group of the world's 20 biggest economies whose leaders meet every year.",
+          "explain": "A group of the 20 biggest economies whose leaders meet every year.",
           "aliases": []
         },
         {
-          "term": "warhead",
-          "explain": "The explosive part of a missile, which can be nuclear.",
-          "aliases": [
-            "warheads"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "wd-pol-4",
-      "section": "world",
-      "category": "politics",
-      "headline": "Senate Democrats pick their leader in a secret vote today: Schumer vs. Van Hollen. What does the job even do?",
-      "dek": "Democrats take control of the Senate in January. Chris Van Hollen is challenging Chuck Schumer and wants to reform the filibuster.",
-      "caveman": "The US Senate has 100 members. The party with more seats picks a 'majority leader', who decides which bills get a vote and when, plans strategy and keeps the party together. A former leader called it 'herding cats'. After winning the midterm elections, Democrats will control the Senate from January. On Tuesday, Senate Democrats vote by secret ballot on who leads them. Chuck Schumer of New York has led them for years. Chris Van Hollen of Maryland is challenging him, and says he wants to change the 'anti-democratic' filibuster, a rule that usually means most bills need 60 votes, not 51, to pass. NPR explains the job has a lot of power but little ceremony.",
-      "why_it_matters": "Whoever wins will shape what laws Democrats push, from health care subsidies to tech rules, and how they deal with President Trump.",
-      "camps": "Schumer's backers value his experience and fundraising. Van Hollen's supporters, many progressives, want a fresh face who will fight harder and change Senate rules. Republicans warn that weakening the filibuster could backfire when they regain power.",
-      "source_name": "NPR",
-      "source_url": "https://www.npr.org/2026/11/30/nx-s1-6045928/senate-majority-leader-chuck-schumer-chris-van-hollen",
-      "published": "2026-11-30",
-      "image": "images/wd-pol-4.jpg",
-      "image_alt": "Senators Chuck Schumer and Chris Van Hollen",
-      "image_credit": "Image via NPR",
-      "terms": [
-        {
-          "term": "majority leader",
-          "explain": "The leader of the party with the most seats in the Senate, who controls the schedule.",
-          "aliases": [
-            "Senate majority leader"
-          ]
-        },
-        {
-          "term": "filibuster",
-          "explain": "A Senate rule that lets a minority block most bills unless 60 of 100 senators agree to move on.",
+          "term": "Pyongyang",
+          "explain": "North Korea's capital, often used to mean its government.",
           "aliases": []
-        },
-        {
-          "term": "secret ballot",
-          "explain": "A vote where nobody sees how each person voted.",
-          "aliases": []
-        },
-        {
-          "term": "Senate",
-          "explain": "The upper chamber of the US Congress, with two senators per state.",
-          "aliases": [
-            "upper chamber"
-          ]
         }
       ]
     },
@@ -547,43 +560,39 @@
       "id": "wd-lit-1",
       "section": "world",
       "category": "literature",
-      "headline": "Hot: Isabel Allende's whole archive heads to the New York Public Library",
-      "dek": "Letters, drafts and notebooks from the 1960s to 2025, including tens of thousands of letters with her mother and her late daughter Paula.",
-      "caveman": "An 'archive' is a collection of a writer's papers: drafts, letters, notes. The New York Public Library (NYPL) has acquired the complete archive of Chilean-American novelist Isabel Allende, 84, the most widely read living Spanish-language novelist. Since her 1982 debut, The House of the Spirits, she has written more than 30 books and sold more than 80 million copies. She left Chile in 1975, two years after General Augusto Pinochet's coup overthrew her cousin, President Salvador Allende, and now lives in California. The archive includes unpublished drafts, notebooks, research notes, and tens of thousands of letters between Allende and her mother, Panchita, and her daughter Paula, who died young and inspired her memoir Paula. Scholars and fans will be able to study them in New York.",
-      "why_it_matters": "It keeps a major immigrant writer's life in a free public library in the US, open to anyone, not locked away privately.",
-      "camps": "Readers and scholars celebrate the access. Some in Latin America may wish such archives stayed closer to home. Libraries argue that public US institutions can preserve and share them widely.",
+      "headline": "NPR's December picks: Antarctica, AI 'overlords' and a memoir of grief",
+      "dek": "Kim Stanley Robinson, Stephanie Krzywonos, Zachary Mason, Toby Walsh and Matthew Salesses lead a quiet month.",
+      "caveman": "December is usually slow for new books, because big prizes are over and readers are busy with holidays. Still, NPR picked five books to watch. Science-fiction star Kim Stanley Robinson's The Best Journey in the World is a funny, curious account of his own trip to Antarctica. Stephanie Krzywonos's debut memoir The Blue Hours tells of her six summers and one winter at McMurdo Station there, mixing grief, grit and awe. Zachary Mason, compared to Italo Calvino, writes stories from the point of view of AI in a future where humans have been left behind. Toby Walsh, an AI professor, asks what happens when machines outsmart us in God AI. And novelist Matthew Salesses, adopted from Korea as a toddler, writes about grief after his wife's death from cancer.",
+      "why_it_matters": "Hot right now: cold places and thinking machines. These picks show what worries and fascinates American readers at the end of 2026.",
+      "camps": "Who's hot: Robinson and Mason, who both appear on several lists this week. Who's not: big blockbusters, which publishers rarely release in December. Some readers are tired of AI themes; others say fiction is the best way to make sense of them.",
       "source_name": "NPR",
-      "source_url": "https://www.npr.org/2026/11/30/nx-s1-6036800/isabel-allende-archive-new-york-public-library",
-      "published": "2026-11-30",
+      "source_url": "https://www.npr.org/2026/12/01/nx-s1-6058240/new-books-december",
+      "published": "2026-12-01",
       "image": "images/wd-lit-1.jpg",
-      "image_alt": "Isabel Allende seated next to her books",
-      "image_credit": "Photo: Philippe Marcou / AFP via Getty Images (via NPR)",
+      "image_alt": "Covers of five new December books, including God AI and The Best Journey in the World",
+      "image_credit": "Image: NPR",
       "terms": [
         {
-          "term": "archive",
-          "explain": "A collection of someone's papers, letters and drafts, kept for study.",
-          "aliases": [
-            "archives"
-          ]
-        },
-        {
-          "term": "acquire",
-          "explain": "To get or buy something, often for a collection.",
-          "aliases": [
-            "acquired"
-          ]
-        },
-        {
-          "term": "coup",
-          "explain": "When a group, often the military, takes power by force.",
-          "aliases": [
-            "military coup"
-          ]
-        },
-        {
           "term": "memoir",
-          "explain": "A book about the author's own life.",
+          "explain": "A true story someone writes about their own life.",
           "aliases": []
+        },
+        {
+          "term": "debut",
+          "explain": "A first book or first public work.",
+          "aliases": []
+        },
+        {
+          "term": "McMurdo Station",
+          "explain": "The biggest US research base in Antarctica.",
+          "aliases": []
+        },
+        {
+          "term": "TBR",
+          "explain": "\"To be read\": the pile of books you plan to read.",
+          "aliases": [
+            "to-be-read"
+          ]
         }
       ]
     },
@@ -591,38 +600,42 @@
       "id": "wd-lit-2",
       "section": "world",
       "category": "literature",
-      "headline": "Hot: Carla Lalli's 'Food Is a Feeling', a cookbook-memoir that starts the night she told her kids about her divorce",
-      "dek": "The former Bon Appétit food director mixes personal essays with recipes, including cooking for one after a 24-year marriage ended.",
-      "caveman": "Carla Lalli used to be food director at the magazine Bon Appétit. A few years ago, she and her husband decided to end their 24-year marriage. She had to choose what to cook on the night they told their kids. Takeout felt too sad, and she did not want to ruin her kids' favourite meal by linking it to bad news. So she made pork chops: eating together meant 'something was still normal'. That story opens her new book, Food Is a Feeling, part cookbook and part memoir. It is made of personal essays and favourite recipes, including what she learned cooking just for herself after the divorce. NPR spoke with her about rethinking the 'rules' of cooking.",
-      "why_it_matters": "Cookbook-memoirs are a big trend in US publishing. This one speaks to anyone getting through a hard change at home.",
-      "camps": "Fans like that it treats cooking as emotional care, not just technique. Some critics find the cookbook-memoir mix uneven, saying essays and recipes pull in different directions.",
-      "source_name": "NPR",
-      "source_url": "https://www.npr.org/2026/11/30/nx-s1-6054026/carla-lalli-food-is-a-feeling",
-      "published": "2026-11-30",
-      "image": "images/wd-lit-2.jpg",
-      "image_alt": "Portrait of chef and author Carla Lalli",
-      "image_credit": "Image via NPR",
+      "headline": "Bosnian refugee Admir Skodo wins the 2026 Kellman Prize for new immigrant writing",
+      "dek": "The US prize from Restless Books goes to his debut story collection, Comedy and Slaughter, due out in 2028.",
+      "caveman": "The Kellman Prize, run by the Brooklyn publisher Restless Books, is for a first book by a first-generation immigrant (someone who moved to a new country themselves). Lit Hub announced this year's winner: Admir Skodo, for his debut short-story collection Comedy and Slaughter, which will be published in 2028. Skodo was born in a small town in eastern Bosnia and fled with his family during the Bosnian War; they got asylum in Sweden in 1992. He has since lived in Italy, California and now Belgium, and works as an expert on migration politics. His stories follow refugees and migrants through the absurd, the tragic and sometimes the magical as they try to rebuild themselves in new places. Judges Terry Hong and Anderson Tepper called him 'a special, original talent'. One story, 'Lucky Magarac Killing It', can be read in the magazine The Common.",
+      "why_it_matters": "Who's hot: immigrant and refugee voices. At a time of fierce US fights over immigration, prizes like this help new voices break in.",
+      "camps": "Supporters say such prizes open doors that publishing often keeps shut. Some critics argue identity-based prizes can box writers in; fans reply that the prize rewards the writing, and the stories speak for themselves.",
+      "source_name": "Literary Hub",
+      "source_url": "https://lithub.com/announcing-the-winner-of-the-restless-books-2026-kellman-prize-for-new-immigrant-writing/",
+      "published": "2026-12-01",
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
       "terms": [
         {
-          "term": "memoir",
-          "explain": "A book about the author's own life.",
-          "aliases": []
-        },
-        {
-          "term": "cookbook",
-          "explain": "A book of recipes.",
-          "aliases": []
-        },
-        {
-          "term": "food director",
-          "explain": "The editor in charge of food coverage and recipes at a magazine.",
-          "aliases": []
-        },
-        {
-          "term": "personal essay",
-          "explain": "A short piece of writing about the author's own experience and thoughts.",
+          "term": "first-generation immigrant",
+          "explain": "Someone who was born in one country and moved to another.",
           "aliases": [
-            "essays"
+            "immigrant"
+          ]
+        },
+        {
+          "term": "asylum",
+          "explain": "Protection a country gives to people fleeing danger at home.",
+          "aliases": [
+            "refugee"
+          ]
+        },
+        {
+          "term": "debut",
+          "explain": "A first book or first public work.",
+          "aliases": []
+        },
+        {
+          "term": "short-story collection",
+          "explain": "A book made of several separate short stories.",
+          "aliases": [
+            "collection"
           ]
         }
       ]
@@ -631,41 +644,39 @@
       "id": "wd-lit-3",
       "section": "world",
       "category": "literature",
-      "headline": "December paperbacks: Julian Barnes's autofiction, poets answering Taylor Swift, and John Sayles on Ford's workers",
-      "dek": "Lit Hub's list of 13 new paperbacks this month mixes fiction, nonfiction and poetry, for readers ending a hard year.",
-      "caveman": "When a hardcover book does well, a cheaper 'paperback' edition usually comes out about a year later. Literary Hub picked 13 new paperbacks out in December. Highlights: Departure(s) by Julian Barnes, which reviewers call 'autofiction' (a novel built from the author's real life) mixing medical memoir and a missed love story; a poetry collection of poets responding to Taylor Swift's lyrics; filmmaker and novelist John Sayles's big novel about Brazilian and American workers at the Ford Motor Company from the 1920s to 1940s; and new scholarship on left-out voices from anti-slavery movements. The editor admits fewer books come out in December, but hopes reading helps people 'make it through' the year.",
-      "why_it_matters": "Paperbacks are how most readers actually buy books: cheaper and easier to carry. These lists shape holiday buying.",
-      "camps": "Fans love the range, from Swift-inspired poetry to labour history. Some literary purists roll their eyes at poetry tied to pop stars; others say it brings new readers to poems.",
+      "headline": "Zachary Mason spent 15 years on Fabrications, stories told by AI narrators",
+      "dek": "The author of The Lost Books of the Odyssey tells Lit Hub why he wanted to imagine the myths machines tell themselves.",
+      "caveman": "A 'narrator' is the voice telling a story. Zachary Mason, an American writer and computer scientist best known for The Lost Books of the Odyssey (a playful retelling of Homer that became a New York Times bestseller), has a new collection, Fabrications: 15 stories narrated by AIs. In an interview with Lit Hub's Jane Ciabattari, he said the idea came right after his first book: to write the stories AIs would tell themselves, 'their mythology', in the spirit of Calvino's Cosmicomics and Lem's Cyberiad. 'It didn't work at all' at first, he said, and only after more than a decade did he suddenly see how to make it work. 'It took fifteen years, which is a long time for me. Usually it's just ten,' he joked. He almost called it The Machine Edda, after old Norse myths.",
+      "why_it_matters": "Who's hot: Mason is on several December lists. As AI enters daily life, literary writers are using fiction to imagine how machines might 'think'.",
+      "camps": "Admirers say Mason makes AI strange and human at once, without hype. Some readers are tired of AI stories and worry about AI replacing writers; others say serious fiction is exactly where these fears should be explored.",
       "source_name": "Literary Hub",
-      "source_url": "https://lithub.com/julian-barnes-and-poets-on-taylor-swift-13-new-books-out-in-paperback-this-december/",
-      "published": "2026-11-30",
+      "source_url": "https://lithub.com/zachary-mason-on-writing-in-the-voice-of-ai/",
+      "published": "2026-12-01",
       "image": "images/wd-lit-3.jpg",
-      "image_alt": "Painted portrait of a red-haired woman, from one of the featured book covers",
-      "image_credit": "Image via Literary Hub",
+      "image_alt": "Author Zachary Mason in a dark coat against a pale background",
+      "image_credit": "Photo: Kai Parviainen (via Literary Hub)",
       "terms": [
         {
-          "term": "paperback",
-          "explain": "A cheaper soft-cover edition of a book.",
-          "aliases": [
-            "paperbacks"
-          ]
-        },
-        {
-          "term": "autofiction",
-          "explain": "Fiction closely based on the author's own life.",
+          "term": "narrator",
+          "explain": "The voice that tells a story.",
           "aliases": []
         },
         {
-          "term": "scholarship",
-          "explain": "Serious academic research and writing.",
+          "term": "mythology",
+          "explain": "A collection of traditional stories a group tells about itself and the world.",
+          "aliases": [
+            "myth"
+          ]
+        },
+        {
+          "term": "retelling",
+          "explain": "A new version of an old story.",
           "aliases": []
         },
         {
-          "term": "anti-slavery movement",
-          "explain": "The campaign to end slavery, also called abolition.",
-          "aliases": [
-            "abolition"
-          ]
+          "term": "Edda",
+          "explain": "Old Norse (Viking-era) books of myths and poems.",
+          "aliases": []
         }
       ]
     },
@@ -673,41 +684,41 @@
       "id": "wd-lit-4",
       "section": "world",
       "category": "literature",
-      "headline": "Book-to-screen in December: Netflix's new 'Pride and Prejudice' (Dec 3) and Jhumpa Lahiri's 'Unaccustomed Earth' as TV (Dec 17)",
-      "dek": "Lit Hub's streaming guide: Emma Corrin plays Elizabeth Bennet; Lahiri's 2008 stories become a family drama starring Freida Pinto.",
-      "caveman": "An 'adaptation' turns a book into a film or show. Literary Hub's monthly guide picks the most bookish things coming to streaming in December. Top picks: on Netflix from December 3, a six-part Pride and Prejudice miniseries written by Dolly Alderton, with Emma Corrin as Elizabeth Bennet, Jack Lowden as Mr Darcy, and Olivia Colman and Rufus Sewell as Mr and Mrs Bennet; and, from December 17 on Netflix, a series built from Jhumpa Lahiri's 2008 story collection Unaccustomed Earth, which the showrunner Madhuri Shekar turned into one drama about two linked families, with Freida Pinto as a mother who moves from Mumbai back to Cambridge, Massachusetts after a breast cancer diagnosis. There is also La Bola Negra, a Cannes-winning queer war epic inspired by an unfinished Federico García Lorca work, plus nostalgic picks like Coyote Ugly and A Knight's Tale.",
-      "why_it_matters": "Adaptations send lots of new readers back to the original books, and they decide which authors stay famous.",
-      "camps": "Austen fans are excited but some ask if the world needs another Pride and Prejudice. Lahiri readers will watch closely to see if quiet short stories survive being turned into TV drama.",
+      "headline": "Lit Hub's 'new books out today': Kim Stanley Robinson, a Pitchfork history and more",
+      "dek": "Even in quiet December, 20 books landed on Tuesday, from an Antarctic memoir to the story of the music site Pitchfork.",
+      "caveman": "Lit Hub lists the new books published in the US each week. On Tuesday, 1 December, its list of 20 included Kim Stanley Robinson's Antarctic story The Best Journey in the World, Ryan Schreiber's Weird Era: How Pitchfork Changed Music Forever (Schreiber founded Pitchfork, the indie music review site), an early novel by Nobel winner Olga Tokarczuk newly translated into English (Primeval and Other Times), a new short work by Colm Tóibín, Zachary Mason's AI story collection Fabrications, Olivia Judson's science book The Co-Creation about how Earth and life shaped each other, Jonathan Fennell's history of the Second World War, and a novel called Wild Aster. Lit Hub notes that December is mostly 'best of the year' lists, so these releases can get less attention.",
+      "why_it_matters": "Who's hot: music nostalgia (Pitchfork) and climate-adjacent nonfiction. A quick way to see what American publishers bet on at year's end.",
+      "camps": "Publishers like December for steady sellers and gift books. Some authors say a December release gets lost behind year-end lists; others like the quieter field.",
       "source_name": "Literary Hub",
-      "source_url": "https://lithub.com/the-literary-film-tv-you-need-to-stream-in-december-2026/",
-      "published": "2026-11-30",
+      "source_url": "https://lithub.com/colm-toibin-olga-tokarczuk-kim-stanley-robinson-and-more-20-new-books-out-today/",
+      "published": "2026-12-01",
       "image": "images/wd-lit-4.jpg",
-      "image_alt": "Still from the new Pride and Prejudice series: Elizabeth and Mr Darcy",
-      "image_credit": "Image via Literary Hub",
+      "image_alt": "Lit Hub's header illustration for its new-books list",
+      "image_credit": "Image: Literary Hub",
       "terms": [
         {
-          "term": "adaptation",
-          "explain": "A film or TV version of a book.",
+          "term": "indie",
+          "explain": "Independent: not owned by a big company; also a style of alternative music.",
           "aliases": [
-            "adapted"
+            "independent"
           ]
         },
         {
-          "term": "miniseries",
-          "explain": "A TV series with a fixed, small number of episodes.",
+          "term": "nonfiction",
+          "explain": "Writing about real facts and events.",
           "aliases": []
         },
         {
-          "term": "showrunner",
-          "explain": "The person in charge of making a TV series.",
-          "aliases": []
-        },
-        {
-          "term": "streaming",
-          "explain": "Watching shows online on services like Netflix.",
+          "term": "translated",
+          "explain": "Changed from one language into another.",
           "aliases": [
-            "streamer"
+            "translation"
           ]
+        },
+        {
+          "term": "Pitchfork",
+          "explain": "An influential US music review website started in the mid-1990s.",
+          "aliases": []
         }
       ]
     },
@@ -715,115 +726,23 @@
       "id": "wd-soc-1",
       "section": "world",
       "category": "society",
-      "headline": "Attacks on women's and LGBTQ rights have reached 'fever pitch', global leaders warn",
-      "dek": "Almost two dozen former presidents, lawyers and campaigners told the Guardian the backlash is organised, well funded and a threat to democracy.",
-      "caveman": "'Gender equality' means women and men having the same rights and chances. 'Reproductive rights' include deciding if and when to have children, and access to things like contraception and abortion. Almost two dozen well-known figures, including former presidents, lawyers and campaign leaders, told the Guardian that attacks on these rights, and on the rights of gay and other marginalised people, have reached 'fever pitch' around the world. They say networks with strong beliefs are working to weaken democratic institutions and undo protections. Winnie Byanyima, head of UNAids, said the pushback is 'organised', 'well funded' and 'geopolitical', and is also hurting the fight against HIV. She said fewer than 5% of world leaders even mentioned this backlash in major speeches. The group wants leaders to change unjust laws and fund frontline women's groups.",
-      "why_it_matters": "When women's rights shrink, so do safety, health care and political voice for half the population, and often democracy itself.",
-      "camps": "Rights groups see a coordinated global campaign that must be resisted. Religious and conservative groups pushing these changes say they are defending traditional family values and national culture. Some governments argue these are matters for each country to decide, not for international bodies.",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/global-development/2026/nov/30/assault-on-womens-rights-has-reached-fever-pitch-leaders-warn",
-      "published": "2026-11-30",
-      "image": "images/wd-soc-1.jpg",
-      "image_alt": "Illustration about the global backlash against women's rights",
-      "image_credit": "Illustration: Jenya Polosina / The Guardian",
-      "terms": [
-        {
-          "term": "gender equality",
-          "explain": "Women, men and people of all genders having the same rights and opportunities.",
-          "aliases": [
-            "gender-equality"
-          ]
-        },
-        {
-          "term": "reproductive rights",
-          "explain": "The right to decide about having children, including access to contraception and abortion.",
-          "aliases": [
-            "sexual and reproductive health"
-          ]
-        },
-        {
-          "term": "backlash",
-          "explain": "A strong reaction against progress or change.",
-          "aliases": [
-            "pushback"
-          ]
-        },
-        {
-          "term": "UNAids",
-          "explain": "The United Nations programme that leads the global fight against HIV and Aids.",
-          "aliases": [
-            "UNAIDS"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "wd-soc-2",
-      "section": "world",
-      "category": "society",
-      "headline": "Secret UAE drone strikes with US help are killing civilians in Somalia, Guardian investigation finds",
-      "dek": "The US quietly stopped declaring its own strikes in Puntland six months ago. Local officials say the UAE has kept bombing from a base it shares with the US.",
-      "caveman": "Somalia, in the Horn of Africa, has fought armed groups for years. In Puntland, a region in the north that mostly runs itself, Islamic State (IS) fighters hide in the mountains. The US military's Africa command (Africom) used to announce its airstrikes there, but its last declared strike was on 6 May 2026, and it stopped without explanation. A Guardian investigation found that the United Arab Emirates (UAE), a US ally in the Gulf, has been carrying out undeclared drone strikes from an airbase in northern Somalia that it shares with the US, and these strikes have apparently killed civilians. Puntland security officials say the UAE strikes often, with US support, and that they 'picked up' a year ago. Neither the UAE nor the US will share details; the UAE did not respond.",
-      "why_it_matters": "When nobody admits to a strike, families of civilian victims cannot get answers, compensation or justice.",
-      "camps": "US and Puntland officials see strikes as needed to stop IS. Human rights groups say secret 'ghost strikes' avoid the rules meant to protect civilians, and want both countries to be open and investigate. Some Somalis protest that foreign powers are fighting on their land without accountability.",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
-      "published": "2026-11-30",
-      "image": "images/wd-soc-2.jpg",
-      "image_alt": "Patch on the sleeve of a US Africa Command uniform",
-      "image_credit": "Photo: Combined Joint Task Force – Horn of Africa (via The Guardian)",
-      "terms": [
-        {
-          "term": "drone strike",
-          "explain": "An attack by a pilotless aircraft, controlled from far away.",
-          "aliases": [
-            "drone strikes",
-            "airstrike"
-          ]
-        },
-        {
-          "term": "Africom",
-          "explain": "US Africa Command: the part of the US military that runs operations in Africa.",
-          "aliases": [
-            "US Africa command"
-          ]
-        },
-        {
-          "term": "civilian",
-          "explain": "A person who is not a soldier or fighter.",
-          "aliases": [
-            "civilians"
-          ]
-        },
-        {
-          "term": "Puntland",
-          "explain": "A semi-independent region in northern Somalia.",
-          "aliases": []
-        }
-      ]
-    },
-    {
-      "id": "wd-soc-3",
-      "section": "world",
-      "category": "society",
-      "headline": "'I nearly lost my life': survivors of deadly boat crossings from West Africa to the Canary Islands",
-      "dek": "About 1,000 people a year die trying the 1,600km Atlantic route to Spain's islands. One Gambian woman has tried twice and says she won't go again.",
-      "caveman": "The Canary Islands are Spanish islands off the coast of West Africa. Because they are part of Europe, many people from countries like The Gambia and Senegal try to reach them by small wooden boats, a trip of about 1,000 miles (1,600km) that can take two weeks. On New Year's Eve, Kaddy Jammeh, 26, was on a boat with about 200 people, including around 50 women, children and pregnant women, when it capsized off The Gambia's coast. At least seven people died and many went missing. It was her second attempt; she had hoped to escape money problems at home. The International Organization for Migration says around 1,000 people a year have died on this route in recent years, though the real number is unknown. A father told the BBC he still doesn't know what happened to his daughter.",
-      "why_it_matters": "Behind migration numbers are real people, many of them young women, risking everything because they see no future at home.",
-      "camps": "European governments focus on stopping smugglers and boats. Human rights groups argue that without safe, legal routes, people will keep risking deadly journeys. In Gambia, some push for more jobs and support so young people can stay.",
+      "headline": "More than 220 migrants die when a boat to Spain's Canary Islands capsizes off Mauritania",
+      "dek": "Only 171 of 395 people survived, a Senegalese official said. Many families in the town of Bargny are in mourning.",
+      "caveman": "The Atlantic route from West Africa to Spain's Canary Islands is one of the deadliest migration routes in the world. At least 224 people died after a boat carrying migrants from Senegal capsized (turned over) near the Mauritanian city of Nouadhibou, a Senegalese official told the BBC. The boat left from the coastal town of Bargny; of 395 people on board, only 171 survived. The UN refugee agency says more than 8,200 migrants reached the Canary Islands in just the first 12 days of November, about three times the total for all of November last year. Many people leave to escape conflict, authoritarian rule or poverty; in Senegal, an economic crisis and high youth unemployment are pushing many young people to go. Senegal's president has urged people not to risk the crossing.",
+      "why_it_matters": "Behind migration numbers are real families. The surge shows how poverty and lack of jobs can push young people to risk their lives.",
+      "camps": "Rights groups want safe, legal routes to Europe so people don't need smugglers. Some European governments focus on stopping boats and deals with African countries. African leaders say more jobs at home are the real answer.",
       "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm792ldwj01do",
-      "published": "2026-11-30",
-      "image": "images/wd-soc-3.jpg",
-      "image_alt": "A woman in a headscarf looking out at the sea",
-      "image_credit": "Photo: Gift Ufoma / BBC",
+      "source_url": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o",
+      "published": "2026-12-01",
+      "image": "images/wd-soc-1.jpg",
+      "image_alt": "Wooden boats pulled up on a beach in West Africa",
+      "image_credit": "Photo: AFP via Getty Images (via BBC News)",
       "terms": [
         {
           "term": "migrant",
-          "explain": "A person who moves from one country or place to another.",
+          "explain": "A person who moves to another place or country, often for work or safety.",
           "aliases": [
-            "migrants",
-            "migration"
+            "migrants"
           ]
         },
         {
@@ -834,18 +753,101 @@
           ]
         },
         {
+          "term": "Canary Islands",
+          "explain": "Spanish islands off north-west Africa, a common goal for migrant boats.",
+          "aliases": []
+        },
+        {
           "term": "smuggler",
-          "explain": "Someone who illegally takes people across borders for money.",
+          "explain": "Someone paid to move people across borders illegally.",
           "aliases": [
-            "smugglers"
+            "people smuggler"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wd-soc-2",
+      "section": "world",
+      "category": "society",
+      "headline": "Israeli rights group: 98% of Gaza's schools destroyed or damaged, and formal school still shut",
+      "dek": "B'Tselem says 19,200 school-age children have been killed in three years and calls the attack on education part of a genocide.",
+      "caveman": "B'Tselem is a well-known Israeli human rights group. Its new report says that over the past three years Israel has destroyed or damaged 98% of schools and 95% of universities and colleges in Gaza, and killed 19,200 school-age children. Even during a year of a so-called ceasefire, at least 327 children have been killed, it says. Formal schooling is still closed. Children study in tents or ruins, often for about two hours a day, facing unexploded bombs, attacks, disease and even snakes. A UN report in January warned that 335,000 children under five risk serious delays in development. B'Tselem's director Yuli Novak said this is 'part of the genocide' and is 'robbing an entire generation of its childhood'.",
+      "why_it_matters": "Education is how a society rebuilds after war. Losing years of school can shape children's whole lives and Gaza's future.",
+      "camps": "Rights groups and many UN experts call for an end to the destruction and real rebuilding. Israel's government rejects genocide accusations and has long said Hamas fighters use civilian buildings, including schools. Many people want both sides held to the laws of war.",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/global-development/2026/dec/01/israel-gaza-schools-children-btselem-human-rights-genocide",
+      "published": "2026-12-01",
+      "image": "images/wd-soc-2.jpg",
+      "image_alt": "Children walk to a makeshift 'school' among ruins in Jabaliya, Gaza",
+      "image_credit": "Photo: Faiz Qreqa / Middle East Images / AFP (via The Guardian)",
+      "terms": [
+        {
+          "term": "B'Tselem",
+          "explain": "An Israeli human rights group that documents abuses in the Palestinian territories.",
+          "aliases": []
+        },
+        {
+          "term": "genocide",
+          "explain": "Acts meant to destroy a national, ethnic, racial or religious group.",
+          "aliases": []
+        },
+        {
+          "term": "ceasefire",
+          "explain": "An agreement to stop fighting.",
+          "aliases": []
+        },
+        {
+          "term": "unexploded bombs",
+          "explain": "Bombs that did not go off and can still explode.",
+          "aliases": [
+            "unexploded ordnance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wd-soc-3",
+      "section": "world",
+      "category": "society",
+      "headline": "UN migration agency stops helping migrants the US deported to Cameroon",
+      "dek": "The IOM says Cameroon refused to improve conditions for people sent there who are not even Cameroonian.",
+      "caveman": "A 'third country' deportation means sending someone to a country that is not their own. Under President Trump's crackdown, the US has deported more than 25,000 migrants to such countries, according to recent figures. Cameroon agreed last year to take people from other nations, and the UN's International Organization for Migration (IOM) has been running their housing and support. Now the IOM told the BBC it is ending that help, because Cameroon refused to meet its 'red lines': respect for human rights, formal admission and papers, freedom of movement, and care. Rights groups say dozens of migrants have been deported from the US to Cameroon since January. The BBC asked Cameroon's government and the US Department of Homeland Security for comment.",
+      "why_it_matters": "When people are sent to a country they have no link to, they can end up stuck with no papers, money or protection.",
+      "camps": "The Trump administration says third-country deals speed up removals of people with no right to stay. Rights groups say the practice puts people in danger. Some host countries say they need more money and support to cope.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/crgqxz05zz1jo",
+      "published": "2026-12-01",
+      "image": "images/wd-soc-3.jpg",
+      "image_alt": "An ICE officer seen from behind, with \"POLICE ICE\" on the back of his vest",
+      "image_credit": "Photo: AFP via Getty Images (via BBC News)",
+      "terms": [
+        {
+          "term": "deport",
+          "explain": "To force someone to leave a country.",
+          "aliases": [
+            "deported",
+            "deportation"
+          ]
+        },
+        {
+          "term": "third country",
+          "explain": "A country that is neither the person's home nor the one sending them away.",
+          "aliases": [
+            "third-country"
           ]
         },
         {
           "term": "IOM",
-          "explain": "The International Organization for Migration, a UN agency.",
+          "explain": "International Organization for Migration, the UN agency for migration.",
           "aliases": [
             "International Organization for Migration"
           ]
+        },
+        {
+          "term": "red lines",
+          "explain": "Limits someone says they will not accept being crossed.",
+          "aliases": []
         }
       ]
     },
@@ -853,44 +855,42 @@
       "id": "wd-soc-4",
       "section": "world",
       "category": "society",
-      "headline": "Woman who accused Russell Brand of rape gives up anonymity to fight 'rape myths' in court",
-      "dek": "Saima Afzal, an MBE and former police official, says she felt 'buried alive' after a jury found Brand not guilty. She wants the justice system reformed.",
-      "caveman": "In the UK, people who report sexual crimes can stay anonymous for life. Saima Afzal chose to give that up. She had accused comedian Russell Brand of raping her at a Labour party conference in 1999. After a four-week trial, a jury found Brand not guilty; Brand said the sex was consensual. In an interview with Channel 4 News, Afzal said she wants to change the use of 'rape myths' in courtrooms, such as questions about what a woman was wearing or why she did not fight or run. She called her cross-examination 'extremely misogynistic, extremely intimidating'. Afzal, a survivor of forced marriage, was at the conference to campaign against male violence.",
-      "why_it_matters": "Survivors' groups say rape myths make victims afraid to report and make convictions rare. How courts question survivors affects whether they come forward.",
-      "camps": "Victims' advocates say courts must ban stereotype-based questioning. Defence lawyers say every accused person has the right to test evidence strongly, and Brand was cleared by a jury and is legally innocent. Many legal reformers look for ways to protect both a fair trial and dignity for complainants.",
+      "headline": "England's NHS tells health workers: ask everyone about domestic abuse, including men and older women",
+      "dek": "The first update in over a decade warns that stereotypes stop staff from spotting victims.",
+      "caveman": "'Domestic abuse' is when a partner or family member hurts or controls someone, by violence, threats, or controlling money or behaviour. Almost 5 million people in England and Wales experienced it in the last year, official figures say. Nice, the body that writes health guidelines, said some victims are missed because staff think men and older women are 'unlikely' victims, or assume abuse is 'part of the culture' in some ethnic minority communities. In the first update since 2014, more than a million health and social care staff will be told to create safe, private chances for anyone to talk about abuse, even when they come in for something unrelated. 'Assumptions about someone's age, disability, ethnicity, sex, sexual orientation... should never become a barrier,' said Nice adviser Dr Louise Sims.",
+      "why_it_matters": "Doctors and nurses are often the only outsiders a victim sees. Asking the right question at the right moment can save lives.",
+      "camps": "Survivor groups welcome a wider net. Some staff say they lack time and training to ask safely. Women's groups stress that women and girls remain most at risk, so resources for them must not shrink.",
       "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/society/2026/nov/30/woman-who-alleges-russell-brand-raped-her-criticises-use-of-myths-in-court",
-      "published": "2026-11-30",
+      "source_url": "https://www.theguardian.com/society/2026/dec/01/update-nhs-guidelines-domestic-abuse",
+      "published": "2026-12-01",
       "image": "images/wd-soc-4.jpg",
-      "image_alt": "Saima Afzal speaking to Channel 4 News",
-      "image_credit": "Photo: Channel 4 News (via The Guardian)",
+      "image_alt": "An older woman talking with a young doctor in a clinic room",
+      "image_credit": "Photo: andresr / Getty Images (via The Guardian)",
       "terms": [
         {
-          "term": "anonymity",
-          "explain": "Keeping your name secret.",
+          "term": "domestic abuse",
+          "explain": "Violence or control by a partner or family member.",
           "aliases": [
-            "anonymous"
+            "domestic violence"
           ]
         },
         {
-          "term": "rape myths",
-          "explain": "False, harmful beliefs about sexual assault, like blaming the victim for clothing or not fighting back.",
+          "term": "NHS",
+          "explain": "National Health Service, the UK's public health system.",
+          "aliases": []
+        },
+        {
+          "term": "Nice",
+          "explain": "National Institute for Health and Care Excellence, which writes health guidelines in England.",
           "aliases": [
-            "rape myth"
+            "NICE"
           ]
         },
         {
-          "term": "cross-examination",
-          "explain": "When the other side's lawyer questions a witness in court.",
+          "term": "coercive control",
+          "explain": "A pattern of controlling someone through threats, isolation or money.",
           "aliases": [
-            "cross-examined"
-          ]
-        },
-        {
-          "term": "acquittal",
-          "explain": "A court finding someone not guilty.",
-          "aliases": [
-            "not guilty"
+            "controlling behaviour"
           ]
         }
       ]
