@@ -1,57 +1,51 @@
 {
   "paper_name": "Field Notes",
-  "fetched_at": "2026-12-03T08:00:00+08:00",
-  "notes": "Thursday 3 Dec 2026 world issue (Taipei ~08:00). Window: Wed 2 Dec (US/Europe). Economy: where Buffett's $157bn goes; EVs outsell petrol cars in the EU for a full year; ADP: 76,000 US private jobs in November; Business Insider cuts a quarter of staff. Tech (US): what Jensen Huang admitted before his public Senate hearing; Anthropic encryption scare explained; Bernie Sanders calls AI a national emergency; Flock lays off 28% after surveillance backlash. Politics: Russian strikes kill 25, hit Kyiv opera and German embassy; PNG blocks Bougainville independence; Senate passes Epstein files bill; UAE quits Sudan Quad. Literature (US): NPR's 10 novels of 2026; Spotify's top audiobooks; Moshfegh film casting call; Lit Hub on the Year of the Classicist. Society: 50m people in modern slavery; rape-myth jury warnings in England and Wales; USDA SNAP rule; Unrwa fires 70 Gaza staff.",
+  "fetched_at": "2026-12-04T08:00:00+08:00",
+  "notes": "Friday 4 Dec 2026 world issue (Taipei ~08:00). Window: Thu 3 Dec (US/Europe). Economy: bitcoin falls 12% on encryption fears; Tesla–SpaceX merger push before Christmas; Vinted eyes €16bn valuation; Trump says Fed chair Warsh called him before expected hike. Tech (US): Jensen Huang's bruising Senate hearing; Microsoft's 60,000-worker buyout deadline; AI shopping agents barely bought anything on Black Friday; Amazon books 120 Blue Origin launches. Politics: India passes bills to expand parliament and redraw map; Norway ousts Nobel Peace Prize chair; at least 38 killed in Papua violence; Carney admits Canada will miss 2030 climate targets. Literature (US): Adrienne Kennedy dies at 95; George Saunders' Vigil audiobook; Black List Unpublished Novel Award winners; NPR Books We Love romance and sci-fi. Society: Senegal migrant boat tragedy; Gaza floods; ICE detainee hunger strikes; tech abuse at Australian workplaces.",
   "stories": [
     {
       "id": "wd-fin-1",
       "section": "world",
       "category": "economy",
-      "headline": "Where will Warren Buffett's $157bn go? Almost all of it to charity, not his kids",
-      "dek": "The famous investor, who died aged 96, promised that more than 99% of his wealth would go to good causes. His three children get less than 1%.",
-      "caveman": "'Philanthropy' means giving money away to help others. Warren Buffett, the world's most famous investor, has died aged 96, leaving an estimated $157bn. Twenty years ago he promised to slowly give away almost all of it. In 2010 he and his friend Bill Gates started the 'Giving Pledge', asking other billionaires to give at least half their wealth to charity. Forbes estimates Buffett had already given away more than $72bn, including $47bn to the Bill and Melinda Gates Foundation. In July he stopped giving to the Gates Foundation and began splitting gifts between four foundations run by his family. They fund things like college scholarships in Nebraska, food security and fighting human trafficking, and women's rights and social justice. Two weeks before he died he gave Berkshire Hathaway shares worth about $5.47bn to these foundations. He said his children already live comfortable lives and he trusts them '100%' to give wisely. He lived simply, staying in the same house for 60 years.",
-      "why_it_matters": "Buffett's money is one of the biggest pots of private charity ever. Where it goes could shape scholarships, food aid and anti-trafficking work for decades.",
-      "camps": "Admirers say Buffett showed how the super-rich can give back and live modestly. Critics of billionaire philanthropy argue that a few rich families should not decide which public problems get solved, and that fairer taxes would do more than voluntary giving.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o",
-      "published": "2026-12-02",
+      "headline": "Bitcoin falls 12% to its lowest level since August 2024 as encryption fears spread",
+      "dek": "After US spy agencies warned that AI is getting good at the hard maths that protects digital secrets, crypto investors rushed to sell.",
+      "caveman": "'Cryptography' is the maths that keeps digital things locked: your bank app, your messages, and also crypto coins like bitcoin. On Wednesday the US National Security Agency (NSA) and two other agencies said the newest AI models have solved some very hard maths problems, and this could have 'real implications' for the cryptography we use today. They also said there is no 'immediate and widespread threat'. On Thursday, big tech firms including Anthropic, Apple and Google backed the call to upgrade to stronger, 'post-quantum' protection. Crypto investors got scared. Bitcoin dropped about 12% to around $52,124, after touching $50,910, its lowest since August 2024. Ether, XRP and Solana also fell hard. More than $2bn of bets were automatically closed out ('liquidated') in 24 hours, which pushed prices down even more. One trader said there is 'no public evidence' the encryption behind bitcoin has been broken, but the industry does need to prepare.",
+      "why_it_matters": "Crypto is only as safe as the maths behind it. If people start to doubt that maths, prices can crash fast, and ordinary savers who bought late can lose a lot.",
+      "camps": "Some analysts say this is a panic sale on top of already weak sentiment, since no one has shown bitcoin's locks are broken. Others say the warning is a real wake-up call: bitcoin and ether both use a type of maths that will need upgrading, and doing that on a global network is slow and hard.",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+      "published": "2026-12-03",
       "image": "images/wd-fin-1.jpg",
-      "image_alt": "Warren Buffett smiling at a public event",
-      "image_credit": "Image: BBC News",
+      "image_alt": "A physical bitcoin coin in front of a falling price chart",
+      "image_credit": "Photo: Getty Images (via CNBC)",
       "terms": [
         {
-          "term": "philanthropy",
-          "explain": "Giving money, time or resources to help other people or good causes.",
+          "term": "cryptography",
+          "explain": "The maths used to lock and protect digital information so only the right people can read or use it.",
           "aliases": [
-            "philanthropist",
-            "philanthropic"
+            "encryption",
+            "cryptographic"
           ]
         },
         {
-          "term": "Giving Pledge",
-          "explain": "A promise, started by Buffett and Bill Gates in 2010, where billionaires agree to give at least half their wealth to charity.",
+          "term": "post-quantum",
+          "explain": "New kinds of encryption designed to stay safe even against future quantum computers and very strong AI.",
+          "aliases": [
+            "post-quantum cryptography"
+          ]
+        },
+        {
+          "term": "liquidation",
+          "explain": "When a trader who borrowed money to bet is forced to sell automatically because prices moved against them.",
+          "aliases": [
+            "liquidations",
+            "liquidated"
+          ]
+        },
+        {
+          "term": "NSA",
+          "explain": "National Security Agency: the US spy agency that handles codes, code-breaking and digital security.",
           "aliases": []
-        },
-        {
-          "term": "foundation",
-          "explain": "An organisation set up to hold money and give it out to charitable causes.",
-          "aliases": [
-            "foundations"
-          ]
-        },
-        {
-          "term": "Berkshire Hathaway",
-          "explain": "Buffett's giant company, which owns many businesses and big chunks of others.",
-          "aliases": [
-            "Berkshire"
-          ]
-        },
-        {
-          "term": "human trafficking",
-          "explain": "Moving or trapping people by force or trickery so they can be exploited, for example for forced work.",
-          "aliases": [
-            "trafficking"
-          ]
         }
       ]
     },
@@ -59,53 +53,45 @@
       "id": "wd-fin-2",
       "section": "world",
       "category": "economy",
-      "headline": "Electric cars outsold petrol cars in the EU over a full year for the first time",
-      "dek": "Battery cars took 23% of new car sales in the 12 months to October; petrol-only cars fell to 22%, a thinktank found.",
-      "caveman": "A 'battery electric vehicle' (BEV) runs only on a battery, with no petrol tank. For the first time, the EU bought more of these than petrol cars over a whole year, says Ember, an energy thinktank. In the 12 months to October 2026, BEVs were 23% of new cars registered, while petrol cars fell to 22%. Since August, electric cars have also outsold petrol and diesel cars combined each month, and they are on course to do that for a full year in 2027. France and Germany drove more than half the growth. Ember says the same shift is happening worldwide: BEV sales hit record shares in 49 of 56 countries it tracks. Fuel prices helped: Ember found Europe's electric cars saved $3.1bn of oil imports between March and August, when the US-Israel war on Iran made fuel very expensive. But the EU has tried to soften its plan to ban new petrol and diesel cars by 2035, after pressure from carmakers facing high costs and Chinese competition. Ford just announced it will stop making cars in Germany.",
-      "why_it_matters": "Cars are one of the biggest sources of pollution and oil demand. This milestone shows the switch is happening faster than many expected, which matters for jobs, climate and energy security.",
-      "camps": "Climate groups say this proves the 2035 target is realistic and should not be weakened. Carmakers and some governments warn that factories and workers in Europe are struggling, and that cheap Chinese EVs could win the market instead of European brands.",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/environment/2026/dec/02/evs-outsell-petrol-cars-eu-full-year-first-time",
-      "published": "2026-12-02",
+      "headline": "Tesla and SpaceX race to announce a giant merger before Christmas, sources tell CNBC",
+      "dek": "Elon Musk's two trillion-dollar companies are in 'heated negotiations'. If it happens, it would be the biggest merger ever.",
+      "caveman": "A 'merger' is when two companies join into one. CNBC reported on Thursday that Tesla (electric cars, robots) and SpaceX (rockets, satellite internet and, since a deal earlier this year, Musk's AI company xAI) are rushing to agree terms before Christmas. SpaceX is worth about $1.9 trillion and Tesla about $1.7 trillion. Musk controls 80% of the votes at SpaceX and owns about 20% of Tesla. He says he is staying out of the talks because he is a 'conflicted party' (he is on both sides). The big question for investors is the 'exchange ratio': how many SpaceX shares each Tesla share would be swapped for. Tesla's chair, Robyn Denholm, said the same day that no agreement has been reached yet. A deal would need most shareholders to vote yes, and could face national security questions, because Tesla makes many cars in China while SpaceX earns a lot from US military contracts.",
+      "why_it_matters": "Many ordinary people own Tesla through pension funds and index funds. A merger this big would put even more power over cars, rockets, satellites and AI in one man's hands.",
+      "camps": "Fans say combining Musk's companies would let robots, self-driving cars, rockets and AI share technology and money. Critics worry about conflicts of interest, weak checks on Musk, and whether small Tesla shareholders would get a fair price.",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
+      "published": "2026-12-03",
       "image": "images/wd-fin-2.jpg",
-      "image_alt": "A worker on Volkswagen's electric car production line in Germany",
-      "image_credit": "Photograph: Jens Schlueter/Getty Images (via The Guardian)",
+      "image_alt": "Elon Musk speaking on stage",
+      "image_credit": "Photo: Getty Images (via CNBC)",
       "terms": [
         {
-          "term": "battery electric vehicle",
-          "explain": "A car powered only by a battery and electric motor, with no petrol or diesel engine.",
+          "term": "merger",
+          "explain": "When two companies combine to become one company.",
           "aliases": [
-            "BEV",
-            "BEVs",
-            "EV",
-            "EVs"
+            "megamerger",
+            "tie-up"
           ]
         },
         {
-          "term": "thinktank",
-          "explain": "A group of experts that researches issues and publishes reports and ideas.",
-          "aliases": [
-            "think tank"
-          ]
-        },
-        {
-          "term": "registrations",
-          "explain": "Official records of new cars put on the road, used to count car sales.",
-          "aliases": [
-            "registration"
-          ]
-        },
-        {
-          "term": "combustion engine",
-          "explain": "An engine that burns petrol or diesel to make the car move.",
-          "aliases": [
-            "combustion"
-          ]
-        },
-        {
-          "term": "energy security",
-          "explain": "A country's ability to get enough energy without depending on risky suppliers.",
+          "term": "exchange ratio",
+          "explain": "In a share-swap deal, how many new shares you get for each old share you own.",
           "aliases": []
+        },
+        {
+          "term": "conflicted party",
+          "explain": "Someone who has interests on both sides of a deal, so they should not decide it.",
+          "aliases": [
+            "conflict of interest"
+          ]
+        },
+        {
+          "term": "market cap",
+          "explain": "The total value of all of a company's shares on the stock market.",
+          "aliases": [
+            "market capitalisation",
+            "valued at"
+          ]
         }
       ]
     },
@@ -113,47 +99,41 @@
       "id": "wd-fin-3",
       "section": "world",
       "category": "economy",
-      "headline": "US private companies added 76,000 jobs in November, about as expected",
-      "dek": "Healthcare and education led again; manufacturing and business services lost jobs. The official government jobs report comes Friday.",
-      "caveman": "'Payrolls' are the lists of workers a company pays, so 'payroll growth' means new jobs. ADP, a company that processes paychecks for many US firms, said private employers added 76,000 jobs in November, up from 67,000 in October and close to what economists expected. Education and health services added 40,000 jobs. Leisure and hospitality (like hotels and restaurants) added 18,000, finance 13,000 and construction 12,000. Manufacturing and professional services each lost 5,000. Big companies with more than 500 workers added only 13,000. ADP's chief economist called it a 'familiar script': not many layoffs, but not much hiring either, a 'low-fire, low-hire' market. Base pay rose 3.3% from a year ago. The government's official jobs report comes on Friday; Wall Street expects 86,000 new jobs and unemployment steady at 4.1%. The Federal Reserve is mostly worried about inflation, which has been above its 2% goal for about five and a half years.",
-      "why_it_matters": "Jobs numbers tell us whether ordinary people can find work. They also shape what the Federal Reserve does with interest rates, which affects loans worldwide.",
-      "camps": "Optimists say steady hiring and very low layoffs show the economy is healthy. Others worry that slow hiring makes it hard for young people and job-changers to find work, and that pay is barely beating prices.",
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
-      "published": "2026-12-02",
+      "headline": "Secondhand app Vinted reportedly in talks to double its value to €16bn as resale booms",
+      "dek": "The Lithuanian clothes-reselling app made €1.1bn in revenue last year. Buying used is becoming normal, not just a bargain hunt.",
+      "caveman": "'Resale' means selling things that were already owned by someone else. Vinted is an app where people sell their used clothes, books and homeware. Bloomberg reported that investors are in talks that would value Vinted at €16bn, double the €8bn it was worth in April. Vinted declined to comment. The company takes a small cut from every sale. In 2025 it made €1.1bn in revenue, up 38%, and €62m in profit, down 19% because it spent a lot to grow into new countries. People sold €10.8bn worth of goods on it last year. It now works in 27 countries, including the US and Australia since this year. High prices have pushed families toward cheaper secondhand clothes, and also made more people sell what they don't wear. Rivals are moving too: eBay bought Depop for $1.2bn earlier this year, and Ikea started a UK secondhand site in August. A Vinted boss calls it 'the normalisation of secondhand'.",
+      "why_it_matters": "Secondhand shopping saves money and keeps clothes out of landfill. Big money flowing in shows it is no longer a niche hobby but a major way people shop.",
+      "camps": "Supporters say resale apps are good for wallets and the planet, and give small sellers a way to earn. Skeptics note profits fell, competition from eBay, Depop and Ikea is rising, and some worry about platforms taking bigger cuts from everyday sellers.",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/business/2026/dec/03/vinted-app-valuation-fundraising-ebay-facebook-marketplace",
+      "published": "2026-12-03",
       "image": "images/wd-fin-3.jpg",
-      "image_alt": "Job seekers walk past a large 'Hire Local!' screen at a job fair in Florida",
-      "image_credit": "Photo: Getty Images (via CNBC)",
+      "image_alt": "The Vinted app open on a smartphone",
+      "image_credit": "Photograph: sjscreens/Alamy (via The Guardian)",
       "terms": [
         {
-          "term": "payrolls",
-          "explain": "The lists of workers a company pays; payroll numbers are used to count jobs.",
+          "term": "resale",
+          "explain": "Selling items that someone already owned and used.",
           "aliases": [
-            "payroll",
-            "nonfarm payrolls"
+            "secondhand",
+            "pre-owned"
           ]
         },
         {
-          "term": "ADP",
-          "explain": "A US company that handles paychecks for many businesses and publishes a monthly jobs report.",
-          "aliases": []
-        },
-        {
-          "term": "Federal Reserve",
-          "explain": "America's central bank, which sets interest rates.",
+          "term": "valuation",
+          "explain": "How much investors think a whole company is worth.",
           "aliases": [
-            "the Fed",
-            "Fed"
+            "valued"
           ]
         },
         {
-          "term": "inflation",
-          "explain": "When prices of everyday things rise over time, so money buys less.",
+          "term": "unicorn",
+          "explain": "A young startup company valued at more than $1bn (or €1bn).",
           "aliases": []
         },
         {
-          "term": "low-fire, low-hire",
-          "explain": "A job market where companies rarely lay people off but also rarely hire.",
+          "term": "revenue",
+          "explain": "All the money a company takes in from sales, before costs are taken away.",
           "aliases": []
         }
       ]
@@ -162,48 +142,43 @@
       "id": "wd-fin-4",
       "section": "world",
       "category": "economy",
-      "headline": "Business Insider will cut about a quarter of its staff as AI eats into website traffic",
-      "dek": "It is the news site's third round of job cuts this year; it plans to focus on fewer, more specialised 'franchises'.",
-      "caveman": "'Website traffic' means how many people visit a site. Many news sites earn money from visitors through ads, so fewer visits means less money. Business Insider, owned by German media group Axel Springer, told staff on Wednesday it will cut about 25% of its workforce. Its boss, Christian Baesler, said the company is 'becoming a smaller company'. It will build 'franchises' around star writers and focus on areas like markets, small business, venture capital and legal AI, plus a team to grow its audience. This is its third round of cuts in 2026: 20 tech roles in September and 5% of newsroom staff in May. It also cut about 21% in 2025 and 8% in 2024. The Guardian says the cuts come amid falling traffic and the rise of AI, as more people get answers from AI chatbots and search summaries instead of clicking on news links.",
-      "why_it_matters": "Journalism needs money to pay reporters. If AI tools answer people's questions using news without sending readers to news sites, many outlets may shrink or close.",
-      "camps": "Media workers and unions say AI companies are profiting from journalists' work without paying fairly. Some tech supporters argue news sites must adapt to how people now find information, and that new deals between AI firms and publishers could help.",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/media/2026/dec/02/business-insider-cut-staff-ai",
-      "published": "2026-12-02",
+      "headline": "Trump says Fed chair Kevin Warsh phoned him days before an expected interest-rate rise",
+      "dek": "Trump wants lower rates; the Fed is widely expected to raise them again next Wednesday. Congress built the Fed to decide on its own.",
+      "caveman": "The Federal Reserve ('the Fed') is America's central bank. It sets the main interest rate, which changes how expensive it is to borrow money for houses, cars and businesses. On Thursday President Trump said Fed chair Kevin Warsh, whom Trump appointed, called him and said he had 'never seen an economy like this ever before'. Trump added: 'The bad part is he'll say, well, but now we have to raise interest rates. No, now we should lower interest rates.' Under Warsh the Fed raised rates by a quarter point in September and is widely expected to raise by another quarter point at its meeting on Wednesday. The Fed would not comment. Warsh has refused to discuss his talks with Trump, and said in July he was not uncomfortable getting calls from the president. Congress designed the Fed to make rate decisions independently of what the president wants.",
+      "why_it_matters": "Interest rates touch almost everyone: mortgages, credit cards, savings and jobs. If people believe a president is pushing the central bank, trust in the dollar and in fighting inflation can weaken.",
+      "camps": "Trump and his supporters say a booming economy should mean cheaper borrowing for families. Many economists and critics say presidents leaning on the Fed is risky, because rates should follow data on prices and jobs, not politics.",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+      "published": "2026-12-03",
       "image": "images/wd-fin-4.jpg",
-      "image_alt": "The Business Insider app icon on a phone screen",
-      "image_credit": "Photograph: MPSigns/Alamy (via The Guardian)",
+      "image_alt": "Kevin Warsh and Donald Trump standing in front of US flags",
+      "image_credit": "Photo: Getty Images (via CNBC)",
       "terms": [
         {
-          "term": "website traffic",
-          "explain": "The number of people visiting a website.",
+          "term": "Federal Reserve",
+          "explain": "The US central bank. It sets interest rates and watches over banks.",
           "aliases": [
-            "traffic"
+            "the Fed",
+            "Fed"
           ]
         },
         {
-          "term": "layoffs",
-          "explain": "When a company ends workers' jobs, usually to save money.",
+          "term": "interest rate",
+          "explain": "The price of borrowing money, shown as a percentage per year.",
           "aliases": [
-            "laid off",
-            "job cuts"
+            "rates"
           ]
         },
         {
-          "term": "franchise",
-          "explain": "Here, a well-known series or topic area built around a writer or subject.",
+          "term": "central bank independence",
+          "explain": "The idea that a central bank should decide rates without pressure from politicians.",
           "aliases": [
-            "franchises"
+            "independent"
           ]
         },
         {
-          "term": "venture capital",
-          "explain": "Money invested in young, fast-growing companies in exchange for a share of ownership.",
-          "aliases": []
-        },
-        {
-          "term": "Axel Springer",
-          "explain": "A large German media company that owns Business Insider and Politico.",
+          "term": "quarter point",
+          "explain": "0.25 percentage points, the usual size of a rate change.",
           "aliases": []
         }
       ]
@@ -212,56 +187,43 @@
       "id": "wd-tech-1",
       "section": "world",
       "category": "technology",
-      "headline": "Before Jensen Huang's public Senate hearing: what Nvidia's boss admitted in private, and what is still unclear",
-      "dek": "Lawmakers say Huang admitted Nvidia chips were diverted to China and that VP JD Vance called Nvidia's board to back his return as CEO.",
-      "caveman": "'Testimony' is what someone tells lawmakers when questioned. Nvidia makes the chips that power most AI. Its boss, Jensen Huang, spent hours this week answering questions in private from US House committees. He is due to appear in a public, televised Senate hearing on Thursday (US time). Lawmakers from both parties say he admitted he knew some powerful US chips had been 'diverted' (secretly moved) to China, despite saying before there were none. The US has banned its most advanced AI chips from going to China since 2022. Lawmakers also say Huang admitted that Vice President JD Vance personally called Nvidia board members to support reinstating him as CEO, that the White House advised him on his testimony, and that a White House official asked him for what became a $25m donation to President Trump's new ballroom, around the time chip export rules were being reviewed. Huang admitted a relationship with Alice Huang (no relation), a woman suspected of spying for China, and that his devices were once left 'unmonitored' near her. China denies any spying. Huang said he did not know about chips moving through Megaspeed, a Singapore firm where she worked, and often said he 'could not recall'. The Justice Department treats Nvidia as a witness, not a suspect.",
-      "why_it_matters": "Nvidia is one of the world's most valuable companies and central to the AI race. The questions touch national security, possible political favours, and whether US chip bans actually work.",
-      "camps": "Critics in both parties say Huang was evasive and that the White House's role in bringing him back looks improper. Supporters, including Trump, call Huang a 'genius' who must be protected because of his importance to the AI race. Nvidia says it keeps answering Congress's questions.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo",
-      "published": "2026-12-02",
+      "headline": "'You sold out your country': both parties grill Nvidia's Jensen Huang in a bruising Senate hearing",
+      "dek": "Huang admitted affairs with a suspected Chinese spy and a senior Nvidia employee, and said he believes computers with Nvidia chips are being smuggled into China.",
+      "caveman": "A 'hearing' is when lawmakers question someone in public. Nvidia makes the chips that power most AI. Its boss, Jensen Huang, quit after his affairs came to light, then was put back as CEO 11 days later with strong backing from President Trump. On Thursday he faced the Senate banking committee for three hours. Republicans and Democrats both attacked him. He admitted a sexual relationship, from the second half of 2024 to early 2026, with Alice Huang, a former executive at Nvidia customer Megaspeed whom US officials suspect of links to Chinese intelligence; China denies this. He also admitted an affair with a senior Nvidia employee. He denied sharing secrets. He said, 'Regretfully, I do believe that computers are being smuggled with our chips in it,' but blamed customers, not Nvidia. Republican Senator John Kennedy mocked his answers as naive. Democrat Elizabeth Warren said he lied. Trump praised him online mid-hearing, but told the New York Times he could 'very easily change my mind'. Commerce Secretary Howard Lutnick testifies on 17 December.",
+      "why_it_matters": "AI chips are seen as a national-security resource. Whether they leak to China, and whether the president protected a friend, could shape US-China tech rules and Nvidia, which affects Taiwan's chip industry too.",
+      "camps": "Critics in both parties say Huang hid risky relationships and let chips reach China, and Democrats call it a corruption scandal reaching into the Trump administration. Huang and his defenders say the private relationship was separate from business, Nvidia blocked suspect buyers, and no one has shown he leaked secrets.",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
+      "published": "2026-12-03",
       "image": "images/wd-tech-1.jpg",
-      "image_alt": "Jensen Huang walking through Capitol Hill surrounded by security and reporters",
-      "image_credit": "Photo: Reuters (via BBC News)",
+      "image_alt": "Jensen Huang at the witness table in a crowded Senate hearing room",
+      "image_credit": "Photo: Getty Images (via CNBC)",
       "terms": [
         {
-          "term": "testimony",
-          "explain": "What a person tells a court or lawmakers when officially questioned.",
+          "term": "hearing",
+          "explain": "A public meeting where lawmakers question a witness under oath.",
           "aliases": [
-            "testify",
+            "testimony",
             "testified"
           ]
         },
         {
-          "term": "diverted",
-          "explain": "Secretly sent somewhere other than where it was supposed to go.",
-          "aliases": [
-            "diversion",
-            "chip diversion"
-          ]
-        },
-        {
           "term": "export controls",
-          "explain": "Government rules that limit which products can be sold to other countries.",
+          "explain": "Government rules that stop certain goods, like advanced chips, being sold to some countries.",
+          "aliases": []
+        },
+        {
+          "term": "smuggling",
+          "explain": "Moving goods across borders secretly and illegally.",
           "aliases": [
-            "export ban",
-            "export rules"
+            "smuggled",
+            "diverted"
           ]
         },
         {
-          "term": "reinstated",
-          "explain": "Put back into a job after being removed or leaving.",
-          "aliases": [
-            "reinstate",
-            "reinstatement"
-          ]
-        },
-        {
-          "term": "subpoena",
-          "explain": "An official legal order forcing someone to give evidence or documents.",
-          "aliases": [
-            "subpoenaed"
-          ]
+          "term": "Senate banking committee",
+          "explain": "A group of US senators that oversees banks, money and trade rules like export controls.",
+          "aliases": []
         }
       ]
     },
@@ -269,53 +231,43 @@
       "id": "wd-tech-2",
       "section": "world",
       "category": "technology",
-      "headline": "Anthropic says its AI cracked a kind of encryption. Experts say: don't panic, your bank is still safe",
-      "dek": "The broken code was a future 'post-quantum' type, not the encryption that protects your messages today. Anthropic delayed its new model by six weeks.",
-      "caveman": "'Encryption' is a way of scrambling information so only the right person can read it. It protects your bank logins and messages. AI company Anthropic said this week one of its AI models cracked an advanced form of encryption, and that it will delay releasing its newest model by at least six weeks to deal with safety issues. That scared many people. But the code it broke is not what protects the internet today. It was a newer kind built to resist future quantum computers, which are super-powerful machines still being developed. Anthropic itself said the results 'do not have practical, real-world consequences for today's security systems'. Experts say the finding matters for planning tomorrow's internet, and the US NSA has urged faster encryption upgrades. For normal people, old advice still works: turn on two-factor authentication, use passkeys and a password manager, and watch out for phishing emails. 'If we lose access to digital money, we probably have bigger problems,' one expert joked.",
-      "why_it_matters": "AI is making cyber-attacks easier, and fear spreads fast. Knowing what is truly at risk helps people protect themselves without panicking.",
-      "camps": "Some security experts say this is a serious early warning that AI can find weaknesses humans missed, so upgrades must speed up. Others say headlines exaggerated the danger and that AI companies benefit from looking powerful. Both sides agree basic online safety habits still matter most.",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/technology/2026/dec/02/anthropic-encryption-ai",
-      "published": "2026-12-02",
+      "headline": "Microsoft offered 60,000 workers a payout to leave. Other companies are watching to see who says yes",
+      "dek": "US staff have until 9 December. Microsoft says it wants to move money and people toward AI, and expects fewer than 5% to accept.",
+      "caveman": "A 'buyout' is when a company offers workers money to quit by choice instead of firing them. On 26 October Microsoft offered about 60,000 employees in the US, Canada, India and the UK, more than a quarter of its global staff, a package equal to its normal severance (leaving pay). There is no age or years-of-service rule this time. Workers outside the US had to decide by Tuesday; US workers have until 9 December. Microsoft expects fewer than 5% to take it. Its people chief says other business leaders keep calling to learn from it. Research firm Gartner calls this 'rebalancing': not a one-time cut in a bad year, but constantly moving money and talent toward AI and data centres. In a Gartner poll of 76 HR bosses, 72% said their companies were likely or certain to do some rebalancing, such as layoffs, moving staff or retraining, in 2027.",
+      "why_it_matters": "If this works for Microsoft, many big companies may copy it. That could change job security for office workers everywhere as firms reshape themselves around AI.",
+      "camps": "Companies say voluntary exits are kinder than surprise layoffs and let them invest in AI. Worker advocates worry it is quiet pressure to leave, and that AI-driven 'rebalancing' may become a permanent excuse to cut jobs while profits stay high.",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/03/microsoft-buyout-ai-jobs-workforce.html",
+      "published": "2026-12-03",
       "image": "images/wd-tech-2.jpg",
-      "image_alt": "A large Anthropic sign on a building in New York's Times Square",
-      "image_credit": "Photograph: Michael M Santiago/Getty Images (via The Guardian)",
+      "image_alt": "Microsoft CEO Satya Nadella on stage in front of a Copilot sign",
+      "image_credit": "Photo: Getty Images (via CNBC)",
       "terms": [
         {
-          "term": "encryption",
-          "explain": "Scrambling information so only someone with the right key can read it.",
+          "term": "buyout",
+          "explain": "An offer of money to workers who agree to leave their jobs voluntarily.",
           "aliases": [
-            "encrypted",
-            "cryptography"
+            "voluntary exit"
           ]
         },
         {
-          "term": "quantum computer",
-          "explain": "A new kind of super-powerful computer that could one day break some of today's codes.",
-          "aliases": [
-            "quantum computers",
-            "post-quantum"
-          ]
-        },
-        {
-          "term": "two-factor authentication",
-          "explain": "Logging in with your password plus a second check, like a code sent to your phone.",
-          "aliases": [
-            "two-factor",
-            "2FA"
-          ]
-        },
-        {
-          "term": "passkeys",
-          "explain": "A way to log in without a password, often using your fingerprint or face.",
-          "aliases": [
-            "passkey"
-          ]
-        },
-        {
-          "term": "phishing",
-          "explain": "Fake emails or messages that trick you into giving away passwords or money.",
+          "term": "severance",
+          "explain": "Money a company pays a worker when their job ends.",
           "aliases": []
+        },
+        {
+          "term": "rebalancing",
+          "explain": "Gartner's word for continually shifting staff and money from some areas into others, like AI.",
+          "aliases": [
+            "workforce rebalancing"
+          ]
+        },
+        {
+          "term": "HR",
+          "explain": "Human resources: the part of a company that handles hiring, pay and staff.",
+          "aliases": [
+            "chief human resources officer"
+          ]
         }
       ]
     },
@@ -323,44 +275,46 @@
       "id": "wd-tech-3",
       "section": "world",
       "category": "technology",
-      "headline": "Bernie Sanders declares AI a 'national emergency' and calls for a pause on advanced AI",
-      "dek": "On the Senate floor, he demanded a ban on 'superintelligence'. The Trump administration has so far refused such calls.",
-      "caveman": "A 'moratorium' is a temporary stop. Senator Bernie Sanders, an independent from Vermont and a leading progressive, told the US Senate on Wednesday that artificial intelligence is a 'national emergency'. He called for a pause on advanced AI systems and a ban on 'superintelligence', meaning AI smarter than humans in most things. 'I would be rather safe than sorry,' he said, adding that Congress should represent 'ordinary Americans, not big tech oligarchs'. Sanders said he is not a 'luddite' (someone who hates new technology) but does not trust AI companies and billionaires to control themselves. He has also called for a moratorium on new datacenters and for working with China on global AI safety rules. AI firms have faced a run of scandals recently. Because AI investment is a huge driver of the US economy, President Trump's administration has declined to slow it down.",
-      "why_it_matters": "AI is spreading into jobs, schools and the military very fast. Whether governments put brakes on it is one of the biggest political fights of this decade.",
-      "camps": "Supporters say Sanders is voicing fears that even AI company leaders share, and that waiting could be dangerous. Critics say a pause would hurt the US economy and hand the lead to China, and that smarter rules are better than a stop.",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/us-news/2026/dec/02/ai-national-emergency-bernie-sanders-senate-speech",
-      "published": "2026-12-02",
+      "headline": "AI shopping bots got lots of attention this Black Friday, but very few people let them actually buy",
+      "dek": "AI traffic to shopping sites jumped, yet agents made under 1% of purchases. People use bots to hunt deals, then click 'buy' themselves.",
+      "caveman": "An 'AI agent' is a chatbot that can do tasks for you, like finding a product and paying for it. Before Black Friday and Cyber Monday, tech firms hyped these shopping agents. Salesforce predicted AI would drive $75.8bn of Cyber Week spending worldwide. Traffic did surge: Adobe said visits to US shopping sites from AI sources rose 91% from last year. But actual buying by bots was tiny. Payments company Adyen said under 0.5% of its transactions over the weekend were made by agents, 'barely a blip'. A fraud-prevention firm said agent purchases were well under 1%. Another data firm said agents placed 203 times more orders than last year, but still only 'a sliver'. Experts say people trust bots to search, but not yet to judge things like stock, shipping fees and delivery dates. One mum told CNBC Meta's Muse bot found a Lego set $28 cheaper and bought it for her.",
+      "why_it_matters": "Big companies are betting billions that AI will shop for us. This shows the gap between hype and what people really do, which matters for jobs, ads and online stores.",
+      "camps": "Optimists say every new technology starts small and orders grew 203-fold in a year. Skeptics say people have good reasons not to hand their wallets to bots: mistakes, hidden fees, privacy and fraud.",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/03/black-friday-ai-agent-sales.html",
+      "published": "2026-12-03",
       "image": "images/wd-tech-3.jpg",
-      "image_alt": "Bernie Sanders speaking passionately at a rally in Duluth, Minnesota",
-      "image_credit": "Photograph: Erica Dischino/AP (via The Guardian)",
+      "image_alt": "Shoppers carrying bags on a busy city street",
+      "image_credit": "Photo: Getty Images (via CNBC)",
       "terms": [
         {
-          "term": "national emergency",
-          "explain": "A serious situation that leaders say needs urgent government action.",
-          "aliases": []
-        },
-        {
-          "term": "moratorium",
-          "explain": "A temporary stop or pause on an activity.",
-          "aliases": []
-        },
-        {
-          "term": "superintelligence",
-          "explain": "A possible future AI that is smarter than humans at almost everything.",
-          "aliases": []
-        },
-        {
-          "term": "oligarchs",
-          "explain": "A small group of very rich people who hold a lot of power.",
+          "term": "AI agent",
+          "explain": "An AI program that can carry out tasks on its own, like searching, booking or buying.",
           "aliases": [
-            "oligarch"
+            "agentic",
+            "agents",
+            "shopping agents"
           ]
         },
         {
-          "term": "luddite",
-          "explain": "Someone who opposes new technology.",
+          "term": "Black Friday",
+          "explain": "The big shopping day after US Thanksgiving, with heavy discounts.",
+          "aliases": [
+            "Cyber Monday",
+            "Cyber Week"
+          ]
+        },
+        {
+          "term": "traffic",
+          "explain": "The number of visits to a website.",
           "aliases": []
+        },
+        {
+          "term": "transaction",
+          "explain": "One purchase or payment.",
+          "aliases": [
+            "transactions"
+          ]
         }
       ]
     },
@@ -368,46 +322,39 @@
       "id": "wd-tech-4",
       "section": "world",
       "category": "technology",
-      "headline": "Flock, maker of license-plate surveillance cameras, lays off 28% of staff after a year of public backlash",
-      "dek": "Towns, universities and businesses cancelled contracts over privacy fears; some angry people even smashed cameras.",
-      "caveman": "A 'license plate reader' is a camera that photographs every passing car and reads its number plate, so its movements can be tracked. Flock Safety sells these cameras to police, businesses and governments, and says they are in more than 6,000 US communities, forming a nationwide network. Its boss, Garrett Langley, called this its 'most challenging' year. Flock is laying off 350 people, 28% of its staff, after earlier voluntary buyouts. Over the past year, local governments, universities and businesses cancelled contracts after public pressure. People from both political parties and privacy groups worried the network could track anyone. A Washington Post investigation found at least 69 police officers were accused, charged or convicted of misusing Flock or similar readers, often to track people they knew personally. Langley had earlier claimed the protests 'weren't real', according to leaked audio.",
-      "why_it_matters": "Surveillance tech can help solve crimes but can also track innocent people, including victims of abuse being followed by a partner. This shows public pressure can change how such tools spread.",
-      "camps": "Police and supporters say the cameras help find stolen cars, missing people and suspects quickly. Privacy advocates say mass tracking without strong rules invites abuse, as the cases of officers spying on people show. Vandalism of cameras has also been criticised.",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/technology/2026/dec/02/flock-job-cuts-surveillance-backlash",
-      "published": "2026-12-02",
+      "headline": "Amazon books 120 rocket launches from Jeff Bezos' Blue Origin to race Musk's Starlink in space internet",
+      "dek": "The flights start in 2029 and should carry at least 5,000 satellites. Rockets are scarce, and Blue Origin's New Glenn is still grounded after an explosion.",
+      "caveman": "'Satellite internet' sends internet from satellites in space to dishes on the ground, useful where there are no cables. Amazon is building a network called Leo, planned at more than 7,000 low-orbit satellites; it has launched over 400 since last April. Its rival is SpaceX's Starlink, which has more than 11,000 satellites and over 13 million subscribers. On Thursday Amazon said it ordered 120 more launches on Blue Origin's New Glenn rocket, starting in 2029: 50 on one version and 70 on a bigger one that can carry the equivalent of 70+ first-generation satellites. Amazon says this 'more than doubles' its launch capacity. Both Amazon and Blue Origin were founded by Jeff Bezos. There is a shortage of rockets, partly because SpaceX slowed Falcon 9 launches to test its huge Starship. In May a New Glenn exploded in a ground test and badly damaged its launchpad; Blue Origin now aims to fly again in January 2027.",
+      "why_it_matters": "Who controls space internet matters for remote towns, ships, disaster zones and even wars. Right now one company, SpaceX, dominates.",
+      "camps": "Supporters say more competition for Starlink is good for prices and for not relying on one billionaire. Critics point out that Amazon is buying from another Bezos company, and that thousands more satellites add to space junk and spoil the night sky for astronomers.",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/03/amazon-blue-origin-new-glenn-launches.html",
+      "published": "2026-12-03",
       "image": "images/wd-tech-4.jpg",
-      "image_alt": "An automatic license plate reader camera mounted on a pole beside a road",
-      "image_credit": "Photograph: Chip Somodevilla/Getty Images (via The Guardian)",
+      "image_alt": "A rocket lifting off from a coastal launch site",
+      "image_credit": "Photo: Getty Images (via CNBC)",
       "terms": [
         {
-          "term": "license plate reader",
-          "explain": "A camera that automatically reads car number plates and records where cars go.",
+          "term": "low Earth orbit",
+          "explain": "Space fairly close to Earth, a few hundred to a couple of thousand kilometres up, where internet satellites fly.",
           "aliases": [
-            "license plate readers",
-            "ALPR"
+            "low-orbit",
+            "LEO"
           ]
         },
         {
-          "term": "surveillance",
-          "explain": "Watching or tracking people, often with cameras or data.",
+          "term": "constellation",
+          "explain": "A large group of satellites working together as one network.",
           "aliases": []
         },
         {
-          "term": "backlash",
-          "explain": "A strong negative public reaction against something.",
+          "term": "launch capacity",
+          "explain": "How many satellites a company can get into space with the rockets it has booked.",
           "aliases": []
         },
         {
-          "term": "buyouts",
-          "explain": "Offers of money to workers who agree to leave their jobs voluntarily.",
-          "aliases": [
-            "buyout"
-          ]
-        },
-        {
-          "term": "privacy",
-          "explain": "The right to keep your personal life and information to yourself.",
+          "term": "Starlink",
+          "explain": "SpaceX's satellite internet service, the biggest in the world.",
           "aliases": []
         }
       ]
@@ -416,49 +363,49 @@
       "id": "wd-pol-1",
       "section": "world",
       "category": "politics",
-      "headline": "Russian drones kill at least 25 across Ukraine; Kyiv's opera house and the German embassy are hit",
-      "dek": "An 80-year-old double bass player died at the National Opera House during Christmas-show rehearsals. Zelensky called it 'brazen and vile Russian terror'.",
-      "caveman": "A 'drone' is a flying machine with no pilot on board; Russia uses many to carry explosives. On Wednesday Russian drone strikes killed at least 25 people across Ukraine, officials said. In the capital, Kyiv, at least 10 people died and about 50 were hurt. Cars burned on the street between Ukraine's National Opera House and the German embassy in the historic centre. Germany said the embassy's front was damaged but no one was hurt. Inside the opera house, dancers were rehearsing Snow White and a Christmas show when windows blew in and smoke filled the stage. The opera's director said Oleksandr Melnyk, an 80-year-old double bassist, was killed, and all shows are suspended. Earlier, six people died and 34 were hurt when a strike hit the main bus station in Kharkiv, Ukraine's second city; more deaths were reported in Zaporizhzhia, Odesa, Poltava and Donetsk regions. More than 90 people were injured nationwide. US Secretary of State Marco Rubio warned the war risks spreading to other countries. Russia began its full-scale invasion in February 2022 and has rejected ceasefire proposals.",
-      "why_it_matters": "Attacks on city centres, theatres and embassies show ordinary civilians are still paying the price almost four years into the war, as peace talks stall.",
-      "camps": "Ukraine and its European allies say Russia is deliberately terrorising civilians and needs more pressure and air defences sent to Ukraine. Russia usually says it targets military or energy sites. Some voices in the US and Europe push for a faster peace deal even if Ukraine must give up land, which Kyiv rejects.",
+      "headline": "India's parliament votes to grow its lower house by up to 50% and redraw the electoral map",
+      "dek": "The plan also speeds up reserving a third of seats for women. Opposition parties warn Modi's BJP could tilt the map in its favour.",
+      "caveman": "'Delimitation' means redrawing the borders of voting areas. On Thursday India's upper house passed bills, already approved by the lower house on Tuesday, by 177 votes to 65, just over the two-thirds needed. They would grow the lower house (Lok Sabha) from 543 seats to up to 850, and speed up a plan to reserve one-third of seats for women. Now at least 14 state parliaments must approve before the president signs. The government says India's population has grown so much that people need more representatives. The opposition Congress party says Prime Minister Narendra Modi's Bharatiya Janata Party (BJP) rushed it to redraw boundaries in its favour before the 2029 election and weaken minorities, especially Muslims; the BJP denies this. Congress leader Rahul Gandhi said some opposition MPs were threatened and kept from voting; the government denies it. Home Minister Amit Shah said supporters were backing women.",
+      "why_it_matters": "India is the world's biggest democracy. How its map is drawn decides how much voice hundreds of millions of people, and minorities, get for years to come.",
+      "camps": "Supporters say more seats and more women MPs make parliament fairer for a much bigger population. Critics say mixing the popular women's quota with a rushed map change hides a power grab, and that how the lines are drawn will matter more than the headline promises.",
       "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo",
-      "published": "2026-12-02",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o",
+      "published": "2026-12-03",
       "image": "images/wd-pol-1.jpg",
-      "image_alt": "Smoke rises behind people standing in a street in central Kyiv after Russian strikes",
-      "image_credit": "Image: BBC News",
+      "image_alt": "Prime Minister Narendra Modi speaking in parliament",
+      "image_credit": "Image: Sansad TV (via BBC News)",
       "terms": [
         {
-          "term": "drone",
-          "explain": "A flying machine without a pilot on board; military drones can carry bombs.",
+          "term": "delimitation",
+          "explain": "Redrawing the boundaries of election districts.",
           "aliases": [
-            "drones",
-            "drone strike"
+            "redraw",
+            "electoral map"
           ]
         },
         {
-          "term": "embassy",
-          "explain": "A country's official office in another country's capital, run by its diplomats.",
+          "term": "Lok Sabha",
+          "explain": "The lower, directly elected house of India's parliament.",
+          "aliases": [
+            "lower house"
+          ]
+        },
+        {
+          "term": "Rajya Sabha",
+          "explain": "The upper house of India's parliament.",
+          "aliases": [
+            "upper house"
+          ]
+        },
+        {
+          "term": "gerrymandering",
+          "explain": "Drawing election boundaries on purpose to help one party win.",
           "aliases": []
         },
         {
-          "term": "full-scale invasion",
-          "explain": "Russia's all-out attack on Ukraine that began in February 2022.",
-          "aliases": [
-            "invasion"
-          ]
-        },
-        {
-          "term": "ceasefire",
-          "explain": "An agreement to stop fighting, at least for a while.",
+          "term": "two-thirds majority",
+          "explain": "At least two out of every three votes, needed to change India's constitution.",
           "aliases": []
-        },
-        {
-          "term": "civilians",
-          "explain": "People who are not soldiers.",
-          "aliases": [
-            "civilian"
-          ]
         }
       ]
     },
@@ -466,49 +413,41 @@
       "id": "wd-pol-2",
       "section": "world",
       "category": "politics",
-      "headline": "Papua New Guinea's parliament blocks Bougainville's independence, despite a 97.7% 'yes' vote",
-      "dek": "The islands voted to break away in 2019 after a civil war that killed up to 15,000. Leaders there may now declare independence on their own.",
-      "caveman": "A 'referendum' is a vote where the public decides one big question. Bougainville is a group of islands in Papua New Guinea (PNG), in the Pacific, home to about 300,000 people who are culturally different from the rest of PNG. In the 1990s a bitter civil war there killed as many as 15,000 people. A 2001 peace deal promised a vote on independence, and in 2019, 97.7% voted to leave PNG. But the vote had to be approved by PNG's parliament. This week lawmakers rejected it by 81 votes to 25, short of the three-quarters needed. PNG's prime minister, James Marape, called it a 'defining moment' and said it was 'not the end of the road'. He offered a new 15-year period of economic development and 'enhanced self-government', saying economic independence must come first. Bougainville's president, Ishmael Toroama, a former rebel commander, has said the question was 'answered, and sealed in ink and blood', and hopes for independence by 2030. Local leaders urged people to stay peaceful.",
-      "why_it_matters": "This tests whether peace deals and public votes are respected. It could create the world's newest country, or new tension in the Pacific, where China, Australia and the US compete for influence.",
-      "camps": "Bougainville leaders say the people already chose and delay betrays the peace deal. PNG's government says the region is not ready economically and fears other areas may also try to break away. Outside powers mostly urge calm talks.",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/02/png-rejects-bougainville-independence-bid-referendum-vote",
-      "published": "2026-12-02",
+      "headline": "Norway's ruling party removes the Nobel Peace Prize chair, a first in 125 years",
+      "dek": "Jørgen Watne Frydnes will leave at year's end. The committee warns about its independence; Trump says it proves the prize is political.",
+      "caveman": "The Nobel Peace Prize is picked by a five-person committee in Norway. For the first time in the prize's 125-year history, a chair has been pushed out by not having his term renewed. Norway's governing Labour party chose not to reappoint Jørgen Watne Frydnes, who became the youngest-ever chair at 39 last year. It picked theologian Sturla Johan Stålsett to lead from 2027. The BBC says the move seems to be about domestic politics: Frydnes was criticised over money troubles at the Utøya organisation, which rebuilt the island where Norway's worst terror attack happened in 2011, while he was its boss. He defends himself and calls it a 'political game'. The committee wrote that its independence matters and warned of serious consequences. The committee has faced strong criticism from Donald Trump and China. Trump posted that the ousting proves the committee is 'highly political', and suggested that was why he never won. This year's prize went to former UN human rights chief Navi Pillay.",
+      "why_it_matters": "The Peace Prize carries huge moral weight around the world. If politicians are seen to control who runs it, people may trust its choices less.",
+      "camps": "Labour figures frame it as a normal choice about who should serve. Critics say it damages the committee's independence at a time when powerful leaders like Trump and Beijing are attacking it. Trump says it just confirms his view that the prize is political.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo",
+      "published": "2026-12-03",
       "image": "images/wd-pol-2.jpg",
-      "image_alt": "People queue to vote in Bougainville's capital, Buka, during the 2019 independence referendum",
-      "image_credit": "Photograph: Ness Kerton/AFP/Getty Images (via The Guardian)",
+      "image_alt": "Jørgen Watne Frydnes speaking at a podium",
+      "image_credit": "Photo: Getty Images (via BBC News)",
       "terms": [
         {
-          "term": "referendum",
-          "explain": "A public vote on one specific question.",
-          "aliases": []
+          "term": "Nobel Peace Prize",
+          "explain": "A famous yearly award for work for peace, chosen by a committee in Norway.",
+          "aliases": [
+            "Nobel committee"
+          ]
         },
         {
           "term": "independence",
-          "explain": "When a place becomes its own country, ruled by itself.",
+          "explain": "Being free to make decisions without pressure from politicians.",
+          "aliases": []
+        },
+        {
+          "term": "oust",
+          "explain": "To force someone out of a job or position.",
           "aliases": [
-            "secede",
-            "break away"
+            "ousted",
+            "ousting"
           ]
         },
         {
-          "term": "ratify",
-          "explain": "To formally approve an agreement or result so it becomes official.",
-          "aliases": [
-            "ratification"
-          ]
-        },
-        {
-          "term": "self-government",
-          "explain": "When a region runs many of its own affairs but is still part of a bigger country.",
-          "aliases": [
-            "autonomous",
-            "semi-autonomous"
-          ]
-        },
-        {
-          "term": "civil war",
-          "explain": "A war between groups inside the same country.",
+          "term": "theologian",
+          "explain": "Someone who studies religion and ideas about God.",
           "aliases": []
         }
       ]
@@ -517,52 +456,39 @@
       "id": "wd-pol-3",
       "section": "world",
       "category": "politics",
-      "headline": "US Senate unanimously passes a new law to force out more Epstein files; it now goes to Trump",
-      "dek": "The Justice Department released about 3 million pages after last year's law but held back about 3 million more. The new bill lets survivors and others sue.",
-      "caveman": "'Unanimous consent' means no senator objected, so a bill passes without a recorded fight. Jeffrey Epstein was a rich, well-connected sex offender who died in jail in 2019. A law passed in November 2025 forced the US Justice Department to release its Epstein files; it released about 3 million pages but kept back about 3 million more, giving various reasons. On Wednesday the Senate passed an expanded version. It would let members of Congress, state attorneys general, local prosecutors and Epstein survivors sue the Justice Department if it withholds or blacks out documents. The bill now goes to President Trump, who could sign it. The White House did not say whether he would, but said Trump had done 'more for Epstein's victims than anyone' and attacked Democrats over past links to Epstein. A survivors' group called the vote a testament to survivors' courage. Separately, a judge approved a settlement of up to $35m for Epstein survivors.",
-      "why_it_matters": "The Epstein case is about whether powerful people who may have known about or joined in abuse are ever held to account. Releasing the files is a test of government transparency.",
-      "camps": "Survivors and lawmakers from both parties say the public deserves the full truth. The White House says it has already released a lot and points to Democrats tied to Epstein. Some officials warn that releasing everything could expose victims' identities or harm investigations.",
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/02/senate-epstein-files-bill-trump.html",
-      "published": "2026-12-02",
+      "headline": "At least 38 killed as violence sweeps Indonesia's Papua around an independence anniversary",
+      "dek": "Mobs burned homes and shops; six children were among 11 bodies found in one town. A rebel group calls it revenge for killed Papuan students.",
+      "caveman": "Papua is the western half of the island of New Guinea. It became part of Indonesia after a UN-backed vote in 1969 that many Indigenous Papuans still reject, and rebels have fought a low-level 'insurgency' since the 1960s. This week, around the anniversary of Papua's independence declaration, violence spread. Amnesty International, citing Indonesian government figures, says at least 38 people died. In Jayapura, attackers set fire to buildings early Wednesday, killing six, including a police officer helping people escape. In Paniai, 11 bodies, six of them children, were found near about 40 burned shops. In Kendari, on another island, a Papuan student died when someone set a university dorm on fire. On Tuesday the army said it killed five fighters in a raid; a rebel spokesperson says four were civilians and called Wednesday's attacks retaliation, saying those killed were Indonesian migrants. Police say they are still looking for the motive and those responsible.",
+      "why_it_matters": "Papua's conflict is old and often hidden from the world. When violence turns into neighbours killing neighbours, children and ordinary families pay the price.",
+      "camps": "Indonesia's government says it is protecting citizens and fighting separatist violence. Papuan independence supporters and rights groups say decades of military operations, the disputed 1969 vote and treatment of Papuans fuel the anger. Both migrants and Papuans have been killed, and neither side's account has been fully checked.",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
+      "published": "2026-12-03",
       "image": "images/wd-pol-3.jpg",
-      "image_alt": "Jeffrey Epstein photographed in 2004",
-      "image_credit": "Photo: Rick Friedman/Corbis News/Getty Images (via CNBC)",
+      "image_alt": "Riot police and an armoured vehicle on a street in Timika, Central Papua",
+      "image_credit": "Photograph: Amsi Rio Pongliku/AFP/Getty Images (via The Guardian)",
       "terms": [
         {
-          "term": "unanimous consent",
-          "explain": "A quick way to pass a bill in the Senate when no senator objects.",
+          "term": "insurgency",
+          "explain": "An armed fight by a group against the government that rules them.",
           "aliases": [
-            "unanimous",
-            "unanimously"
+            "rebels",
+            "separatist"
           ]
         },
         {
-          "term": "Justice Department",
-          "explain": "The US government department in charge of federal law enforcement and prosecutors.",
-          "aliases": [
-            "Department of Justice",
-            "DOJ"
-          ]
+          "term": "Indigenous",
+          "explain": "The original peoples of a place, before others arrived or took control.",
+          "aliases": []
         },
         {
-          "term": "redact",
-          "explain": "To black out parts of a document so they cannot be read.",
-          "aliases": [
-            "redacts",
-            "redacted"
-          ]
+          "term": "Amnesty International",
+          "explain": "A global human rights group that investigates abuses.",
+          "aliases": []
         },
         {
-          "term": "survivors",
-          "explain": "People who lived through abuse or a disaster.",
-          "aliases": [
-            "survivor"
-          ]
-        },
-        {
-          "term": "transparency",
-          "explain": "Openness: letting the public see what the government is doing.",
+          "term": "retaliation",
+          "explain": "Hurting someone back because they hurt you.",
           "aliases": []
         }
       ]
@@ -571,50 +497,41 @@
       "id": "wd-pol-4",
       "section": "world",
       "category": "politics",
-      "headline": "UAE quits a Sudan peace group, possibly to boost its candidate for UN secretary general",
-      "dek": "The UAE is accused of arming the RSF militia in Sudan's civil war. The UK is the last big power vetoing ex-UAE minister Lana Nusseibeh for the UN's top job.",
-      "caveman": "The 'UN secretary general' is the head of the United Nations. Sudan's civil war is between the army and a paramilitary group, the Rapid Support Forces (RSF), accused of many war crimes. The United Arab Emirates (UAE) has been accused, including by UN experts, of arming the RSF; the UAE has denied this in the past. On Wednesday the UAE left 'the Quad', a Sudan diplomacy group with Egypt, the US and Saudi Arabia, saying its future role in Sudan is 'purely humanitarian'. Sudan's army had refused to work with the Quad while the UAE was in it. The move may also be linked to the race for the next UN secretary general. Lana Nusseibeh, a UAE minister on leave, is running with US and Russian support; China and France no longer object. The UK, which leads UN Security Council work on Sudan, is the only permanent member still vetoing her. US Secretary of State Marco Rubio said the real question is whether countries backing each side will push them to end the war. One critic said it would be 'beyond naive' to believe the UAE without proof on the ground.",
-      "why_it_matters": "Sudan's war has caused one of the world's worst hunger and displacement crises. Who leads the UN shapes how the world responds to wars like this.",
-      "camps": "Some diplomats hope the exit is a real step back that could help peace talks. Critics say it is a public-relations move to clear the way for the UAE's UN candidate while its influence in Sudan continues. The UK must weigh human rights concerns against pressure from the US.",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general",
-      "published": "2026-12-02",
+      "headline": "Canada's Carney admits the country will miss its 2030 climate targets as his fast-track projects bill passes",
+      "dek": "Bill C-39 would speed approval of big projects like pipelines. Environmental, labour and Indigenous groups say it cuts safeguards.",
+      "caveman": "A 'climate target' is a promise to cut the pollution that heats the planet by a certain date. On Thursday Canadian Prime Minister Mark Carney said Canada will not meet its 2030 targets, calling them 'well-intentioned' but not right for today. 'We don't get to where we need to be by simply banning gas powered cars or by raising costs,' he said, promising to support a move away from fossil fuels in other ways. The same day, the House of Commons narrowly passed Bill C-39, which now goes to the Senate. It would allow a one-year federal review for big projects deemed in the national interest, and spells out how the government can step into some labour disputes. Business groups say today's reviews are slow and duplicated. Greenpeace Canada said 'bulldozing through nature, Indigenous rights and workers' rights' will not build a strong Canada. Opposition parties, including the Conservatives, voted against it. Carney's government earlier dropped Justin Trudeau's consumer carbon tax.",
+      "why_it_matters": "Canada is a big oil and gas producer. Rich countries giving up on climate promises makes it harder to ask poorer countries to cut their pollution.",
+      "camps": "Carney and business groups say faster building and a strong economy are needed, and that the old targets were unrealistic. Environmental, Indigenous and labour groups, and some Liberals, say weakening rules and dropping targets is a step backward when the climate crisis is getting worse.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo",
+      "published": "2026-12-03",
       "image": "images/wd-pol-4.jpg",
-      "image_alt": "Lana Nusseibeh, the UAE candidate for UN secretary general, in a portrait",
-      "image_credit": "Photograph: David Dee Delgado/Reuters (via The Guardian)",
+      "image_alt": "Mark Carney speaking outdoors",
+      "image_credit": "Photo: Getty Images (via BBC News)",
       "terms": [
         {
-          "term": "secretary general",
-          "explain": "The head of the United Nations.",
+          "term": "climate target",
+          "explain": "A promise to cut greenhouse gas pollution by a certain amount by a certain year.",
           "aliases": [
-            "UN secretary general"
+            "climate targets"
           ]
         },
         {
-          "term": "RSF",
-          "explain": "The Rapid Support Forces, a powerful armed group fighting Sudan's army.",
-          "aliases": [
-            "Rapid Support Forces"
-          ]
-        },
-        {
-          "term": "veto",
-          "explain": "The power to block a decision alone.",
-          "aliases": [
-            "vetoing"
-          ]
-        },
-        {
-          "term": "Security Council",
-          "explain": "The UN body that decides on peace and war; five permanent members can veto.",
-          "aliases": [
-            "UN Security Council"
-          ]
-        },
-        {
-          "term": "humanitarian",
-          "explain": "About helping people in need, like giving food, shelter or medicine.",
+          "term": "fossil fuels",
+          "explain": "Coal, oil and gas, which release carbon dioxide when burned.",
           "aliases": []
+        },
+        {
+          "term": "carbon tax",
+          "explain": "A charge on fuels that cause carbon pollution, to encourage using less.",
+          "aliases": []
+        },
+        {
+          "term": "whipped vote",
+          "explain": "A vote where party leaders tell their lawmakers how they must vote.",
+          "aliases": [
+            "whipped"
+          ]
         }
       ]
     },
@@ -622,51 +539,40 @@
       "id": "wd-lit-1",
       "section": "world",
       "category": "literature",
-      "headline": "NPR's 10 novels of 2026 everyone kept talking about: Marlon James, Andrew Sean Greer, Daniel Mason and the tradwife satire Yesteryear",
-      "dek": "From its 230+ fiction picks in Books We Love, NPR named the 10 its staff and critics were most eager to write about.",
-      "caveman": "'Books We Love' is NPR's big yearly guide of books its staff and critics recommend. This year NPR picked 10 standout novels. Hot names include Marlon James's The Disappearers, about gay men in 1988 Jamaica putting on a play, then scattering after a violent attack; Andrew Sean Greer's sunny, funny Villa Coco, from the Pulitzer winner behind Less; and Daniel Mason's Country People, his first novel set in the present, about a family's year in Vermont. Yesteryear by Caro Claire Burke imagines a famous 'tradwife' influencer who wakes up in 1855 and must really live the life she pretends to on Instagram. Others: Oana Aristide's darkly funny Astronaut! (Communist Romania), Shannon Sanders's debut novel The Great Wherever (ancestors watching over a haunted farm), Patmeena Sabit's Good People (an Afghan refugee family's American dream going wrong), Rachel Hochhauser's Lady Tremaine (Cinderella's stepmother, retold), Tia Williams's romance The Missed Connection, and Jessica M Goldstein's time-travel satire Retro.",
-      "why_it_matters": "Year-end lists from big outlets like NPR decide which books get a second wave of readers in the holiday season, especially quieter books that missed the hype.",
-      "camps": "Fans say NPR's list mixes prizewinners with fun genre books, which is more honest about how people read. Some readers argue such lists still favour big publishers and authors who were already famous.",
+      "headline": "Adrienne Kennedy, the trailblazing Black avant-garde playwright, has died at 95",
+      "dek": "Her dreamlike plays dug into race and gender in America. She only reached Broadway at 91, with Ohio State Murders starring Audra McDonald.",
+      "caveman": "'Avant-garde' means art that is new and experimental, breaking the usual rules. Adrienne Kennedy wrote about two dozen plays that went deep into the hidden feelings around race and gender in the US, and critics compared her to Samuel Beckett and Amiri Baraka. She died at 95 in a hospital in Williamsburg, Virginia, Concord Theatricals confirmed. She was born in Pittsburgh in 1931; her mother's story, a child born to a 15-year-old Black orchard worker and the white plantation owner, haunted the family. Her best-known play, Funnyhouse of a Negro (1964), takes place almost entirely inside the mind of a woman torn about her racial identity, with figures like Queen Victoria appearing as parts of her. At Ohio State University in the 1950s she wanted to study English, but the department did not accept Black students. That fed her 1991 play Ohio State Murders, which finally reached Broadway in 2022 when she was 91; Audra McDonald got a Tony nomination for it.",
+      "why_it_matters": "Kennedy showed that theatre could show what racism does inside a person's mind, not just on the street. Her Broadway debut at 91 shows how long recognition can take.",
+      "camps": "Admirers call her a singular talent who went deeper than almost anyone into how racism cracks a person's sense of self. Others note that her experimental, dreamlike style was revered by critics for decades but reached Broadway only very late, raising questions about who big commercial stages make room for.",
       "source_name": "NPR",
-      "source_url": "https://www.npr.org/2026/12/02/nx-s1-6044612/best-fiction-2026",
-      "published": "2026-12-02",
+      "source_url": "https://www.npr.org/2026/12/03/1186267326/adrienne-kennedy-obit",
+      "published": "2026-12-03",
       "image": "images/wd-lit-1.jpg",
-      "image_alt": "A grid of ten novel covers picked by NPR staff and critics",
-      "image_credit": "Image: NPR",
+      "image_alt": "Black-and-white photo of a smiling Adrienne Kennedy in 1967",
+      "image_credit": "Photo: Evening Standard/Getty Images (via NPR)",
       "terms": [
         {
-          "term": "tradwife",
-          "explain": "Short for \"traditional wife\": online influencers who show an old-fashioned homemaker lifestyle.",
+          "term": "avant-garde",
+          "explain": "Art that is experimental and breaks traditional rules.",
           "aliases": [
-            "tradwife influencer"
+            "avant garde"
           ]
         },
         {
-          "term": "satire",
-          "explain": "Writing that uses humour or exaggeration to criticise something.",
-          "aliases": [
-            "satirical"
-          ]
+          "term": "playwright",
+          "explain": "A person who writes plays for the theatre.",
+          "aliases": []
         },
         {
-          "term": "debut novel",
-          "explain": "An author's first published novel.",
-          "aliases": [
-            "debut"
-          ]
+          "term": "Broadway",
+          "explain": "The famous theatre district in New York City; a symbol of top-level American theatre.",
+          "aliases": []
         },
         {
-          "term": "retelling",
-          "explain": "A new version of an old story, often from a different character's view.",
+          "term": "Tony",
+          "explain": "The top American award for theatre.",
           "aliases": [
-            "retold"
-          ]
-        },
-        {
-          "term": "Pulitzer Prize",
-          "explain": "A top American prize for books, journalism and music.",
-          "aliases": [
-            "Pulitzer"
+            "Tony nomination"
           ]
         }
       ]
@@ -675,47 +581,42 @@
       "id": "wd-lit-2",
       "section": "world",
       "category": "literature",
-      "headline": "America's most-streamed fiction audiobooks on Spotify in 2026: Yesteryear wins, and Lonesome Dove rides again",
-      "dek": "Kathryn Stockett's The Calamity Club came second; the US overall list also features Lena Dunham's Famesick and Sarah J Maas.",
-      "caveman": "An 'audiobook' is a book read aloud as a recording. Spotify, the music app, now offers many audiobooks, and Lit Hub revealed its top 'fiction and literature' audiobooks streamed in the US this year. No 1 was Yesteryear by Caro Claire Burke, the satire about a 'tradwife' influencer thrown back to 1855. No 2 was The Calamity Club by Kathryn Stockett (author of The Help), then Theo of Golden by Allen Levi, My Husband's Wife by Alice Feeney, and The Night We Met by Abby Jimenez. The list also has Navessa Allen's Game On, Virginia Evans's The Correspondent, Shelby Van Pelt's Remarkably Bright Creatures, Kristin Hannah's The Nightingale, and a surprise: Larry McMurtry's Western classic Lonesome Dove, at No 9 (credited with Taylor Sheridan). On Spotify's overall US audiobook list, Lena Dunham's memoir Famesick, Sarah J Maas's fantasy A Court of Thorns and Roses, Harry Potter and Freida McFadden's The Housemaid also rank high.",
-      "why_it_matters": "Audiobooks are one of the fastest-growing ways people read. What tops Spotify shows what everyday listeners love, not just critics.",
-      "camps": "Supporters say audiobooks bring books to busy people and those who struggle with print. Some authors and bookshops worry big tech platforms take a large share of the money and push the same few bestsellers.",
-      "source_name": "Literary Hub",
-      "source_url": "https://lithub.com/these-were-the-most-popular-audiobooks-on-spotify-in-2026/",
-      "published": "2026-12-02",
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
+      "headline": "George Saunders' Vigil, a dark comedy about a dying oil tycoon, gets a star audiobook treatment",
+      "dek": "The Guardian praises Judy Greer's 'livewire' voice as a cheerful ghost who comforts a climate-denying Texan in his last hours.",
+      "caveman": "George Saunders is one of America's most admired fiction writers, known for funny, strange and kind stories. His novel Vigil is about KJ Boone, a Texan oil boss who denied climate change and is now dying in a huge mansion. A chatty spirit called Jill 'Doll' Blaine, who died in the 1970s, crash-lands from the sky to help him into the afterlife and comfort him as he looks back on his life. Another spirit, once a French inventor, angrily tries to make Boone see the damage he did. The Guardian's audiobook review praises the multi-voice production, with Judy Greer as Jill, MacLeod Andrews as the second spirit and Stephen Root as Boone, and its subtle sound design. Don't expect a tidy Scrooge-style redemption, the reviewer says: it is a story about human complexity and the excuses we tell ourselves for our flaws.",
+      "why_it_matters": "Saunders is a big name in US fiction, and Vigil turns climate change, one of today's biggest fights, into a story about conscience and denial.",
+      "camps": "Fans say Saunders mixes comedy and morality like no one else, and the audio version brings his voices to life. Some readers may find a story that refuses to redeem or punish its climate-denying hero frustrating rather than satisfying.",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/books/2026/dec/03/vigil-by-george-saunders-audiobook-review-darkly-comic-tale-of-an-oil-tycoons-reckoning",
+      "published": "2026-12-03",
+      "image": "images/wd-lit-2.jpg",
+      "image_alt": "Author George Saunders",
+      "image_credit": "Photograph: NBC/Lloyd Bishop/Getty Images (via The Guardian)",
       "terms": [
         {
           "term": "audiobook",
-          "explain": "A recording of a book being read aloud.",
-          "aliases": [
-            "audiobooks"
-          ]
-        },
-        {
-          "term": "streamed",
-          "explain": "Played over the internet instead of downloaded or bought on a disc.",
-          "aliases": [
-            "streaming"
-          ]
-        },
-        {
-          "term": "memoir",
-          "explain": "A true story an author writes about their own life.",
+          "explain": "A book read aloud and recorded, so you listen instead of read.",
           "aliases": []
         },
         {
-          "term": "Western",
-          "explain": "A story set in the American \"Wild West\" of the 1800s, with cowboys and frontier life.",
-          "aliases": []
+          "term": "tycoon",
+          "explain": "A very rich and powerful businessperson.",
+          "aliases": [
+            "oil tycoon"
+          ]
         },
         {
-          "term": "bestseller",
-          "explain": "A book that sells a very large number of copies.",
+          "term": "redemption",
+          "explain": "Being saved from your past wrongs, often by changing.",
           "aliases": [
-            "bestsellers"
+            "Scrooge-like"
+          ]
+        },
+        {
+          "term": "climate denier",
+          "explain": "Someone who says human-caused climate change is not real or not serious.",
+          "aliases": [
+            "climate change denier"
           ]
         }
       ]
@@ -724,51 +625,41 @@
       "id": "wd-lit-3",
       "section": "world",
       "category": "literature",
-      "headline": "Want to act in My Year of Rest and Relaxation? The Ottessa Moshfegh film has an open casting call",
-      "dek": "Moshfegh is writing the script with Yorgos Lanthimos; Rose Glass (Love Lies Bleeding) will direct. The open role is the artist Ping Xi.",
-      "caveman": "A 'casting call' is when filmmakers invite actors to try out for a role. Ottessa Moshfegh's cult 2018 novel My Year of Rest and Relaxation, about a young woman in New York who tries to sleep for a whole year, is finally going into production as a film after years of waiting. Moshfegh is co-writing the script with Yorgos Lanthimos, the director known for strange, bold films, and Rose Glass, who made Love Lies Bleeding, will direct. The main cast is still secret, but the team is holding an open call for Ping Xi: a Chinese-American conceptual video artist in his 20s, 'charming, mischievous, skinny, unkempt'. In the book, he helps the narrator while she sleeps, and in return can make any art he likes. The casting director, Oscar-nominated Jennifer Venditti, is known for unusual choices in Uncut Gems and Marty Supreme. Lit Hub's writer jokes that writers should get the part, the way authors like Kurt Vonnegut and Gore Vidal once popped up in films.",
-      "why_it_matters": "Moshfegh is one of the hottest and most debated American novelists of her generation. A big-name film could bring her dark, funny books to a much larger audience.",
-      "camps": "Fans are excited, especially with Lanthimos involved, and like that an open call gives unknown Asian-American actors a chance. Some readers worry a book so inside its narrator's head will be hard to film without losing its strange humour.",
+      "headline": "The Black List names four winners of its $10,000 award for unpublished novels",
+      "dek": "From over 500 manuscripts: a fake oracle, a plus-size actress, a haunted segregation academy and Appalachian granny magic.",
+      "caveman": "The Black List started as a famous list of the best unmade Hollywood screenplays. Now it also runs an Unpublished Novel Award for books that have not found a publisher yet. In its second year, a panel of 13 judges picked one winner in each of four categories from more than 500 manuscripts. Each gets $10,000. The winning stories: a fake oracle in a world 'abandoned by god' who learns the apocalypse never happened and 'god' is a megacorporation; a plus-size actress who goes home to small-town Vermont for a big role and faces the boy who once asked her out as a joke; a Black filmmaker returning to the Georgia segregation academy where he was the only Black child, where an old oak 'remembers' how his father died; and a disgraced professor fighting a family curse in Appalachia with moonshiner's granny magic.",
+      "why_it_matters": "Prizes for unpublished books give unknown writers money and attention before the big publishers notice them, which helps new voices break in.",
+      "camps": "Supporters say awards like this open doors that agents and publishers keep shut. Skeptics note one small prize can't fix how hard publishing is to enter, and the entries sit firmly in popular genres that already sell.",
       "source_name": "Literary Hub",
-      "source_url": "https://lithub.com/heres-your-chance-to-act-in-the-new-ottessa-moshfegh-movie-adaptation/",
-      "published": "2026-12-02",
-      "image": "images/wd-lit-3.jpg",
-      "image_alt": "Three My Year of Rest and Relaxation book covers, the middle one marked 'Your face here'",
-      "image_credit": "Image: Literary Hub",
+      "source_url": "https://lithub.com/here-are-the-2026-winners-of-the-the-black-lists-10000-unpublished-novel-award/",
+      "published": "2026-12-03",
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
       "terms": [
         {
-          "term": "casting call",
-          "explain": "An invitation for actors to audition for roles in a film or show.",
+          "term": "manuscript",
+          "explain": "The text of a book before it is published.",
           "aliases": [
-            "open call",
-            "casting"
+            "manuscripts"
           ]
         },
         {
-          "term": "adaptation",
-          "explain": "A film or show made from a book.",
-          "aliases": [
-            "film adaptation"
-          ]
-        },
-        {
-          "term": "cult novel",
-          "explain": "A book with a very passionate group of fans.",
-          "aliases": [
-            "cult"
-          ]
-        },
-        {
-          "term": "conceptual artist",
-          "explain": "An artist whose work is mainly about an idea, not just how it looks.",
-          "aliases": [
-            "conceptual"
-          ]
-        },
-        {
-          "term": "casting director",
-          "explain": "The person who finds and chooses actors for a production.",
+          "term": "unpublished",
+          "explain": "Not yet printed or released by a publisher.",
           "aliases": []
+        },
+        {
+          "term": "segregation academy",
+          "explain": "Private schools set up in the US South, often to avoid racial integration after the 1950s.",
+          "aliases": []
+        },
+        {
+          "term": "Appalachia",
+          "explain": "A mountain region in the eastern US, with its own culture and history.",
+          "aliases": [
+            "Appalachian"
+          ]
         }
       ]
     },
@@ -776,53 +667,40 @@
       "id": "wd-lit-4",
       "section": "world",
       "category": "literature",
-      "headline": "Lit Hub: 2026 was 'the Year of the Classicist', and the people who love ancient Greece are more modern than you think",
-      "dek": "Anne Carson won the Nobel and Emily Wilson's Odyssey became a huge bestseller after Christopher Nolan's film. The essay asks why some on the right got angry.",
-      "caveman": "A 'classicist' studies ancient Greece and Rome, their languages and stories. In a Lit Hub essay, critic Duncan Nortier says 2026 was the year Americans became obsessed with classicists. Poet Anne Carson won the Nobel Prize in Literature, the first classicist to win since 1902. Emily Wilson's 2017 translation of The Odyssey became a massive bestseller after Christopher Nolan's film The Odyssey, which was partly inspired by it. Nortier says many conservatives, who like an imagined 'old values' past, were furious at the film for casting Lupita Nyong'o as Helen of Troy and trans actor Elliot Page as the soldier Sinon. He argues ancient Greek storytellers themselves constantly reinvented myths. He also criticises readers who praise 'the classics' while calling all new books rubbish. His point: Carson mixes ancient texts with modern theory, and Wilson loves contemporary fiction like Zadie Smith's and writes in plain modern English. Real classicists use the past to understand the present; others are 'just stuck in it'.",
-      "why_it_matters": "Old stories are being fought over in today's culture wars. This essay explains why translations and casting choices of ancient epics have become political.",
-      "camps": "The essay is openly critical of the right's reaction. Some conservatives would answer that they simply want faithful versions of old works, not modern politics added. Many classicists say reinterpreting myths is exactly what the ancient Greeks did.",
-      "source_name": "Literary Hub",
-      "source_url": "https://lithub.com/2026-was-the-year-of-the-classicist/",
+      "headline": "NPR's Books We Love: romance and sci-fi picks include a Jeff Buckley meet-cute and a monster jellyfish",
+      "dek": "NPR's yearly list has nearly 400 books. Andrew Limbong highlights Deesha Philyaw, a debut by Tessa Yang, and Daniel Kraus.",
+      "caveman": "'Books We Love' is NPR's year-end guide: not a 'top 10' but hundreds of picks from staff and critics, nearly 400 this year. On air, NPR's Andrew Limbong shared some romance and science-fiction choices. Found Time by Caroline Goldstein follows a couple who meet at a Jeff Buckley show in 1990s New York, split up, then meet again as single parents whose kids try to bring them back together. Deesha Philyaw's The True Confessions of First Lady Freeman is about the wife of a famous pastor facing scandalous rumours, and takes sex and desire inside the church seriously. In sci-fi, Tessa Yang's debut The Jellyfish Problem has a biologist fighting a giant jellyfish while dealing with a crush. Limbong also flagged The Sixth Nik by Daniel Kraus, whose Angel Down won the Pulitzer last year: a dark book about a 9-year-old raised in a cult with a brain implant who is sent on a space mission.",
+      "why_it_matters": "Romance and sci-fi have huge fan bases. Big public lists like this help readers find new favourites, including under-the-radar books.",
+      "camps": "Fans say NPR's wide, 'populist' approach is the point: something for everyone. Critics of year-end lists say giant lists can feel like they recommend everything and so help no one choose.",
+      "source_name": "NPR",
+      "source_url": "https://www.npr.org/2026/12/02/nx-s1-6036583/nprs-books-we-love-romance-and-sci-fi",
       "published": "2026-12-02",
-      "image": "images/wd-lit-4.jpg",
-      "image_alt": "A 17th-century painting by Laurent de La Hyre showing an allegorical woman reading",
-      "image_credit": "Image: Laurent de La Hyre, Allegory of Arithmetic (via Literary Hub)",
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
       "terms": [
         {
-          "term": "classicist",
-          "explain": "An expert in the languages, history and literature of ancient Greece and Rome.",
+          "term": "meet-cute",
+          "explain": "A charming or funny first meeting between two people who later fall in love.",
+          "aliases": []
+        },
+        {
+          "term": "debut",
+          "explain": "A writer's first published book.",
+          "aliases": []
+        },
+        {
+          "term": "speculative fiction",
+          "explain": "Stories that imagine other worlds or futures, like sci-fi and fantasy.",
           "aliases": [
-            "classicists",
-            "classics"
+            "sci-fi"
           ]
         },
         {
-          "term": "translation",
-          "explain": "Rewriting a text from one language into another.",
+          "term": "Pulitzer",
+          "explain": "A top American prize for journalism, books and music.",
           "aliases": [
-            "translator"
-          ]
-        },
-        {
-          "term": "The Odyssey",
-          "explain": "An ancient Greek epic poem by Homer about the hero Odysseus's long journey home.",
-          "aliases": [
-            "Odyssey"
-          ]
-        },
-        {
-          "term": "culture wars",
-          "explain": "Political fights over values, identity and how society should look.",
-          "aliases": [
-            "culture war"
-          ]
-        },
-        {
-          "term": "Nobel Prize in Literature",
-          "explain": "The world's most famous award for a writer's whole body of work.",
-          "aliases": [
-            "Nobel Prize",
-            "Nobel"
+            "Pulitzer Prize"
           ]
         }
       ]
@@ -831,49 +709,42 @@
       "id": "wd-soc-1",
       "section": "world",
       "category": "society",
-      "headline": "100 years after the world promised to end slavery, about 50 million people still live in it",
-      "dek": "Forced labour, debt bondage, forced marriage and scam compounds trap nearly one in every 160 people on Earth, a Guardian photo report shows.",
-      "caveman": "'Modern slavery' means people are controlled and cannot freely leave, through force, threats, debts or tricks. In September 1926, the League of Nations (the body before the UN) adopted a convention promising to end slavery 'as soon as possible'. A century later, an estimated 50 million people live in slavery: nearly one in every 160 people. It includes forced labour, debt bondage, forced marriage, child labour, organ trafficking and forced military service. The Guardian met Murad Khan in a Pakistan factory, still working off a debt of just over £300 that began when he was 12, 20 years ago. Social media has created new traps: hundreds of thousands have been tricked into cyber-scam compounds in Cambodia and Myanmar, where bosses take passports and force them to cheat people online. Climate change adds danger: migrant workers in the Gulf face extreme heat in jobs they cannot leave because of debts and weak labour laws. A Nepali widow whose husband died after a shift in Qatar's summer heat said she cannot afford to feed her children.",
-      "why_it_matters": "Slavery is not only history. Things we buy and scams we receive can be linked to people who are trapped, including in Asia near Taiwan.",
-      "camps": "Rights groups say governments and companies must check supply chains and punish traffickers. Some governments in countries where scam compounds operate say they are cracking down, but critics say officials are often paid off. Gulf states say they have reformed labour laws, while workers' groups say enforcement is still weak.",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/global-development/2026/dec/02/50m-people-still-living-in-slavery-convention-100-years",
-      "published": "2026-12-02",
+      "headline": "Senegal town mourns as more than 100 are feared dead on a migrant boat bound for Europe",
+      "dek": "An overcrowded wooden boat ran out of food and water at sea for 10 days. One man lost seven relatives who left without telling the family.",
+      "caveman": "A 'migrant boat' carries people trying to reach another country, often dangerously and without permission. A long wooden fishing boat called a pirogue is believed to have left Bargny, near Senegal's capital Dakar, on 21 November, heading toward Europe. It drifted for 10 days and ran aground off Mauritania. The UN migration agency (IOM) says people ran out of food and water within days, and many died from thirst and drowning. More than 100 are feared dead; a local official told the BBC 395 people were on board and 224 were believed dead, with about 170 rescued. Only four deaths have been officially recorded so far. A two-year-old who survived the trip later died. Hassan Diallo lost his sister, brother, niece and nephew among seven relatives; they kept the trip secret because their father would have stopped them. 'You hear that your relatives have died, but you can't even see their bodies,' he said.",
+      "why_it_matters": "Young people risk death at sea because they see no future at home. Each tragedy is also a story about jobs, poverty and how hard it is to migrate legally.",
+      "camps": "Some grieving relatives say young people need to stop leaving. Others in the town say the young leave because they want a chance to succeed. Migrant-rights advocates argue that without safe, legal ways to migrate, people will keep taking deadly risks, while governments tend to focus on stopping departures and smugglers.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo",
+      "published": "2026-12-03",
       "image": "images/wd-soc-1.jpg",
-      "image_alt": "Murad Khan working in a dusty factory in Pakistan",
-      "image_credit": "Photograph: Pete Pattisson (via The Guardian)",
+      "image_alt": "A young man in a hooded top standing on the coast in Bargny, Senegal",
+      "image_credit": "Image: BBC News",
       "terms": [
         {
-          "term": "modern slavery",
-          "explain": "When people are forced to work or live under someone's control and cannot freely leave.",
+          "term": "migrant",
+          "explain": "A person who moves from one country to another, often for work or safety.",
           "aliases": [
-            "slavery"
+            "migrants",
+            "migration"
           ]
         },
         {
-          "term": "debt bondage",
-          "explain": "Being forced to work to pay off a debt that keeps growing or never ends.",
+          "term": "pirogue",
+          "explain": "A long, narrow wooden boat, usually used by fishermen in West Africa.",
           "aliases": []
         },
         {
-          "term": "forced labour",
-          "explain": "Work people are made to do against their will, under threat.",
-          "aliases": [
-            "forced labor"
-          ]
-        },
-        {
-          "term": "scam compound",
-          "explain": "A guarded site where trafficked people are forced to run online scams.",
-          "aliases": [
-            "scam compounds",
-            "cyber-scam"
-          ]
-        },
-        {
-          "term": "League of Nations",
-          "explain": "The international organisation set up after the first world war, before the United Nations.",
+          "term": "IOM",
+          "explain": "International Organization for Migration, the UN agency that deals with migrants.",
           "aliases": []
+        },
+        {
+          "term": "run aground",
+          "explain": "When a boat gets stuck on the shore, sand or rocks.",
+          "aliases": [
+            "ran aground"
+          ]
         }
       ]
     },
@@ -881,49 +752,43 @@
       "id": "wd-soc-2",
       "section": "world",
       "category": "society",
-      "headline": "Judges in England and Wales will be required by law to warn juries about 'rape myths'",
-      "dek": "The change follows criticism of the Russell Brand trial. Myths include believing a real victim would scream, fight back or report straight away.",
-      "caveman": "A 'rape myth' is a false belief about how sexual assault victims 'should' behave. A 'jury' is a group of ordinary people who decide if someone is guilty. The UK government says judges in England and Wales will be legally required to warn juries not to be misled by these myths in sexual offence trials. Examples include thinking a victim is lying because they reported late, froze or seemed to go along with the attacker, or talked to the attacker afterwards. Judges had already strengthened guidance after the trial of comedian Russell Brand, where his lawyer was criticised for telling jurors that none of the women had 'resisted or screamed or even tried to leave'. The government will add the rule to a courts bill being debated in the House of Lords. Prime Minister Andy Burnham said he never wants a victim to feel 'like they're the one on trial'. The victims' commissioner, Claire Waxman, called it 'a vital step'. A separate poll found only half of UK women would feel confident reporting sexual assault to police.",
-      "why_it_matters": "Very few rape cases end in a conviction. If juries judge victims by myths, survivors may lose trust in the justice system and not report at all.",
-      "camps": "Victims' groups strongly welcome the change. Some defence lawyers worry that special warnings could tilt trials against the accused, who must be treated as innocent until proven guilty. Supporters reply that the warning only corrects false beliefs, not the evidence.",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/uk-news/2026/dec/02/rape-myths-new-bill-uk-judges-warn-juries",
-      "published": "2026-12-02",
+      "headline": "A five-year-old drowns and nearly 5,000 families lose their shelters as floods hit Gaza again",
+      "dek": "Heavy rain swamped 67 camps for the second time in a month. Most of Gaza's 2.1 million people still live displaced, many in tents.",
+      "caveman": "'Displaced' means forced to leave your home. Most of Gaza's 2.1 million people are displaced and 65% live in tents or makeshift shelters. This week, heavy rain and strong winds flooded Gaza for the second time in a month. Gaza's Winter Emergency Committee, part of the Hamas-run government, said more than 4,900 families had to leave their shelters as 67 camps and sites filled with water. Five-year-old Samir al-Najjar drowned on Wednesday in a farm pond that the rain had filled, near Khan Younis. 'I saw his slipper floating on the water surface,' his mother told the BBC. At Nasser hospital, one emergency department had to stop working after its tent flooded. In Gaza City, a building roof partly collapsed, injuring three. Aid groups are asking for more winter supplies to be allowed in right away.",
+      "why_it_matters": "Winter turns already-hard lives into emergencies. Without solid shelter, clean water and drainage, children and sick people are in danger from cold, floods and disease.",
+      "camps": "Humanitarian organisations are calling for more winter supplies to be let into Gaza immediately. The displacement figures come from an emergency committee of Gaza's Hamas-run government, and the BBC report does not include a response from Israel, which readers should keep in mind.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero",
+      "published": "2026-12-03",
       "image": "images/wd-soc-2.jpg",
-      "image_alt": "A close-up photo of Russell Brand outdoors",
-      "image_credit": "Photograph: Brook Mitchell/AFP/Getty Images (via The Guardian)",
+      "image_alt": "Women walking through floodwater in a displacement camp in Gaza City",
+      "image_credit": "Photo: Reuters (via BBC News)",
       "terms": [
         {
-          "term": "rape myths",
-          "explain": "False beliefs about sexual assault, such as \"real victims always fight back\".",
+          "term": "displaced",
+          "explain": "Forced to leave home because of war or disaster.",
           "aliases": [
-            "rape myth"
+            "displacement"
           ]
         },
         {
-          "term": "jury",
-          "explain": "A group of ordinary citizens who decide whether a person on trial is guilty.",
-          "aliases": [
-            "juries",
-            "jurors"
-          ]
-        },
-        {
-          "term": "statutory",
-          "explain": "Written into law by parliament, not just guidance.",
-          "aliases": [
-            "statutory footing"
-          ]
-        },
-        {
-          "term": "victims' commissioner",
-          "explain": "An official who stands up for the rights of crime victims.",
+          "term": "makeshift shelter",
+          "explain": "A rough, temporary place to live made from whatever is available.",
           "aliases": []
         },
         {
-          "term": "conviction",
-          "explain": "A court decision that someone is guilty of a crime.",
-          "aliases": []
+          "term": "humanitarian",
+          "explain": "About helping people in a crisis, for example with food, shelter and medicine.",
+          "aliases": [
+            "humanitarian organisations"
+          ]
+        },
+        {
+          "term": "Hamas",
+          "explain": "The Palestinian armed group that has governed Gaza.",
+          "aliases": [
+            "Hamas-run"
+          ]
         }
       ]
     },
@@ -931,49 +796,45 @@
       "id": "wd-soc-3",
       "section": "world",
       "category": "society",
-      "headline": "A Trump administration rule could cut 6.3 million Americans off food aid, including 1.8 million children",
-      "dek": "It targets a policy that lets people just above the income limit get SNAP. Public comments close on 10 December.",
-      "caveman": "SNAP (often called food stamps) is US government money that helps low-income people buy groceries. Normally you must earn under 130% of the poverty line ($1,729 a month for one person). But over 40 states use 'broad-based categorical eligibility': if you already get help from another programme, you can qualify with income up to 200% of the poverty line, and states can drop the $3,000 savings limit. The US Department of Agriculture (USDA) wants to narrow this. It estimates 6.3 million people would lose food benefits by 2029, and nearly 1.8 million children would no longer automatically get free school meals, though it says most could still apply directly. It says the change would save over $44bn in five years. SNAP has already shrunk from 41 million to 35 million people in a year after 2025 cuts. Supporters of the policy say families just above the limit often have huge rent, childcare or medical bills. Critics, including the USDA, say it lets some people with big savings get aid.",
-      "why_it_matters": "Food aid is a basic safety net. Millions of working families, children and older people could have less to eat while prices are high.",
-      "camps": "The administration and the libertarian Cato Institute say taxpayers should be the last resort and states stretched the rules beyond what Congress meant. Anti-poverty experts at places like the Urban Institute say most recipients have modest savings and this is really a way to shrink the programme.",
-      "source_name": "NPR",
-      "source_url": "https://www.npr.org/2026/12/02/nx-s1-6051338/snap-food-cuts-usda-broad-based-categorical-eligibility",
-      "published": "2026-12-02",
+      "headline": "Detained immigrants go on mass hunger strikes at six ICE centres, families and activists say",
+      "dek": "More than 200 people may be refusing food to protest long detention and poor conditions. ICE denies strikes at five of the six sites.",
+      "caveman": "A 'hunger strike' is refusing to eat as a protest, often used when people feel they have no other way to be heard. ICE (Immigration and Customs Enforcement) is the US agency that arrests and holds immigrants. Families and activists told the Guardian that people held at six ICE facilities in New Jersey, Louisiana, Texas and Virginia began mass hunger strikes in the past week, apparently organised separately. Probably more than 200 people are involved; at Delaney Hall in Newark, New Jersey, at least 80 were taking part on Thursday. They are protesting detention that can last with no end date, slow immigration cases and conditions they call neglectful. ICE said there were 'NO' hunger strikes at four of the centres and that one at a fifth ended on 1 December. The Guardian has tracked dozens of hunger strikes in ICE custody over the past two years.",
+      "why_it_matters": "Hunger strikes are a sign of desperation. How detained people are treated tests whether a country respects basic rights, even for people it wants to deport.",
+      "camps": "Immigrant-rights groups call the strikes brave acts of resistance against a cruel system. The Trump administration says it is enforcing immigration law and denies most of the strikes are happening; it has pushed for mass deportations, which Democrats call a 'violent mass deportation machine'.",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/us-news/2026/dec/03/detained-immigrants-mass-hunger-strike-ice-facilities",
+      "published": "2026-12-03",
       "image": "images/wd-soc-3.jpg",
-      "image_alt": "A shopper pushes a cart full of groceries in a California supermarket",
-      "image_credit": "Photo: Allison Dinner/AP (via NPR)",
+      "image_alt": "Federal agents outside Delaney Hall detention centre in Newark, New Jersey",
+      "image_credit": "Photograph: Julius Constantine Motal/The Guardian",
       "terms": [
         {
-          "term": "SNAP",
-          "explain": "The Supplemental Nutrition Assistance Program: US government help to buy food.",
+          "term": "hunger strike",
+          "explain": "Refusing to eat as a form of protest.",
           "aliases": [
-            "food stamps"
+            "hunger strikes",
+            "hunger strikers"
           ]
         },
         {
-          "term": "poverty line",
-          "explain": "An income level below which a household is officially counted as poor.",
-          "aliases": [
-            "federal poverty level"
-          ]
-        },
-        {
-          "term": "eligibility",
-          "explain": "The rules that decide who is allowed to get a benefit.",
-          "aliases": [
-            "eligible",
-            "categorical eligibility"
-          ]
-        },
-        {
-          "term": "safety net",
-          "explain": "Government programmes that catch people when they fall into hardship.",
+          "term": "ICE",
+          "explain": "Immigration and Customs Enforcement, the US agency that detains and deports immigrants.",
           "aliases": []
         },
         {
-          "term": "public comment period",
-          "explain": "Time when anyone can send the government their views before a rule becomes final.",
-          "aliases": []
+          "term": "detention",
+          "explain": "Being held by authorities and not allowed to leave.",
+          "aliases": [
+            "detained",
+            "detention centre"
+          ]
+        },
+        {
+          "term": "deportation",
+          "explain": "Forcing someone to leave a country and return to another one.",
+          "aliases": [
+            "deport"
+          ]
         }
       ]
     },
@@ -981,48 +842,43 @@
       "id": "wd-soc-4",
       "section": "world",
       "category": "society",
-      "headline": "UN agency for Palestinians fired 70 Gaza staff on an Israeli list, not because of proof, but because it feared they would be killed",
-      "dek": "Of the 100 names Israel gave in 2024 with no evidence, 23 have already been killed, Unrwa's acting chief says. Sacked workers are protesting.",
-      "caveman": "Unrwa is the UN agency that runs schools, clinics and aid for Palestinian refugees. In July 2024, Israel gave Unrwa's then-chief a list of 100 staff it said had ties to Hamas, without supporting evidence. Unrwa's acting head, Christian Saunders, told the Guardian he fired 70 of them, with severance pay, 'for safety and security reasons, not because we had any proof that they were members of Hamas.' Of the other 30, seven had left and 23 had been killed by Israel since the list was handed over. He decided after a staff member on the list was killed by an Israeli missile at a coffee shop in Gaza City on 4 June, which also badly injured people sitting with him. He feared the others could put colleagues and civilians around them in danger. 'It wasn't an easy decision,' he said. The sacked workers deny any Hamas links, call the claims groundless and accuse Unrwa's leaders of betraying them; some are holding a sit-in in Khan Younis.",
-      "why_it_matters": "It shows how dangerous Gaza remains for aid workers, and raises hard questions about fairness, evidence and the safety of people trying to help civilians.",
-      "camps": "Israel says Unrwa has been infiltrated by Hamas and wants it replaced. Unrwa says it was protecting lives under impossible conditions. The fired workers and rights groups say punishing people without evidence is unjust and rewards unproven accusations.",
+      "headline": "Fake nudes and bosses spying on camera: a third of Australian workers faced tech abuse at work",
+      "dek": "A national survey found harassment through group chats, monitoring and fake sexual images. Only 15% reported it.",
+      "caveman": "'Tech-facilitated abuse' means using phones, apps, cameras or the internet to harass, control or hurt someone. Australia's online-safety regulator, the eSafety Commissioner, surveyed 2,127 workers. One in three said they had faced this kind of abuse at work in the past three years. The most common types: bullying and harassment (23%), being watched or tracked (15%), sexual harassment through tech (15%) and online hate (8%). One young woman said her manager watched staff on camera for hours from home. Another said a colleague she turned down used his admin access to read her chats. A man said a co-worker made fake nude images of him and posted them online. Gender was the reason most often named (29%). Rates were much higher for First Nations people (61%), people with disabilities (43%) and LGBTQ+ people (40%). Only 15% reported their latest experience, mostly because they wanted to move on and avoid attention.",
+      "why_it_matters": "Work chats, cameras and tracking tools are everywhere now. Without clear rules, they can become tools to control and harass, especially women and minorities.",
+      "camps": "eSafety chief Julie Inman Grant says leaders must set the tone and abuse should never be downplayed. She also notes harm may not be what employers or colleagues intend, but tracking and device control can still become coercive, so workplaces should regularly review their tech policies. Workplace tools are widely used for ordinary reasons, so the debate is about where normal oversight ends and control begins.",
       "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/02/unrwa-sacked-gaza-staff-israeli-hitlist-safety-fears",
-      "published": "2026-12-02",
-      "image": "images/wd-soc-4.jpg",
-      "image_alt": "A large crowd rallies outside the Unrwa headquarters in Gaza City",
-      "image_credit": "Photograph: Ahmed Shawwa/Middle East Images/AFP/Getty Images (via The Guardian)",
+      "source_url": "https://www.theguardian.com/australia-news/2026/dec/04/technology-facilitated-abuse-australian-workers-bosses-esafety",
+      "published": "2026-12-03",
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
       "terms": [
         {
-          "term": "Unrwa",
-          "explain": "The UN Relief and Works Agency, which helps Palestinian refugees with schools, health care and aid.",
+          "term": "tech-facilitated abuse",
+          "explain": "Using technology like phones, apps or cameras to harass, control or hurt someone.",
           "aliases": [
-            "UNRWA"
+            "technology-facilitated abuse"
           ]
         },
         {
-          "term": "Hamas",
-          "explain": "The Palestinian armed group that ruled Gaza and attacked Israel on 7 October 2023.",
+          "term": "eSafety Commissioner",
+          "explain": "Australia's government regulator for online safety.",
+          "aliases": [
+            "eSafety"
+          ]
+        },
+        {
+          "term": "coercive",
+          "explain": "Using pressure or control to make someone do what you want.",
+          "aliases": [
+            "coercive behaviours"
+          ]
+        },
+        {
+          "term": "First Nations",
+          "explain": "The Indigenous peoples of Australia.",
           "aliases": []
-        },
-        {
-          "term": "severance pay",
-          "explain": "Money paid to a worker when their job is ended.",
-          "aliases": [
-            "severance"
-          ]
-        },
-        {
-          "term": "sit-in",
-          "explain": "A protest where people sit in a place and refuse to leave.",
-          "aliases": []
-        },
-        {
-          "term": "refugees",
-          "explain": "People forced to flee their homes because of war or persecution.",
-          "aliases": [
-            "refugee"
-          ]
         }
       ]
     }
