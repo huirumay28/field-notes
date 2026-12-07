@@ -1,50 +1,48 @@
 {
   "paper_name": "Field Notes",
-  "fetched_at": "2026-12-04T08:00:00+08:00",
-  "notes": "Friday 4 Dec 2026 world issue (Taipei ~08:00). Window: Thu 3 Dec (US/Europe). Economy: bitcoin falls 12% on encryption fears; Tesla–SpaceX merger push before Christmas; Vinted eyes €16bn valuation; Trump says Fed chair Warsh called him before expected hike. Tech (US): Jensen Huang's bruising Senate hearing; Microsoft's 60,000-worker buyout deadline; AI shopping agents barely bought anything on Black Friday; Amazon books 120 Blue Origin launches. Politics: India passes bills to expand parliament and redraw map; Norway ousts Nobel Peace Prize chair; at least 38 killed in Papua violence; Carney admits Canada will miss 2030 climate targets. Literature (US): Adrienne Kennedy dies at 95; George Saunders' Vigil audiobook; Black List Unpublished Novel Award winners; NPR Books We Love romance and sci-fi. Society: Senegal migrant boat tragedy; Gaza floods; ICE detainee hunger strikes; tech abuse at Australian workplaces.",
+  "fetched_at": "2026-12-07T08:00:00+08:00",
+  "notes": "Monday 7 Dec 2026 world issue (Taipei ~08:00). Window: Fri 4 – Sun 6 Dec (US/Europe), weekend edition. Economy: US stock exchanges begin 23/5 trading; US lost 6,000 jobs in November; bitcoin falls below $41,000 on AI encryption fears; Etsy sellers quit over AI-training terms. Tech (US): AG Blanche says no evidence Nvidia/Huang committed a crime; NSA weighs limits on AI cryptography research; Nvidia misses 10-Q deadline; AI notetaker lawsuits. Politics: Eisenkot forms government to replace Netanyahu; Schumer won't run in 2028; Gambia's Barrow wins third term; US F-16 downed by 'incorrect targeting'. Literature (US): NPR staff fiction picks; NPR fantasy picks; Jane Austen bookstore and the romance-bookstore boom; Kate DiCamillo & Chris Van Dusen on Mercy Watson. Society: Iran allows women motorcycle licences with hijab; Gaza's Nasser hospital doctors; ICE retaliation against hunger strikers; DR Congo violence worsening Ebola.",
   "stories": [
     {
       "id": "wd-fin-1",
       "section": "world",
       "category": "economy",
-      "headline": "Bitcoin falls 12% to its lowest level since August 2024 as encryption fears spread",
-      "dek": "After US spy agencies warned that AI is getting good at the hard maths that protects digital secrets, crypto investors rushed to sell.",
-      "caveman": "'Cryptography' is the maths that keeps digital things locked: your bank app, your messages, and also crypto coins like bitcoin. On Wednesday the US National Security Agency (NSA) and two other agencies said the newest AI models have solved some very hard maths problems, and this could have 'real implications' for the cryptography we use today. They also said there is no 'immediate and widespread threat'. On Thursday, big tech firms including Anthropic, Apple and Google backed the call to upgrade to stronger, 'post-quantum' protection. Crypto investors got scared. Bitcoin dropped about 12% to around $52,124, after touching $50,910, its lowest since August 2024. Ether, XRP and Solana also fell hard. More than $2bn of bets were automatically closed out ('liquidated') in 24 hours, which pushed prices down even more. One trader said there is 'no public evidence' the encryption behind bitcoin has been broken, but the industry does need to prepare.",
-      "why_it_matters": "Crypto is only as safe as the maths behind it. If people start to doubt that maths, prices can crash fast, and ordinary savers who bought late can lose a lot.",
-      "camps": "Some analysts say this is a panic sale on top of already weak sentiment, since no one has shown bitcoin's locks are broken. Others say the warning is a real wake-up call: bitcoin and ether both use a type of maths that will need upgrading, and doing that on a global network is slow and hard.",
+      "headline": "US stock markets now open 23 hours a day, five days a week, starting Sunday night",
+      "dek": "Nasdaq and NYSE Arca added an overnight session, pushed by 24/7 crypto trading and investors around the world.",
+      "caveman": "For a long time, the big US stock exchanges were open roughly 9:30am to 4pm New York time, plus short 'premarket' and 'after-hours' windows. From Sunday 6 December, Nasdaq and NYSE Arca moved to '23/5' trading: almost all day, Monday to Friday. A new overnight session runs from 9pm to 4am New York time, and trading only pauses from 8pm to 9pm for maintenance. A Morgan Stanley analyst said people can shop or send money at midnight, so they expect the same from markets. Crypto already trades 24/7, and apps such as Robinhood have offered 24-hour weekday trading since 2023, with Schwab and Interactive Brokers also doing overnight trading. The idea is that investors in Asia and Europe, or anyone reacting to late-night news, can buy and sell without waiting for the morning.",
+      "why_it_matters": "For people in Taiwan, US stocks will now trade during normal Taiwan daytime hours too. More access can be handy, but it also means more chances to react to scary news in the middle of the night.",
+      "camps": "Supporters say longer hours fit a global, always-online world and let prices react to news faster. Skeptics worry that overnight trading has fewer buyers and sellers, so prices can jump around more, and that ordinary investors may trade too often or too emotionally.",
       "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
-      "published": "2026-12-03",
+      "source_url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
+      "published": "2026-12-06",
       "image": "images/wd-fin-1.jpg",
-      "image_alt": "A physical bitcoin coin in front of a falling price chart",
+      "image_alt": "The Charging Bull statue near Wall Street in New York",
       "image_credit": "Photo: Getty Images (via CNBC)",
       "terms": [
         {
-          "term": "cryptography",
-          "explain": "The maths used to lock and protect digital information so only the right people can read or use it.",
+          "term": "23/5 trading",
+          "explain": "Stock trading for 23 hours a day, five days a week, instead of only daytime hours.",
           "aliases": [
-            "encryption",
-            "cryptographic"
+            "overnight session"
           ]
         },
         {
-          "term": "post-quantum",
-          "explain": "New kinds of encryption designed to stay safe even against future quantum computers and very strong AI.",
+          "term": "Nasdaq",
+          "explain": "One of the two biggest US stock exchanges, home to many tech companies.",
           "aliases": [
-            "post-quantum cryptography"
+            "NYSE Arca"
           ]
         },
         {
-          "term": "liquidation",
-          "explain": "When a trader who borrowed money to bet is forced to sell automatically because prices moved against them.",
+          "term": "premarket",
+          "explain": "Trading that happens before the normal market opening time.",
           "aliases": [
-            "liquidations",
-            "liquidated"
+            "after-hours"
           ]
         },
         {
-          "term": "NSA",
-          "explain": "National Security Agency: the US spy agency that handles codes, code-breaking and digital security.",
+          "term": "liquidity",
+          "explain": "How easy it is to buy or sell something quickly without moving its price a lot.",
           "aliases": []
         }
       ]
@@ -53,44 +51,42 @@
       "id": "wd-fin-2",
       "section": "world",
       "category": "economy",
-      "headline": "Tesla and SpaceX race to announce a giant merger before Christmas, sources tell CNBC",
-      "dek": "Elon Musk's two trillion-dollar companies are in 'heated negotiations'. If it happens, it would be the biggest merger ever.",
-      "caveman": "A 'merger' is when two companies join into one. CNBC reported on Thursday that Tesla (electric cars, robots) and SpaceX (rockets, satellite internet and, since a deal earlier this year, Musk's AI company xAI) are rushing to agree terms before Christmas. SpaceX is worth about $1.9 trillion and Tesla about $1.7 trillion. Musk controls 80% of the votes at SpaceX and owns about 20% of Tesla. He says he is staying out of the talks because he is a 'conflicted party' (he is on both sides). The big question for investors is the 'exchange ratio': how many SpaceX shares each Tesla share would be swapped for. Tesla's chair, Robyn Denholm, said the same day that no agreement has been reached yet. A deal would need most shareholders to vote yes, and could face national security questions, because Tesla makes many cars in China while SpaceX earns a lot from US military contracts.",
-      "why_it_matters": "Many ordinary people own Tesla through pension funds and index funds. A merger this big would put even more power over cars, rockets, satellites and AI in one man's hands.",
-      "camps": "Fans say combining Musk's companies would let robots, self-driving cars, rockets and AI share technology and money. Critics worry about conflicts of interest, weak checks on Musk, and whether small Tesla shareholders would get a fair price.",
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
-      "published": "2026-12-03",
+      "headline": "Surprise: the US economy lost 6,000 jobs in November",
+      "dek": "Economists expected 86,000 new jobs. The unemployment rate still dipped to 4.0%, but wage growth was the slowest since 2021.",
+      "caveman": "Every month the US labor department counts how many jobs were added or lost. On Friday it said the economy lost 6,000 jobs in November, the first drop since July. Economists had guessed a gain of 86,000. The department also cut its earlier numbers: September now shows just 3,000 new jobs (not 60,000) and October 144,000 (not 165,000). The unemployment rate, the share of people who want a job but cannot find one, slipped slightly to 4.0%, partly because fewer people were even looking for work. Average hourly pay rose 3.0% over the year, the slowest rise since May 2021, and probably slower than prices are rising. One economist called it a 'low hire, low fire' job market: companies are not firing many people, but they are not hiring much either. Only healthcare and manufacturing added jobs.",
+      "why_it_matters": "If jobs and pay grow slowly while prices keep rising, families can afford less. Weak jobs data also affects what the Federal Reserve does with interest rates, which moves markets everywhere, including Taiwan.",
+      "camps": "Some say one bad month is not a crisis, since unemployment is still low. Others say the downgrades and slow pay growth show workers are losing power, especially in office jobs where AI and cost-cutting are slowing hiring.",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november",
+      "published": "2026-12-04",
       "image": "images/wd-fin-2.jpg",
-      "image_alt": "Elon Musk speaking on stage",
-      "image_credit": "Photo: Getty Images (via CNBC)",
+      "image_alt": "A hiring sign at a business in Los Angeles",
+      "image_credit": "Photograph: Caroline Brehman/AFP/Getty Images (via The Guardian)",
       "terms": [
         {
-          "term": "merger",
-          "explain": "When two companies combine to become one company.",
+          "term": "jobs report",
+          "explain": "A monthly US government count of jobs gained or lost and the unemployment rate.",
           "aliases": [
-            "megamerger",
-            "tie-up"
+            "payrolls"
           ]
         },
         {
-          "term": "exchange ratio",
-          "explain": "In a share-swap deal, how many new shares you get for each old share you own.",
+          "term": "unemployment rate",
+          "explain": "The share of people who want a job and are looking but do not have one.",
           "aliases": []
         },
         {
-          "term": "conflicted party",
-          "explain": "Someone who has interests on both sides of a deal, so they should not decide it.",
+          "term": "revised down",
+          "explain": "When officials change earlier numbers to be lower after getting more data.",
           "aliases": [
-            "conflict of interest"
+            "revision"
           ]
         },
         {
-          "term": "market cap",
-          "explain": "The total value of all of a company's shares on the stock market.",
+          "term": "Federal Reserve",
+          "explain": "The US central bank, which sets key interest rates.",
           "aliases": [
-            "market capitalisation",
-            "valued at"
+            "the Fed"
           ]
         }
       ]
@@ -99,42 +95,48 @@
       "id": "wd-fin-3",
       "section": "world",
       "category": "economy",
-      "headline": "Secondhand app Vinted reportedly in talks to double its value to €16bn as resale booms",
-      "dek": "The Lithuanian clothes-reselling app made €1.1bn in revenue last year. Buying used is becoming normal, not just a bargain hunt.",
-      "caveman": "'Resale' means selling things that were already owned by someone else. Vinted is an app where people sell their used clothes, books and homeware. Bloomberg reported that investors are in talks that would value Vinted at €16bn, double the €8bn it was worth in April. Vinted declined to comment. The company takes a small cut from every sale. In 2025 it made €1.1bn in revenue, up 38%, and €62m in profit, down 19% because it spent a lot to grow into new countries. People sold €10.8bn worth of goods on it last year. It now works in 27 countries, including the US and Australia since this year. High prices have pushed families toward cheaper secondhand clothes, and also made more people sell what they don't wear. Rivals are moving too: eBay bought Depop for $1.2bn earlier this year, and Ikea started a UK secondhand site in August. A Vinted boss calls it 'the normalisation of secondhand'.",
-      "why_it_matters": "Secondhand shopping saves money and keeps clothes out of landfill. Big money flowing in shows it is no longer a niche hobby but a major way people shop.",
-      "camps": "Supporters say resale apps are good for wallets and the planet, and give small sellers a way to earn. Skeptics note profits fell, competition from eBay, Depop and Ikea is rising, and some worry about platforms taking bigger cuts from everyday sellers.",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/business/2026/dec/03/vinted-app-valuation-fundraising-ebay-facebook-marketplace",
-      "published": "2026-12-03",
+      "headline": "Bitcoin falls below $41,000, about half its price a month ago, over fears AI could crack its locks",
+      "dek": "After the NSA warned AI is getting good at the hard maths behind encryption, bitcoin hit its lowest level since January 2024.",
+      "caveman": "Bitcoin is a digital money protected by 'cryptography', the maths that locks digital things so only the owner can use them. This week the US National Security Agency (NSA) warned businesses to upgrade their encryption, because new AI models have solved some very hard maths problems. Big tech companies backed the warning. Investors got scared that bitcoin's locks might one day be broken. Early Saturday, bitcoin fell as low as about $40,907, its lowest since January 2024 and roughly 50% below its price on 4 November. It later bounced to around $42,900. The problem is that bitcoin has no boss: changing its security needs agreement across a huge global network. CNBC notes its last big upgrade took three years to finish. Even some long-time fans are now rethinking their bets.",
+      "why_it_matters": "Crypto prices can halve in weeks. People who bought near the top have lost a lot, and the story shows how a single security worry can shake a market built entirely on trust in maths.",
+      "camps": "Some argue nobody has shown bitcoin's security is actually broken, so this is a panic. Others say the warning is real and bitcoin's slow, leaderless decision-making makes it harder to upgrade than banks or other blockchains.",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
+      "published": "2026-12-05",
       "image": "images/wd-fin-3.jpg",
-      "image_alt": "The Vinted app open on a smartphone",
-      "image_credit": "Photograph: sjscreens/Alamy (via The Guardian)",
+      "image_alt": "A speaker on stage in front of a giant bitcoin logo",
+      "image_credit": "Photo: Getty Images (via CNBC)",
       "terms": [
         {
-          "term": "resale",
-          "explain": "Selling items that someone already owned and used.",
+          "term": "cryptography",
+          "explain": "The maths used to lock and protect digital information.",
           "aliases": [
-            "secondhand",
-            "pre-owned"
+            "encryption"
           ]
         },
         {
-          "term": "valuation",
-          "explain": "How much investors think a whole company is worth.",
+          "term": "bitcoin",
+          "explain": "The best-known cryptocurrency, a digital money not run by any government or bank.",
           "aliases": [
-            "valued"
+            "crypto"
           ]
         },
         {
-          "term": "unicorn",
-          "explain": "A young startup company valued at more than $1bn (or €1bn).",
+          "term": "NSA",
+          "explain": "National Security Agency, the US spy agency that handles code-breaking and digital security.",
           "aliases": []
         },
         {
-          "term": "revenue",
-          "explain": "All the money a company takes in from sales, before costs are taken away.",
+          "term": "post-quantum",
+          "explain": "A newer kind of encryption designed to resist very powerful future computers.",
           "aliases": []
+        },
+        {
+          "term": "decentralized",
+          "explain": "Run by many people around the world with no single boss.",
+          "aliases": [
+            "decentralization"
+          ]
         }
       ]
     },
@@ -142,43 +144,40 @@
       "id": "wd-fin-4",
       "section": "world",
       "category": "economy",
-      "headline": "Trump says Fed chair Kevin Warsh phoned him days before an expected interest-rate rise",
-      "dek": "Trump wants lower rates; the Fed is widely expected to raise them again next Wednesday. Congress built the Fed to decide on its own.",
-      "caveman": "The Federal Reserve ('the Fed') is America's central bank. It sets the main interest rate, which changes how expensive it is to borrow money for houses, cars and businesses. On Thursday President Trump said Fed chair Kevin Warsh, whom Trump appointed, called him and said he had 'never seen an economy like this ever before'. Trump added: 'The bad part is he'll say, well, but now we have to raise interest rates. No, now we should lower interest rates.' Under Warsh the Fed raised rates by a quarter point in September and is widely expected to raise by another quarter point at its meeting on Wednesday. The Fed would not comment. Warsh has refused to discuss his talks with Trump, and said in July he was not uncomfortable getting calls from the president. Congress designed the Fed to make rate decisions independently of what the president wants.",
-      "why_it_matters": "Interest rates touch almost everyone: mortgages, credit cards, savings and jobs. If people believe a president is pushing the central bank, trust in the dollar and in fighting inflation can weaken.",
-      "camps": "Trump and his supporters say a booming economy should mean cheaper borrowing for families. Many economists and critics say presidents leaning on the Fed is risky, because rates should follow data on prices and jobs, not politics.",
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
-      "published": "2026-12-03",
-      "image": "images/wd-fin-4.jpg",
-      "image_alt": "Kevin Warsh and Donald Trump standing in front of US flags",
-      "image_credit": "Photo: Getty Images (via CNBC)",
+      "headline": "Etsy sellers quit in the middle of Christmas season over a new rule letting their work train AI",
+      "dek": "Etsy's new terms, starting 16 December, let it and partners use sellers' content to develop AI. Artists fear copycats.",
+      "caveman": "Etsy is a US website where small makers sell handmade and creative goods. Last month it updated its terms and conditions (the rules sellers must agree to). The part that angered people says Etsy and outside partners can use sellers' content to 'develop, train, test and improve' artificial intelligence. The rules start on 16 December. Some artists and shops have closed their Etsy stores, even though December is when they earn the most. The creators of the webcomic War and Peas called it a 'stab in the back' and said choosing this moment was unfair because it is hardest to leave. A US jewellery brand owner said Etsy's motto is 'keep commerce human' but it wants sellers to let their products train AI for free. Etsy says it will use AI to help promote items, build seller tools and catch fraud, and promises it won't train AI 'designed to replace your creativity' or make copycat items.",
+      "why_it_matters": "It is a clear example of a growing fight: who gets to use creative work to build AI, and should the people who made it be asked or paid?",
+      "camps": "Etsy says the changes are meant to help sellers and it has promised limits. Many sellers say the wording is too vague, the deal is take-it-or-leave-it, and once their work is used for training they can't take it back.",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy",
+      "published": "2026-12-06",
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
       "terms": [
         {
-          "term": "Federal Reserve",
-          "explain": "The US central bank. It sets interest rates and watches over banks.",
+          "term": "terms and conditions",
+          "explain": "The rules you must accept to use a website or service.",
           "aliases": [
-            "the Fed",
-            "Fed"
+            "T&Cs"
           ]
         },
         {
-          "term": "interest rate",
-          "explain": "The price of borrowing money, shown as a percentage per year.",
+          "term": "train AI",
+          "explain": "Feed lots of examples into an AI system so it learns patterns.",
           "aliases": [
-            "rates"
+            "AI training"
           ]
         },
         {
-          "term": "central bank independence",
-          "explain": "The idea that a central bank should decide rates without pressure from politicians.",
-          "aliases": [
-            "independent"
-          ]
+          "term": "copycat",
+          "explain": "A product that copies someone else's design.",
+          "aliases": []
         },
         {
-          "term": "quarter point",
-          "explain": "0.25 percentage points, the usual size of a rate change.",
+          "term": "marketplace",
+          "explain": "A website where many independent sellers sell to buyers.",
           "aliases": []
         }
       ]
@@ -186,43 +185,41 @@
     {
       "id": "wd-tech-1",
       "section": "world",
-      "category": "technology",
-      "headline": "'You sold out your country': both parties grill Nvidia's Jensen Huang in a bruising Senate hearing",
-      "dek": "Huang admitted affairs with a suspected Chinese spy and a senior Nvidia employee, and said he believes computers with Nvidia chips are being smuggled into China.",
-      "caveman": "A 'hearing' is when lawmakers question someone in public. Nvidia makes the chips that power most AI. Its boss, Jensen Huang, quit after his affairs came to light, then was put back as CEO 11 days later with strong backing from President Trump. On Thursday he faced the Senate banking committee for three hours. Republicans and Democrats both attacked him. He admitted a sexual relationship, from the second half of 2024 to early 2026, with Alice Huang, a former executive at Nvidia customer Megaspeed whom US officials suspect of links to Chinese intelligence; China denies this. He also admitted an affair with a senior Nvidia employee. He denied sharing secrets. He said, 'Regretfully, I do believe that computers are being smuggled with our chips in it,' but blamed customers, not Nvidia. Republican Senator John Kennedy mocked his answers as naive. Democrat Elizabeth Warren said he lied. Trump praised him online mid-hearing, but told the New York Times he could 'very easily change my mind'. Commerce Secretary Howard Lutnick testifies on 17 December.",
-      "why_it_matters": "AI chips are seen as a national-security resource. Whether they leak to China, and whether the president protected a friend, could shape US-China tech rules and Nvidia, which affects Taiwan's chip industry too.",
-      "camps": "Critics in both parties say Huang hid risky relationships and let chips reach China, and Democrats call it a corruption scandal reaching into the Trump administration. Huang and his defenders say the private relationship was separate from business, Nvidia blocked suspect buyers, and no one has shown he leaked secrets.",
+      "category": "tech",
+      "headline": "US attorney general: no evidence Nvidia or Jensen Huang committed a crime, but the investigation goes on",
+      "dek": "Todd Blanche called Nvidia 'a good corporate citizen' after a week of tough hearings about chips reaching China.",
+      "caveman": "Nvidia makes the chips that power most AI. Federal investigators are looking at whether restricted servers with Nvidia chips were secretly sent on to China. On Sunday, US Attorney General Todd Blanche told CBS that Nvidia 'up to this point today is a good corporate citizen', and that if anyone there, from the CEO down, committed a crime, they would be charged, but prosecutors have no such information now. On ABC he said there are 'multiple investigations' into many companies that might be breaking export laws, and Nvidia is cooperating. Last week CEO Jensen Huang was questioned in a closed-door House interview and a public Senate hearing, including about his affair with Alice Huang, a former executive at Singapore cloud firm Megaspeed whom some call a suspected Chinese intelligence asset. Blanche said people should not assume she is a spy. Nvidia has created a new chief compliance officer job.",
+      "why_it_matters": "Nvidia's chips are mostly built in Taiwan, so US investigations into where they end up affect Taiwanese factories, jobs and stocks.",
+      "camps": "Supporters of Nvidia say the top law officer has now said no crime has been found. Critics, including lawmakers from both parties, point out that President Trump has publicly said Huang 'did nothing wrong' and worry the probe may go soft; they want tougher export controls.",
       "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
-      "published": "2026-12-03",
+      "source_url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
+      "published": "2026-12-06",
       "image": "images/wd-tech-1.jpg",
-      "image_alt": "Jensen Huang at the witness table in a crowded Senate hearing room",
-      "image_credit": "Photo: Getty Images (via CNBC)",
+      "image_alt": "US Attorney General Todd Blanche",
+      "image_credit": "Photo: Reuters (via CNBC)",
       "terms": [
         {
-          "term": "hearing",
-          "explain": "A public meeting where lawmakers question a witness under oath.",
+          "term": "attorney general",
+          "explain": "The top law officer of the US government, head of the Justice Department.",
           "aliases": [
-            "testimony",
-            "testified"
+            "DOJ"
           ]
         },
         {
           "term": "export controls",
-          "explain": "Government rules that stop certain goods, like advanced chips, being sold to some countries.",
-          "aliases": []
-        },
-        {
-          "term": "smuggling",
-          "explain": "Moving goods across borders secretly and illegally.",
+          "explain": "Government rules that limit selling sensitive goods, like top chips, to certain countries.",
           "aliases": [
-            "smuggled",
-            "diverted"
+            "export laws"
           ]
         },
         {
-          "term": "Senate banking committee",
-          "explain": "A group of US senators that oversees banks, money and trade rules like export controls.",
+          "term": "compliance officer",
+          "explain": "A company employee whose job is to make sure the firm follows the law.",
+          "aliases": []
+        },
+        {
+          "term": "closed-door",
+          "explain": "A meeting not open to the public or press.",
           "aliases": []
         }
       ]
@@ -230,132 +227,123 @@
     {
       "id": "wd-tech-2",
       "section": "world",
-      "category": "technology",
-      "headline": "Microsoft offered 60,000 workers a payout to leave. Other companies are watching to see who says yes",
-      "dek": "US staff have until 9 December. Microsoft says it wants to move money and people toward AI, and expects fewer than 5% to accept.",
-      "caveman": "A 'buyout' is when a company offers workers money to quit by choice instead of firing them. On 26 October Microsoft offered about 60,000 employees in the US, Canada, India and the UK, more than a quarter of its global staff, a package equal to its normal severance (leaving pay). There is no age or years-of-service rule this time. Workers outside the US had to decide by Tuesday; US workers have until 9 December. Microsoft expects fewer than 5% to take it. Its people chief says other business leaders keep calling to learn from it. Research firm Gartner calls this 'rebalancing': not a one-time cut in a bad year, but constantly moving money and talent toward AI and data centres. In a Gartner poll of 76 HR bosses, 72% said their companies were likely or certain to do some rebalancing, such as layoffs, moving staff or retraining, in 2027.",
-      "why_it_matters": "If this works for Microsoft, many big companies may copy it. That could change job security for office workers everywhere as firms reshape themselves around AI.",
-      "camps": "Companies say voluntary exits are kinder than surprise layoffs and let them invest in AI. Worker advocates worry it is quiet pressure to leave, and that AI-driven 'rebalancing' may become a permanent excuse to cut jobs while profits stay high.",
+      "category": "tech",
+      "headline": "NSA weighs strict new limits on AI companies doing code-breaking research",
+      "dek": "Sources say Google, OpenAI and Anthropic already paused AI cryptography work at the spy agency's request; ideas include security clearances.",
+      "caveman": "Encryption is the maths that keeps bank apps, messages and online shopping safe. AI models are now so good at maths that they may find weak spots in it. Reuters, reported by CNBC, says the National Security Agency is considering sweeping rules for AI companies: requiring government security clearances for people doing sensitive cryptography work, limiting what ordinary users can ask AI to do in this area, and letting the NSA get a first look at any big code-breaking discoveries. Two sources say Google, OpenAI and Anthropic have already paused AI-powered cryptography research at the NSA's request. Separately, OpenAI and Anthropic said their own discoveries of weaknesses led to the NSA's public warning this week. If it happens, it would be the strictest US limit on cryptography since the 1990s, when the government tried and failed to control encryption software.",
+      "why_it_matters": "Whoever can break encryption can read secrets. The question is whether the government should control this research, and what that means for scientists, companies and privacy.",
+      "camps": "Supporters say AI code-breaking is a real security risk that needs careful handling. Critics worry about secret government control over basic science and say keeping weaknesses hidden can leave everyone less safe. It is unclear how any rules would be enforced.",
       "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/03/microsoft-buyout-ai-jobs-workforce.html",
-      "published": "2026-12-03",
+      "source_url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html",
+      "published": "2026-12-06",
       "image": "images/wd-tech-2.jpg",
-      "image_alt": "Microsoft CEO Satya Nadella on stage in front of a Copilot sign",
+      "image_alt": "The seal of the US National Security Agency",
       "image_credit": "Photo: Getty Images (via CNBC)",
       "terms": [
         {
-          "term": "buyout",
-          "explain": "An offer of money to workers who agree to leave their jobs voluntarily.",
+          "term": "encryption",
+          "explain": "Scrambling information so only people with the right key can read it.",
           "aliases": [
-            "voluntary exit"
+            "cryptography",
+            "cryptographic"
           ]
         },
         {
-          "term": "severance",
-          "explain": "Money a company pays a worker when their job ends.",
+          "term": "security clearance",
+          "explain": "Government permission to see or work with secret information.",
           "aliases": []
         },
         {
-          "term": "rebalancing",
-          "explain": "Gartner's word for continually shifting staff and money from some areas into others, like AI.",
-          "aliases": [
-            "workforce rebalancing"
-          ]
+          "term": "NSA",
+          "explain": "National Security Agency, the main US code-breaking and spying agency.",
+          "aliases": []
         },
         {
-          "term": "HR",
-          "explain": "Human resources: the part of a company that handles hiring, pay and staff.",
-          "aliases": [
-            "chief human resources officer"
-          ]
+          "term": "code-breaking",
+          "explain": "Finding ways to unlock or read encrypted information.",
+          "aliases": []
         }
       ]
     },
     {
       "id": "wd-tech-3",
       "section": "world",
-      "category": "technology",
-      "headline": "AI shopping bots got lots of attention this Black Friday, but very few people let them actually buy",
-      "dek": "AI traffic to shopping sites jumped, yet agents made under 1% of purchases. People use bots to hunt deals, then click 'buy' themselves.",
-      "caveman": "An 'AI agent' is a chatbot that can do tasks for you, like finding a product and paying for it. Before Black Friday and Cyber Monday, tech firms hyped these shopping agents. Salesforce predicted AI would drive $75.8bn of Cyber Week spending worldwide. Traffic did surge: Adobe said visits to US shopping sites from AI sources rose 91% from last year. But actual buying by bots was tiny. Payments company Adyen said under 0.5% of its transactions over the weekend were made by agents, 'barely a blip'. A fraud-prevention firm said agent purchases were well under 1%. Another data firm said agents placed 203 times more orders than last year, but still only 'a sliver'. Experts say people trust bots to search, but not yet to judge things like stock, shipping fees and delivery dates. One mum told CNBC Meta's Muse bot found a Lego set $28 cheaper and bought it for her.",
-      "why_it_matters": "Big companies are betting billions that AI will shop for us. This shows the gap between hype and what people really do, which matters for jobs, ads and online stores.",
-      "camps": "Optimists say every new technology starts small and orders grew 203-fold in a year. Skeptics say people have good reasons not to hand their wallets to bots: mistakes, hidden fees, privacy and fraud.",
+      "category": "tech",
+      "headline": "Nvidia misses its quarterly report deadline, and investors get more nervous",
+      "dek": "The chipmaker delayed its audited 10-Q filing after reporting a 'material weakness' in its money controls.",
+      "caveman": "Big US companies must file a '10-Q' every three months: an official report, checked by outside accountants, showing sales, costs and profit. Nvidia did not file its 10-Q on time on Friday. The company said its board is investigating whether Huang and the company broke export rules, and it found a 'material weakness' in its financial controls. Investors say this matters because they want to compare what Huang told Congress with Nvidia's official numbers. One strategist told CNBC the missing report is 'the alarming part'. A Wall Street investor guessed Nvidia is afraid to write anything that could clash with Huang's testimony, which included many 'I do not recall' answers. Because Nvidia is so big, trouble there can drag on the whole stock market.",
+      "why_it_matters": "Nvidia is one of the most valuable companies in the world and central to the AI boom. When it hesitates to publish its numbers, pension funds, ETFs and Taiwan's chip suppliers all feel the ripple.",
+      "camps": "Some investors see a short delay while lawyers double-check everything, not proof of wrongdoing. Others say a missed filing plus a 'material weakness' is a serious red flag about how the company is run.",
       "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/03/black-friday-ai-agent-sales.html",
-      "published": "2026-12-03",
+      "source_url": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
+      "published": "2026-12-05",
       "image": "images/wd-tech-3.jpg",
-      "image_alt": "Shoppers carrying bags on a busy city street",
+      "image_alt": "Nvidia CEO Jensen Huang at a US Senate Banking Committee hearing",
       "image_credit": "Photo: Getty Images (via CNBC)",
       "terms": [
         {
-          "term": "AI agent",
-          "explain": "An AI program that can carry out tasks on its own, like searching, booking or buying.",
+          "term": "10-Q",
+          "explain": "A quarterly financial report US public companies must file with regulators.",
           "aliases": [
-            "agentic",
-            "agents",
-            "shopping agents"
+            "quarterly report"
           ]
         },
         {
-          "term": "Black Friday",
-          "explain": "The big shopping day after US Thanksgiving, with heavy discounts.",
-          "aliases": [
-            "Cyber Monday",
-            "Cyber Week"
-          ]
-        },
-        {
-          "term": "traffic",
-          "explain": "The number of visits to a website.",
+          "term": "material weakness",
+          "explain": "A serious problem in a company's system for checking its own financial numbers.",
           "aliases": []
         },
         {
-          "term": "transaction",
-          "explain": "One purchase or payment.",
-          "aliases": [
-            "transactions"
-          ]
+          "term": "audited",
+          "explain": "Checked by independent accountants.",
+          "aliases": []
+        },
+        {
+          "term": "testimony",
+          "explain": "What someone says under oath to a court or lawmakers.",
+          "aliases": []
         }
       ]
     },
     {
       "id": "wd-tech-4",
       "section": "world",
-      "category": "technology",
-      "headline": "Amazon books 120 rocket launches from Jeff Bezos' Blue Origin to race Musk's Starlink in space internet",
-      "dek": "The flights start in 2029 and should carry at least 5,000 satellites. Rockets are scarce, and Blue Origin's New Glenn is still grounded after an explosion.",
-      "caveman": "'Satellite internet' sends internet from satellites in space to dishes on the ground, useful where there are no cables. Amazon is building a network called Leo, planned at more than 7,000 low-orbit satellites; it has launched over 400 since last April. Its rival is SpaceX's Starlink, which has more than 11,000 satellites and over 13 million subscribers. On Thursday Amazon said it ordered 120 more launches on Blue Origin's New Glenn rocket, starting in 2029: 50 on one version and 70 on a bigger one that can carry the equivalent of 70+ first-generation satellites. Amazon says this 'more than doubles' its launch capacity. Both Amazon and Blue Origin were founded by Jeff Bezos. There is a shortage of rockets, partly because SpaceX slowed Falcon 9 launches to test its huge Starship. In May a New Glenn exploded in a ground test and badly damaged its launchpad; Blue Origin now aims to fly again in January 2027.",
-      "why_it_matters": "Who controls space internet matters for remote towns, ships, disaster zones and even wars. Right now one company, SpaceX, dominates.",
-      "camps": "Supporters say more competition for Starlink is good for prices and for not relying on one billionaire. Critics point out that Amazon is buying from another Bezos company, and that thousands more satellites add to space junk and spoil the night sky for astronomers.",
+      "category": "tech",
+      "headline": "AI notetakers are everywhere at work, and so are the lawsuits",
+      "dek": "Otter.ai and Granola face proposed class actions saying their bots recorded people in meetings without consent.",
+      "caveman": "An 'AI notetaker' joins your online meeting, records it and writes a summary. It is handy, but recording people has legal rules: in some US states, everyone in a conversation must agree. Otter.ai, which says it has more than 40 million users, faces a proposed class action (a lawsuit on behalf of many people) in California claiming it recorded people without consent and used the talks to train its speech AI. In August a judge let key wiretap and privacy claims go forward, though nothing has been proven. Granola faces a similar suit filed in July. A cybersecurity lawyer told CNBC that being on the attendee list is not consent, and the host agreeing does not cover people who never signed up. Otter says recording only happens when a user starts it, and users must get permission first.",
+      "why_it_matters": "If you join video calls for work, a bot may be recording you, and your words could end up training an AI. Knowing the rules helps you protect yourself.",
+      "camps": "Companies say the tools save time and that users are responsible for asking permission. Privacy lawyers say the burden should not fall on whoever happens to be in the meeting, and that what vendors keep and train on is the real battleground.",
       "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/03/amazon-blue-origin-new-glenn-launches.html",
-      "published": "2026-12-03",
+      "source_url": "https://www.cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html",
+      "published": "2026-12-05",
       "image": "images/wd-tech-4.jpg",
-      "image_alt": "A rocket lifting off from a coastal launch site",
+      "image_alt": "Office workers in a meeting around a table, seen from above",
       "image_credit": "Photo: Getty Images (via CNBC)",
       "terms": [
         {
-          "term": "low Earth orbit",
-          "explain": "Space fairly close to Earth, a few hundred to a couple of thousand kilometres up, where internet satellites fly.",
+          "term": "class action",
+          "explain": "A lawsuit brought on behalf of a large group of people with the same complaint.",
           "aliases": [
-            "low-orbit",
-            "LEO"
+            "proposed class action"
           ]
         },
         {
-          "term": "constellation",
-          "explain": "A large group of satellites working together as one network.",
+          "term": "consent",
+          "explain": "Clear permission given by a person.",
           "aliases": []
         },
         {
-          "term": "launch capacity",
-          "explain": "How many satellites a company can get into space with the rockets it has booked.",
+          "term": "wiretap",
+          "explain": "Secretly recording or listening to someone's conversation.",
           "aliases": []
         },
         {
-          "term": "Starlink",
-          "explain": "SpaceX's satellite internet service, the biggest in the world.",
-          "aliases": []
+          "term": "transcribe",
+          "explain": "Turn spoken words into written text.",
+          "aliases": [
+            "transcription"
+          ]
         }
       ]
     },
@@ -363,48 +351,38 @@
       "id": "wd-pol-1",
       "section": "world",
       "category": "politics",
-      "headline": "India's parliament votes to grow its lower house by up to 50% and redraw the electoral map",
-      "dek": "The plan also speeds up reserving a third of seats for women. Opposition parties warn Modi's BJP could tilt the map in its favour.",
-      "caveman": "'Delimitation' means redrawing the borders of voting areas. On Thursday India's upper house passed bills, already approved by the lower house on Tuesday, by 177 votes to 65, just over the two-thirds needed. They would grow the lower house (Lok Sabha) from 543 seats to up to 850, and speed up a plan to reserve one-third of seats for women. Now at least 14 state parliaments must approve before the president signs. The government says India's population has grown so much that people need more representatives. The opposition Congress party says Prime Minister Narendra Modi's Bharatiya Janata Party (BJP) rushed it to redraw boundaries in its favour before the 2029 election and weaken minorities, especially Muslims; the BJP denies this. Congress leader Rahul Gandhi said some opposition MPs were threatened and kept from voting; the government denies it. Home Minister Amit Shah said supporters were backing women.",
-      "why_it_matters": "India is the world's biggest democracy. How its map is drawn decides how much voice hundreds of millions of people, and minorities, get for years to come.",
-      "camps": "Supporters say more seats and more women MPs make parliament fairer for a much bigger population. Critics say mixing the popular women's quota with a rushed map change hides a power grab, and that how the lines are drawn will matter more than the headline promises.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o",
-      "published": "2026-12-03",
+      "headline": "Israel set for a new leader: Gadi Eisenkot forms a government to replace Netanyahu",
+      "dek": "Hours before a midnight deadline, the former army chief said 'I did it'. Arab-led parties will back him from outside the coalition.",
+      "caveman": "In Israel, the prime minister needs a 'coalition': a group of parties that together hold a majority of the 120 seats in parliament (the Knesset). After an October election, Gadi Eisenkot, 66, a former military chief and centre-right rival of Benjamin Netanyahu, called President Isaac Herzog just hours before a midnight deadline to say he had enough support. His party, Yashar, won only 21 seats, but he joined with two centre-right parties and one left-wing party. Arab-led parties stayed outside the coalition but said they would support it to stop Netanyahu staying in power. The plan still needs a parliament vote. Eisenkot called it an 'emergency government' and suggested Netanyahu was pushing for action against Iran to keep power. Eisenkot lost his son and two nephews fighting in Gaza; he quit Netanyahu's war cabinet in 2024 and accused him of dragging out the war. He has condemned settler attacks on Palestinians as 'Jewish terrorism', but says he opposes a two-state solution for now.",
+      "why_it_matters": "Netanyahu has dominated Israel for most of three decades. A change at the top could shift policy on Gaza, the West Bank, Iran and relations with the US.",
+      "camps": "Supporters say it ends years of chaotic, hard-right rule. Netanyahu's camp says the coalition is a fragile mix with nothing in common except opposing him. Palestinian rights groups note Eisenkot still rejects a Palestinian state for now, so big changes for Palestinians are not guaranteed.",
+      "source_name": "NPR",
+      "source_url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
+      "published": "2026-12-06",
       "image": "images/wd-pol-1.jpg",
-      "image_alt": "Prime Minister Narendra Modi speaking in parliament",
-      "image_credit": "Image: Sansad TV (via BBC News)",
+      "image_alt": "Gadi Eisenkot arrives at the Knesset in Jerusalem",
+      "image_credit": "Photo: Ohad Zwigenberg/AP (via NPR)",
       "terms": [
         {
-          "term": "delimitation",
-          "explain": "Redrawing the boundaries of election districts.",
+          "term": "coalition",
+          "explain": "A group of parties that join together to hold a majority and form a government.",
           "aliases": [
-            "redraw",
-            "electoral map"
+            "governing coalition"
           ]
         },
         {
-          "term": "Lok Sabha",
-          "explain": "The lower, directly elected house of India's parliament.",
-          "aliases": [
-            "lower house"
-          ]
-        },
-        {
-          "term": "Rajya Sabha",
-          "explain": "The upper house of India's parliament.",
-          "aliases": [
-            "upper house"
-          ]
-        },
-        {
-          "term": "gerrymandering",
-          "explain": "Drawing election boundaries on purpose to help one party win.",
+          "term": "Knesset",
+          "explain": "Israel's parliament, with 120 seats.",
           "aliases": []
         },
         {
-          "term": "two-thirds majority",
-          "explain": "At least two out of every three votes, needed to change India's constitution.",
+          "term": "prime minister",
+          "explain": "The head of government in a parliamentary system like Israel's.",
+          "aliases": []
+        },
+        {
+          "term": "two-state solution",
+          "explain": "The idea of an independent Palestinian state existing alongside Israel.",
           "aliases": []
         }
       ]
@@ -413,41 +391,40 @@
       "id": "wd-pol-2",
       "section": "world",
       "category": "politics",
-      "headline": "Norway's ruling party removes the Nobel Peace Prize chair, a first in 125 years",
-      "dek": "Jørgen Watne Frydnes will leave at year's end. The committee warns about its independence; Trump says it proves the prize is political.",
-      "caveman": "The Nobel Peace Prize is picked by a five-person committee in Norway. For the first time in the prize's 125-year history, a chair has been pushed out by not having his term renewed. Norway's governing Labour party chose not to reappoint Jørgen Watne Frydnes, who became the youngest-ever chair at 39 last year. It picked theologian Sturla Johan Stålsett to lead from 2027. The BBC says the move seems to be about domestic politics: Frydnes was criticised over money troubles at the Utøya organisation, which rebuilt the island where Norway's worst terror attack happened in 2011, while he was its boss. He defends himself and calls it a 'political game'. The committee wrote that its independence matters and warned of serious consequences. The committee has faced strong criticism from Donald Trump and China. Trump posted that the ousting proves the committee is 'highly political', and suggested that was why he never won. This year's prize went to former UN human rights chief Navi Pillay.",
-      "why_it_matters": "The Peace Prize carries huge moral weight around the world. If politicians are seen to control who runs it, people may trust its choices less.",
-      "camps": "Labour figures frame it as a normal choice about who should serve. Critics say it damages the committee's independence at a time when powerful leaders like Trump and Beijing are attacking it. Trump says it just confirms his view that the prize is political.",
+      "headline": "Chuck Schumer, top Democrat in the US Senate, says he won't run again in 2028",
+      "dek": "He will spend his last two years as majority leader after Democrats won both houses of Congress in November.",
+      "caveman": "The US Senate has 100 members, and the 'majority leader' runs its agenda. Chuck Schumer, leader of Senate Democrats for almost ten years, said on Sunday he will not seek re-election in 2028. Democrats swept November's midterm elections and take control of the House and Senate in January, so Schumer will spend his final two years as majority leader. Last week he beat a challenge from Senator Chris Van Hollen, who argued voters wanted new leadership; Senate Democrats picked Schumer 38 to 12 in a secret vote. Schumer said 'this is where I pass the baton' and that his 'new obsession' is helping a Democrat win the White House. His exit opens a race for his New York seat, and Representative Alexandria Ocasio-Cortez has been floated as a possible successor.",
+      "why_it_matters": "Who leads Congress decides which laws get votes. A generational shift in the Democratic Party could change what it fights for, from cost of living to how it handles Trump.",
+      "camps": "Supporters praise his long service and say leaving on his own terms is wise. Progressive critics say Democrats needed fresher, bolder leaders sooner, and some argued he should have stepped aside as leader right away.",
       "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo",
-      "published": "2026-12-03",
+      "source_url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o",
+      "published": "2026-12-06",
       "image": "images/wd-pol-2.jpg",
-      "image_alt": "Jørgen Watne Frydnes speaking at a podium",
-      "image_credit": "Photo: Getty Images (via BBC News)",
+      "image_alt": "Chuck Schumer walks through a hallway",
+      "image_credit": "Image: BBC News",
       "terms": [
         {
-          "term": "Nobel Peace Prize",
-          "explain": "A famous yearly award for work for peace, chosen by a committee in Norway.",
+          "term": "majority leader",
+          "explain": "The leader of the party that controls the US Senate, who sets its agenda.",
           "aliases": [
-            "Nobel committee"
+            "Senate majority leader"
           ]
         },
         {
-          "term": "independence",
-          "explain": "Being free to make decisions without pressure from politicians.",
+          "term": "midterm elections",
+          "explain": "US elections held halfway through a president's four-year term.",
+          "aliases": [
+            "midterms"
+          ]
+        },
+        {
+          "term": "re-election",
+          "explain": "Running again to keep a job you were elected to.",
           "aliases": []
         },
         {
-          "term": "oust",
-          "explain": "To force someone out of a job or position.",
-          "aliases": [
-            "ousted",
-            "ousting"
-          ]
-        },
-        {
-          "term": "theologian",
-          "explain": "Someone who studies religion and ideas about God.",
+          "term": "progressive",
+          "explain": "On the left wing of politics, pushing for bigger change.",
           "aliases": []
         }
       ]
@@ -456,39 +433,38 @@
       "id": "wd-pol-3",
       "section": "world",
       "category": "politics",
-      "headline": "At least 38 killed as violence sweeps Indonesia's Papua around an independence anniversary",
-      "dek": "Mobs burned homes and shops; six children were among 11 bodies found in one town. A rebel group calls it revenge for killed Papuan students.",
-      "caveman": "Papua is the western half of the island of New Guinea. It became part of Indonesia after a UN-backed vote in 1969 that many Indigenous Papuans still reject, and rebels have fought a low-level 'insurgency' since the 1960s. This week, around the anniversary of Papua's independence declaration, violence spread. Amnesty International, citing Indonesian government figures, says at least 38 people died. In Jayapura, attackers set fire to buildings early Wednesday, killing six, including a police officer helping people escape. In Paniai, 11 bodies, six of them children, were found near about 40 burned shops. In Kendari, on another island, a Papuan student died when someone set a university dorm on fire. On Tuesday the army said it killed five fighters in a raid; a rebel spokesperson says four were civilians and called Wednesday's attacks retaliation, saying those killed were Indonesian migrants. Police say they are still looking for the motive and those responsible.",
-      "why_it_matters": "Papua's conflict is old and often hidden from the world. When violence turns into neighbours killing neighbours, children and ordinary families pay the price.",
-      "camps": "Indonesia's government says it is protecting citizens and fighting separatist violence. Papuan independence supporters and rights groups say decades of military operations, the disputed 1969 vote and treatment of Papuans fuel the anger. Both migrants and Papuans have been killed, and neither side's account has been fully checked.",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
-      "published": "2026-12-03",
+      "headline": "Gambia's president Adama Barrow wins a third term with 39% of the vote",
+      "dek": "He once promised a two-term limit. Cost of living, power cuts, jobs and migration dominated the campaign.",
+      "caveman": "The Gambia is a small country in West Africa with about 1.1 million registered voters. President Adama Barrow, 61, a former property developer, first won in 2016, ending the 22-year authoritarian rule of Yahya Jammeh. Now he has won a third term, with 39.3% of the vote against 34.5% for his main rival, former vice-president Ousainu Darboe. Turnout was nearly 70%. Voters were angry about the cost of living, unreliable electricity and unemployment, especially among young people. Many young Gambians leave on dangerous boat trips toward Europe, so migration was also a big issue. Barrow had promised in 2016 to bring in a two-term limit so no one could rule forever like Jammeh, but two attempts to change the constitution failed in parliament. He told Reuters he would now push 'vigorously' for a term limit.",
+      "why_it_matters": "Term limits are a basic guardrail in democracies. When leaders promise them and then stay on, people worry about sliding back toward one-person rule.",
+      "camps": "Barrow's supporters say he won a fair vote and kept the peace. Critics say running for a third term breaks the spirit of his promise, and with under 40% of the vote, most Gambians chose someone else.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo",
+      "published": "2026-12-06",
       "image": "images/wd-pol-3.jpg",
-      "image_alt": "Riot police and an armoured vehicle on a street in Timika, Central Papua",
-      "image_credit": "Photograph: Amsi Rio Pongliku/AFP/Getty Images (via The Guardian)",
+      "image_alt": "Adama Barrow, president of the Gambia",
+      "image_credit": "Photo: Getty Images (via BBC)",
       "terms": [
         {
-          "term": "insurgency",
-          "explain": "An armed fight by a group against the government that rules them.",
+          "term": "third term",
+          "explain": "A third period in office for an elected leader.",
           "aliases": [
-            "rebels",
-            "separatist"
+            "term limit"
           ]
         },
         {
-          "term": "Indigenous",
-          "explain": "The original peoples of a place, before others arrived or took control.",
+          "term": "authoritarian",
+          "explain": "A system where one leader or group holds power without real democratic checks.",
           "aliases": []
         },
         {
-          "term": "Amnesty International",
-          "explain": "A global human rights group that investigates abuses.",
+          "term": "turnout",
+          "explain": "The share of registered voters who actually vote.",
           "aliases": []
         },
         {
-          "term": "retaliation",
-          "explain": "Hurting someone back because they hurt you.",
+          "term": "constitution",
+          "explain": "The basic law that sets the rules of how a country is governed.",
           "aliases": []
         }
       ]
@@ -497,41 +473,43 @@
       "id": "wd-pol-4",
       "section": "world",
       "category": "politics",
-      "headline": "Canada's Carney admits the country will miss its 2030 climate targets as his fast-track projects bill passes",
-      "dek": "Bill C-39 would speed approval of big projects like pipelines. Environmental, labour and Indigenous groups say it cuts safeguards.",
-      "caveman": "A 'climate target' is a promise to cut the pollution that heats the planet by a certain date. On Thursday Canadian Prime Minister Mark Carney said Canada will not meet its 2030 targets, calling them 'well-intentioned' but not right for today. 'We don't get to where we need to be by simply banning gas powered cars or by raising costs,' he said, promising to support a move away from fossil fuels in other ways. The same day, the House of Commons narrowly passed Bill C-39, which now goes to the Senate. It would allow a one-year federal review for big projects deemed in the national interest, and spells out how the government can step into some labour disputes. Business groups say today's reviews are slow and duplicated. Greenpeace Canada said 'bulldozing through nature, Indigenous rights and workers' rights' will not build a strong Canada. Opposition parties, including the Conservatives, voted against it. Carney's government earlier dropped Justin Trudeau's consumer carbon tax.",
-      "why_it_matters": "Canada is a big oil and gas producer. Rich countries giving up on climate promises makes it harder to ask poorer countries to cut their pollution.",
-      "camps": "Carney and business groups say faster building and a strong economy are needed, and that the old targets were unrealistic. Environmental, Indigenous and labour groups, and some Liberals, say weakening rules and dropping targets is a step backward when the climate crisis is getting worse.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo",
-      "published": "2026-12-03",
+      "headline": "US F-16 jet near the Strait of Hormuz was brought down by 'incorrect targeting' from another US aircraft",
+      "dek": "The pilot ejected safely. The Pentagon says it will now say 'incorrect targeting' instead of 'friendly fire'.",
+      "caveman": "'Friendly fire' means being hit by your own side by mistake. US Central Command said a US F-16 fighter jet went down near the Strait of Hormuz on Friday because of 'incorrect targeting' by another American aircraft, during drone and missile threats it blamed on Iran's Revolutionary Guard. The pilot ejected and is in good condition, and an investigation is under way. A US official told the AP the jet crashed after being fired on by US forces; Iran had claimed this earlier. A Pentagon spokesman then said the department will retire the term 'friendly fire' and use 'incorrect targeting' instead, saying 'there is nothing friendly' about it. The Strait of Hormuz is a narrow sea passage that carries a huge share of the world's oil. More than nine months into the Iran war, the US is blockading Iranian ports and guiding ships through.",
+      "why_it_matters": "Hormuz affects oil and gas prices worldwide, including in Taiwan. Accidents like this show how risky and crowded the area has become.",
+      "camps": "Officials say mistakes happen in fast-moving combat and the change of words is about accuracy. Critics say renaming 'friendly fire' looks like spin that softens a serious failure, and that the episode shows the dangers of a long war with no clear end.",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting",
+      "published": "2026-12-06",
       "image": "images/wd-pol-4.jpg",
-      "image_alt": "Mark Carney speaking outdoors",
-      "image_credit": "Photo: Getty Images (via BBC News)",
+      "image_alt": "A US Air Force F-16 fighter jet",
+      "image_credit": "Photograph: Senior Airman Leighton Lucero/US Air Force/AFP/Getty Images (via The Guardian)",
       "terms": [
         {
-          "term": "climate target",
-          "explain": "A promise to cut greenhouse gas pollution by a certain amount by a certain year.",
+          "term": "friendly fire",
+          "explain": "Accidentally attacking your own side or allies.",
           "aliases": [
-            "climate targets"
+            "incorrect targeting"
           ]
         },
         {
-          "term": "fossil fuels",
-          "explain": "Coal, oil and gas, which release carbon dioxide when burned.",
-          "aliases": []
-        },
-        {
-          "term": "carbon tax",
-          "explain": "A charge on fuels that cause carbon pollution, to encourage using less.",
-          "aliases": []
-        },
-        {
-          "term": "whipped vote",
-          "explain": "A vote where party leaders tell their lawmakers how they must vote.",
+          "term": "Strait of Hormuz",
+          "explain": "A narrow waterway between Iran and Oman that a large share of the world's oil passes through.",
           "aliases": [
-            "whipped"
+            "Hormuz"
           ]
+        },
+        {
+          "term": "Central Command",
+          "explain": "The part of the US military in charge of the Middle East.",
+          "aliases": [
+            "Centcom"
+          ]
+        },
+        {
+          "term": "blockade",
+          "explain": "Using military force to stop ships going in or out of a place.",
+          "aliases": []
         }
       ]
     },
@@ -539,41 +517,41 @@
       "id": "wd-lit-1",
       "section": "world",
       "category": "literature",
-      "headline": "Adrienne Kennedy, the trailblazing Black avant-garde playwright, has died at 95",
-      "dek": "Her dreamlike plays dug into race and gender in America. She only reached Broadway at 91, with Ohio State Murders starring Audra McDonald.",
-      "caveman": "'Avant-garde' means art that is new and experimental, breaking the usual rules. Adrienne Kennedy wrote about two dozen plays that went deep into the hidden feelings around race and gender in the US, and critics compared her to Samuel Beckett and Amiri Baraka. She died at 95 in a hospital in Williamsburg, Virginia, Concord Theatricals confirmed. She was born in Pittsburgh in 1931; her mother's story, a child born to a 15-year-old Black orchard worker and the white plantation owner, haunted the family. Her best-known play, Funnyhouse of a Negro (1964), takes place almost entirely inside the mind of a woman torn about her racial identity, with figures like Queen Victoria appearing as parts of her. At Ohio State University in the 1950s she wanted to study English, but the department did not accept Black students. That fed her 1991 play Ohio State Murders, which finally reached Broadway in 2022 when she was 91; Audra McDonald got a Tony nomination for it.",
-      "why_it_matters": "Kennedy showed that theatre could show what racism does inside a person's mind, not just on the street. Her Broadway debut at 91 shows how long recognition can take.",
-      "camps": "Admirers call her a singular talent who went deeper than almost anyone into how racism cracks a person's sense of self. Others note that her experimental, dreamlike style was revered by critics for decades but reached Broadway only very late, raising questions about who big commercial stages make room for.",
+      "headline": "What NPR staff loved in fiction this year: a spy saga, a Hernán Díaz sci-fi tale and a Rachel Cusk puzzle",
+      "dek": "Four picks from NPR's Books We Love list: The Fire Agent, Ply, Life of M and The Palm House.",
+      "caveman": "Every December, NPR's 'Books We Love' list gathers staff favourites. On Sunday four staffers shared fiction picks. Producer Liz Baker chose 'The Fire Agent' by David Baerwald, about a corporate spy for a German Jewish chemical company who keeps turning up at key moments from World War I to the firebombing of Tokyo; it is based on the author's real grandfather, pieced together from boxes of papers found during a wildfire evacuation. Correspondent Elissa Nadworny picked 'Ply' by Pulitzer winner Hernán Díaz, a future story about someone who steals electricity from an all-powerful utility to power rock concerts. Casey Morell chose Rachel Cusk's 'Life of M', about an actress and what celebrities and fans owe each other. Kate Bartlett picked British author Gwendoline Riley's 'The Palm House', about midlife, friendship and a changing media world.",
+      "why_it_matters": "Year-end lists from big outlets like NPR shape what millions of Americans buy and gift in December. This is a snapshot of which books are 'hot' right now.",
+      "camps": "Fans like that staff lists feel personal, not just bestseller charts. Critics note year-end lists often favour already famous authors, while smaller presses and debut writers get less attention.",
       "source_name": "NPR",
-      "source_url": "https://www.npr.org/2026/12/03/1186267326/adrienne-kennedy-obit",
-      "published": "2026-12-03",
-      "image": "images/wd-lit-1.jpg",
-      "image_alt": "Black-and-white photo of a smiling Adrienne Kennedy in 1967",
-      "image_credit": "Photo: Evening Standard/Getty Images (via NPR)",
+      "source_url": "https://www.npr.org/2026/12/06/nx-s1-6061955/npr-staffers-share-their-favorite-fiction-reads-of-2026",
+      "published": "2026-12-06",
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
       "terms": [
         {
-          "term": "avant-garde",
-          "explain": "Art that is experimental and breaks traditional rules.",
-          "aliases": [
-            "avant garde"
-          ]
-        },
-        {
-          "term": "playwright",
-          "explain": "A person who writes plays for the theatre.",
+          "term": "Books We Love",
+          "explain": "NPR's big annual list of recommended books chosen by staff and critics.",
           "aliases": []
         },
         {
-          "term": "Broadway",
-          "explain": "The famous theatre district in New York City; a symbol of top-level American theatre.",
-          "aliases": []
+          "term": "Pulitzer Prize",
+          "explain": "A top US award for writing, including fiction.",
+          "aliases": [
+            "Pulitzer"
+          ]
         },
         {
-          "term": "Tony",
-          "explain": "The top American award for theatre.",
+          "term": "dystopia",
+          "explain": "A story set in a frightening, broken future society.",
           "aliases": [
-            "Tony nomination"
+            "esoteric dystopia"
           ]
+        },
+        {
+          "term": "historical fiction",
+          "explain": "Made-up stories set in a real past period, sometimes based on real people.",
+          "aliases": []
         }
       ]
     },
@@ -581,43 +559,43 @@
       "id": "wd-lit-2",
       "section": "world",
       "category": "literature",
-      "headline": "George Saunders' Vigil, a dark comedy about a dying oil tycoon, gets a star audiobook treatment",
-      "dek": "The Guardian praises Judy Greer's 'livewire' voice as a cheerful ghost who comforts a climate-denying Texan in his last hours.",
-      "caveman": "George Saunders is one of America's most admired fiction writers, known for funny, strange and kind stories. His novel Vigil is about KJ Boone, a Texan oil boss who denied climate change and is now dying in a huge mansion. A chatty spirit called Jill 'Doll' Blaine, who died in the 1970s, crash-lands from the sky to help him into the afterlife and comfort him as he looks back on his life. Another spirit, once a French inventor, angrily tries to make Boone see the damage he did. The Guardian's audiobook review praises the multi-voice production, with Judy Greer as Jill, MacLeod Andrews as the second spirit and Stephen Root as Boone, and its subtle sound design. Don't expect a tidy Scrooge-style redemption, the reviewer says: it is a story about human complexity and the excuses we tell ourselves for our flaws.",
-      "why_it_matters": "Saunders is a big name in US fiction, and Vigil turns climate change, one of today's biggest fights, into a story about conscience and denial.",
-      "camps": "Fans say Saunders mixes comedy and morality like no one else, and the audio version brings his voices to life. Some readers may find a story that refuses to redeem or punish its climate-denying hero frustrating rather than satisfying.",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/books/2026/dec/03/vigil-by-george-saunders-audiobook-review-darkly-comic-tale-of-an-oil-tycoons-reckoning",
-      "published": "2026-12-03",
-      "image": "images/wd-lit-2.jpg",
-      "image_alt": "Author George Saunders",
-      "image_credit": "Photograph: NBC/Lloyd Bishop/Getty Images (via The Guardian)",
+      "headline": "Fantasy is having a moment: NPR staff pick Sabaa Tahir, Robert Jackson Bennett and Kate Quinn",
+      "dek": "Four winter reads from Books We Love, from a monster-tracking duology to a secret library inside the Boston Public Library.",
+      "caveman": "Fantasy means stories with magic, monsters or other worlds. On Saturday NPR staff shared four fantasy favourites from this year's Books We Love list. Dhanika Pineda chose Sabaa Tahir's 'Empire', the second book in her 'Heir' duology (a two-book series), about a tracker tied to a heart-eating monster. Christina Cala picked 'Weavingshaw' by Heba Al-Wasity, a Gothic novel about a young woman who can talk to the dead and must deal with a dangerous trader in secrets, which she called a moving look at the refugee experience. Bill Chappell chose Robert Jackson Bennett's 'A Trade of Blood', the third in a fantasy-mystery series that opens with a death echoing Romeo and Juliet. Rachel Baye picked Kate Quinn's 'The Astral Library', in which a broke young woman finds a magical library in the Boston Public Library that lets readers step inside old books.",
+      "why_it_matters": "Fantasy and 'romantasy' are among the fastest-growing parts of US publishing. These picks show which genre authors are hot heading into gift season.",
+      "camps": "Fans say fantasy is a great escape in a stressful year and that it often tackles real issues, like refugees and empire. Some critics still treat genre fiction as less 'serious' than literary fiction, which fans see as outdated snobbery.",
+      "source_name": "NPR",
+      "source_url": "https://www.npr.org/2026/12/05/nx-s1-6057177/npr-staff-recommend-standout-fantasy-reads-from-this-years-books-we",
+      "published": "2026-12-05",
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
       "terms": [
         {
-          "term": "audiobook",
-          "explain": "A book read aloud and recorded, so you listen instead of read.",
+          "term": "fantasy",
+          "explain": "Fiction with magic, mythical creatures or invented worlds.",
+          "aliases": [
+            "romantasy"
+          ]
+        },
+        {
+          "term": "duology",
+          "explain": "A story told across two books.",
+          "aliases": [
+            "series"
+          ]
+        },
+        {
+          "term": "Gothic novel",
+          "explain": "A dark, spooky story style with mystery, old houses and secrets.",
+          "aliases": [
+            "Gothic"
+          ]
+        },
+        {
+          "term": "genre fiction",
+          "explain": "Books in popular categories like fantasy, crime or romance.",
           "aliases": []
-        },
-        {
-          "term": "tycoon",
-          "explain": "A very rich and powerful businessperson.",
-          "aliases": [
-            "oil tycoon"
-          ]
-        },
-        {
-          "term": "redemption",
-          "explain": "Being saved from your past wrongs, often by changing.",
-          "aliases": [
-            "Scrooge-like"
-          ]
-        },
-        {
-          "term": "climate denier",
-          "explain": "Someone who says human-caused climate change is not real or not serious.",
-          "aliases": [
-            "climate change denier"
-          ]
         }
       ]
     },
@@ -625,41 +603,39 @@
       "id": "wd-lit-3",
       "section": "world",
       "category": "literature",
-      "headline": "The Black List names four winners of its $10,000 award for unpublished novels",
-      "dek": "From over 500 manuscripts: a fake oracle, a plus-size actress, a haunted segregation academy and Appalachian granny magic.",
-      "caveman": "The Black List started as a famous list of the best unmade Hollywood screenplays. Now it also runs an Unpublished Novel Award for books that have not found a publisher yet. In its second year, a panel of 13 judges picked one winner in each of four categories from more than 500 manuscripts. Each gets $10,000. The winning stories: a fake oracle in a world 'abandoned by god' who learns the apocalypse never happened and 'god' is a megacorporation; a plus-size actress who goes home to small-town Vermont for a big role and faces the boy who once asked her out as a joke; a Black filmmaker returning to the Georgia segregation academy where he was the only Black child, where an old oak 'remembers' how his father died; and a disgraced professor fighting a family curse in Appalachia with moonshiner's granny magic.",
-      "why_it_matters": "Prizes for unpublished books give unknown writers money and attention before the big publishers notice them, which helps new voices break in.",
-      "camps": "Supporters say awards like this open doors that agents and publishers keep shut. Skeptics note one small prize can't fix how hard publishing is to enter, and the entries sit firmly in popular genres that already sell.",
-      "source_name": "Literary Hub",
-      "source_url": "https://lithub.com/here-are-the-2026-winners-of-the-the-black-lists-10000-unpublished-novel-award/",
-      "published": "2026-12-03",
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
+      "headline": "From a landscaping trailer to thousands of fans: a 30-year-old's Jane Austen bookstore rides the romance boom",
+      "dek": "Charity Herndon's Austen's Shelf in New Jersey is part of a wave: 232 romance bookstores have opened in the US in three years.",
+      "caveman": "Independent bookstores are shops not owned by big chains. According to the American Booksellers Association, their number in the US has grown 68% since 2020, from about 1,900 to more than 3,200, and 232 romance-focused bookstores have opened in the last three years. CNBC tells the story of Charity Herndon, 30, who opened Austen's Shelf in Bordentown City, New Jersey. In 2025, after a breast cancer scare, she asked herself what she would regret never doing. She and her husband bought an old 7-by-14-foot landscaping trailer for about $6,700 and turned it into a tiny Regency-style mobile bookshop. She opened a real shop in June. Her first book festival drew more than 1,000 people, though she says some local business owners pushed back. Herndon, who also wrote a young adult novel, says: 'We're not just here to sell books. We're here to create community.'",
+      "why_it_matters": "Romance is one of the best-selling kinds of books in the US, powered by young readers and social media. Small shops like this show where the energy in American reading culture is right now.",
+      "camps": "Fans see romance bookstores as welcoming spaces, especially for women readers. Some in the book world worry the boom depends on social media trends and may not last, and small shops still face high rents and thin profits.",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/make-it/2026/12/06/jane-austen-bookstore-charity-herndon.html",
+      "published": "2026-12-06",
+      "image": "images/wd-lit-3.jpg",
+      "image_alt": "Charity Herndon in Regency-style dress at her bookstore",
+      "image_credit": "Photo: Courtesy of Charity Herndon (via CNBC Make It)",
       "terms": [
         {
-          "term": "manuscript",
-          "explain": "The text of a book before it is published.",
+          "term": "independent bookstore",
+          "explain": "A bookshop not owned by a large chain.",
           "aliases": [
-            "manuscripts"
+            "indie bookstore"
           ]
         },
         {
-          "term": "unpublished",
-          "explain": "Not yet printed or released by a publisher.",
+          "term": "romance",
+          "explain": "Fiction centred on a love story, usually with a happy ending.",
           "aliases": []
         },
         {
-          "term": "segregation academy",
-          "explain": "Private schools set up in the US South, often to avoid racial integration after the 1950s.",
+          "term": "Regency",
+          "explain": "The period in early-1800s Britain when Jane Austen's novels are set.",
           "aliases": []
         },
         {
-          "term": "Appalachia",
-          "explain": "A mountain region in the eastern US, with its own culture and history.",
-          "aliases": [
-            "Appalachian"
-          ]
+          "term": "Jane Austen",
+          "explain": "English novelist (1775-1817) who wrote Pride and Prejudice.",
+          "aliases": []
         }
       ]
     },
@@ -667,41 +643,42 @@
       "id": "wd-lit-4",
       "section": "world",
       "category": "literature",
-      "headline": "NPR's Books We Love: romance and sci-fi picks include a Jeff Buckley meet-cute and a monster jellyfish",
-      "dek": "NPR's yearly list has nearly 400 books. Andrew Limbong highlights Deesha Philyaw, a debut by Tessa Yang, and Daniel Kraus.",
-      "caveman": "'Books We Love' is NPR's year-end guide: not a 'top 10' but hundreds of picks from staff and critics, nearly 400 this year. On air, NPR's Andrew Limbong shared some romance and science-fiction choices. Found Time by Caroline Goldstein follows a couple who meet at a Jeff Buckley show in 1990s New York, split up, then meet again as single parents whose kids try to bring them back together. Deesha Philyaw's The True Confessions of First Lady Freeman is about the wife of a famous pastor facing scandalous rumours, and takes sex and desire inside the church seriously. In sci-fi, Tessa Yang's debut The Jellyfish Problem has a biologist fighting a giant jellyfish while dealing with a crush. Limbong also flagged The Sixth Nik by Daniel Kraus, whose Angel Down won the Pulitzer last year: a dark book about a 9-year-old raised in a cult with a brain implant who is sent on a space mission.",
-      "why_it_matters": "Romance and sci-fi have huge fan bases. Big public lists like this help readers find new favourites, including under-the-radar books.",
-      "camps": "Fans say NPR's wide, 'populist' approach is the point: something for everyone. Critics of year-end lists say giant lists can feel like they recommend everything and so help no one choose.",
-      "source_name": "NPR",
-      "source_url": "https://www.npr.org/2026/12/02/nx-s1-6036583/nprs-books-we-love-romance-and-sci-fi",
-      "published": "2026-12-02",
+      "headline": "Kate DiCamillo and Chris Van Dusen return to Mercy Watson, their toast-loving pig, after 20 years together",
+      "dek": "Their new book Love and Mercy comes out from Candlewick next week. DiCamillo says 'the eight-year-old in me takes over.'",
+      "caveman": "Kate DiCamillo is one of America's best-loved children's authors. With illustrator Chris Van Dusen she has made the Mercy Watson books, about a pig and her kind but slightly clueless human family on Deckawoo Drive, for more than 20 years. Their new book, 'Love and Mercy', comes out from Candlewick Press next week, and they spoke to Literary Hub. DiCamillo said everything Van Dusen draws surprises and delights her, and that his art adds not only humour but depth and feeling. Van Dusen said their process hasn't changed since day one: he gets the text, sketches, gets notes, then paints, and now he can 'draw these characters in my sleep'. Asked about the gentle but funny grown-ups in the books, DiCamillo said that when she writes, 'the eight-year-old in me takes over', remaking the safe part of her childhood while remembering that adults often seemed a little clueless.",
+      "why_it_matters": "Children's books are a huge part of US publishing and often the first stories people fall in love with. Long creative partnerships like this are rare.",
+      "camps": "Fans love the series' warmth and humour. Some critics say publishers lean too heavily on proven series and famous names, leaving less room for new children's authors.",
+      "source_name": "Literary Hub",
+      "source_url": "https://lithub.com/the-eight-year-old-in-me-takes-over-kate-dicamillo-and-chris-van-dusen-on-creating-mercy-watson/",
+      "published": "2026-12-04",
       "image": "",
       "image_alt": "",
       "image_credit": "",
       "terms": [
         {
-          "term": "meet-cute",
-          "explain": "A charming or funny first meeting between two people who later fall in love.",
+          "term": "illustrator",
+          "explain": "An artist who draws the pictures for a book.",
           "aliases": []
         },
         {
-          "term": "debut",
-          "explain": "A writer's first published book.",
+          "term": "children's literature",
+          "explain": "Books written for young readers.",
+          "aliases": [
+            "picture book",
+            "early reader"
+          ]
+        },
+        {
+          "term": "publisher",
+          "explain": "The company that edits, prints and sells books.",
+          "aliases": [
+            "Candlewick Press"
+          ]
+        },
+        {
+          "term": "series",
+          "explain": "A set of books about the same characters.",
           "aliases": []
-        },
-        {
-          "term": "speculative fiction",
-          "explain": "Stories that imagine other worlds or futures, like sci-fi and fantasy.",
-          "aliases": [
-            "sci-fi"
-          ]
-        },
-        {
-          "term": "Pulitzer",
-          "explain": "A top American prize for journalism, books and music.",
-          "aliases": [
-            "Pulitzer Prize"
-          ]
         }
       ]
     },
@@ -709,41 +686,40 @@
       "id": "wd-soc-1",
       "section": "world",
       "category": "society",
-      "headline": "Senegal town mourns as more than 100 are feared dead on a migrant boat bound for Europe",
-      "dek": "An overcrowded wooden boat ran out of food and water at sea for 10 days. One man lost seven relatives who left without telling the family.",
-      "caveman": "A 'migrant boat' carries people trying to reach another country, often dangerously and without permission. A long wooden fishing boat called a pirogue is believed to have left Bargny, near Senegal's capital Dakar, on 21 November, heading toward Europe. It drifted for 10 days and ran aground off Mauritania. The UN migration agency (IOM) says people ran out of food and water within days, and many died from thirst and drowning. More than 100 are feared dead; a local official told the BBC 395 people were on board and 224 were believed dead, with about 170 rescued. Only four deaths have been officially recorded so far. A two-year-old who survived the trip later died. Hassan Diallo lost his sister, brother, niece and nephew among seven relatives; they kept the trip secret because their father would have stopped them. 'You hear that your relatives have died, but you can't even see their bodies,' he said.",
-      "why_it_matters": "Young people risk death at sea because they see no future at home. Each tragedy is also a story about jobs, poverty and how hard it is to migrate legally.",
-      "camps": "Some grieving relatives say young people need to stop leaving. Others in the town say the young leave because they want a chance to succeed. Migrant-rights advocates argue that without safe, legal ways to migrate, people will keep taking deadly risks, while governments tend to focus on stopping departures and smugglers.",
+      "headline": "Iran lets women get motorcycle licences for the first time, but only if they wear a hijab",
+      "dek": "Women have long ridden anyway. Police say most will be limited to small 70cc bikes.",
+      "caveman": "In Iran, women can drive cars but the law has said only men can get a motorcycle licence. On Sunday police chief Ahmad-Reza Radan launched a programme letting women get one, but 'safety requirements' and wearing a hijab (a headscarf covering the hair) are 'key conditions'. He said most women will be limited to motorcycles with 70cc engines, smaller than many bikes on sale. Women already ride motorcycles, especially since the 2022 protests after the death of Mahsa Amini, who died in morality police custody after being accused of breaking hijab rules; some ride without a hijab. A 21-year-old in Tehran told the BBC the authorities 'begrudgingly grant us the right that was rightfully ours'. A 22-year-old said she would apply, just as women got car licences while wearing a hijab. Iranian media showed a woman who said she felt 'empowered' after passing.",
+      "why_it_matters": "Small rights matter in daily life: a motorcycle can mean cheaper travel and a job. But tying it to the hijab shows how women's freedom is still controlled.",
+      "camps": "Officials present it as progress with safety rules. Many women see it as authorities giving in to what women were already doing, while keeping control over their bodies. Some welcome any opening; others refuse to accept rights with strings attached.",
       "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo",
-      "published": "2026-12-03",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo",
+      "published": "2026-12-06",
       "image": "images/wd-soc-1.jpg",
-      "image_alt": "A young man in a hooded top standing on the coast in Bargny, Senegal",
-      "image_credit": "Image: BBC News",
+      "image_alt": "An Iranian woman wearing a helmet rides a motorcycle",
+      "image_credit": "Photo: NurPhoto via Getty Images (via BBC)",
       "terms": [
         {
-          "term": "migrant",
-          "explain": "A person who moves from one country to another, often for work or safety.",
+          "term": "hijab",
+          "explain": "A headscarf worn by some Muslim women; in Iran the law requires it in public.",
+          "aliases": []
+        },
+        {
+          "term": "morality police",
+          "explain": "Iranian police who enforce rules on dress and behaviour.",
+          "aliases": []
+        },
+        {
+          "term": "Mahsa Amini",
+          "explain": "A young Iranian woman whose death in police custody in 2022 sparked huge protests.",
           "aliases": [
-            "migrants",
-            "migration"
+            "Woman, Life, Freedom"
           ]
         },
         {
-          "term": "pirogue",
-          "explain": "A long, narrow wooden boat, usually used by fishermen in West Africa.",
-          "aliases": []
-        },
-        {
-          "term": "IOM",
-          "explain": "International Organization for Migration, the UN agency that deals with migrants.",
-          "aliases": []
-        },
-        {
-          "term": "run aground",
-          "explain": "When a boat gets stuck on the shore, sand or rocks.",
+          "term": "cc",
+          "explain": "Cubic centimetres, a measure of engine size; 70cc is a small engine.",
           "aliases": [
-            "ran aground"
+            "engine capacity"
           ]
         }
       ]
@@ -752,43 +728,39 @@
       "id": "wd-soc-2",
       "section": "world",
       "category": "society",
-      "headline": "A five-year-old drowns and nearly 5,000 families lose their shelters as floods hit Gaza again",
-      "dek": "Heavy rain swamped 67 camps for the second time in a month. Most of Gaza's 2.1 million people still live displaced, many in tents.",
-      "caveman": "'Displaced' means forced to leave your home. Most of Gaza's 2.1 million people are displaced and 65% live in tents or makeshift shelters. This week, heavy rain and strong winds flooded Gaza for the second time in a month. Gaza's Winter Emergency Committee, part of the Hamas-run government, said more than 4,900 families had to leave their shelters as 67 camps and sites filled with water. Five-year-old Samir al-Najjar drowned on Wednesday in a farm pond that the rain had filled, near Khan Younis. 'I saw his slipper floating on the water surface,' his mother told the BBC. At Nasser hospital, one emergency department had to stop working after its tent flooded. In Gaza City, a building roof partly collapsed, injuring three. Aid groups are asking for more winter supplies to be allowed in right away.",
-      "why_it_matters": "Winter turns already-hard lives into emergencies. Without solid shelter, clean water and drainage, children and sick people are in danger from cold, floods and disease.",
-      "camps": "Humanitarian organisations are calling for more winter supplies to be let into Gaza immediately. The displacement figures come from an emergency committee of Gaza's Hamas-run government, and the BBC report does not include a response from Israel, which readers should keep in mind.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero",
-      "published": "2026-12-03",
-      "image": "images/wd-soc-2.jpg",
-      "image_alt": "Women walking through floodwater in a displacement camp in Gaza City",
-      "image_credit": "Photo: Reuters (via BBC News)",
+      "headline": "'No one feels safe': doctors at one of Gaza's last hospitals speak out after a deadly strike",
+      "dek": "An Israeli strike on Nasser hospital on 12 November killed six people, including a senior surgeon known as 'the doctor of the poorest'.",
+      "caveman": "Nasser hospital in southern Gaza is one of the only hospitals still working, serving an estimated 1.2 million people, about half of Gaza. On 12 November, while a ceasefire was officially in place, two missiles hit its surgery department, killing six people and injuring 28. Among the dead was senior surgeon Dr Rizk Abu Shaira, killed with some of his patients, including a 13-year-old boy. The hospital director, Dr Ahmed al-Fara, said staff called him 'the doctor of the poorest' because he helped people with nothing. A British volunteer doctor described hearing a super-fast missile, then dust and smoke and fear of a second strike. The strike cut electricity for 48 hours. The Israeli military says it was targeting a senior Hamas fighter at the hospital. It was the seventh Israeli attack on Nasser since the war began in 2023.",
+      "why_it_matters": "Hospitals are supposed to be protected under the laws of war. When they are hit, the sick and wounded lose their last safe place.",
+      "camps": "Israel says Hamas uses hospitals and that it targeted a fighter. Doctors and aid groups say repeated strikes on hospitals during a ceasefire are unacceptable and put patients and staff at constant risk.",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/global-development/2026/dec/06/gaza-israel-missile-airstrike-nasser-hospital-doctors",
+      "published": "2026-12-06",
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
       "terms": [
         {
-          "term": "displaced",
-          "explain": "Forced to leave home because of war or disaster.",
-          "aliases": [
-            "displacement"
-          ]
-        },
-        {
-          "term": "makeshift shelter",
-          "explain": "A rough, temporary place to live made from whatever is available.",
+          "term": "ceasefire",
+          "explain": "An agreement to stop fighting, at least for a time.",
           "aliases": []
         },
         {
-          "term": "humanitarian",
-          "explain": "About helping people in a crisis, for example with food, shelter and medicine.",
+          "term": "laws of war",
+          "explain": "International rules for armed conflict, including protecting hospitals and civilians.",
           "aliases": [
-            "humanitarian organisations"
+            "international humanitarian law"
           ]
         },
         {
           "term": "Hamas",
-          "explain": "The Palestinian armed group that has governed Gaza.",
-          "aliases": [
-            "Hamas-run"
-          ]
+          "explain": "The Palestinian armed group that has ruled Gaza.",
+          "aliases": []
+        },
+        {
+          "term": "double tap",
+          "explain": "A second strike on the same spot after the first, which can hit rescuers.",
+          "aliases": []
         }
       ]
     },
@@ -796,45 +768,41 @@
       "id": "wd-soc-3",
       "section": "world",
       "category": "society",
-      "headline": "Detained immigrants go on mass hunger strikes at six ICE centres, families and activists say",
-      "dek": "More than 200 people may be refusing food to protest long detention and poor conditions. ICE denies strikes at five of the six sites.",
-      "caveman": "A 'hunger strike' is refusing to eat as a protest, often used when people feel they have no other way to be heard. ICE (Immigration and Customs Enforcement) is the US agency that arrests and holds immigrants. Families and activists told the Guardian that people held at six ICE facilities in New Jersey, Louisiana, Texas and Virginia began mass hunger strikes in the past week, apparently organised separately. Probably more than 200 people are involved; at Delaney Hall in Newark, New Jersey, at least 80 were taking part on Thursday. They are protesting detention that can last with no end date, slow immigration cases and conditions they call neglectful. ICE said there were 'NO' hunger strikes at four of the centres and that one at a fifth ended on 1 December. The Guardian has tracked dozens of hunger strikes in ICE custody over the past two years.",
-      "why_it_matters": "Hunger strikes are a sign of desperation. How detained people are treated tests whether a country respects basic rights, even for people it wants to deport.",
-      "camps": "Immigrant-rights groups call the strikes brave acts of resistance against a cruel system. The Trump administration says it is enforcing immigration law and denies most of the strikes are happening; it has pushed for mass deportations, which Democrats call a 'violent mass deportation machine'.",
+      "headline": "Families say ICE punished hunger strikers in a Louisiana detention center",
+      "dek": "Detainees protesting conditions were pepper-sprayed, threatened with solitary and moved, five women told the Guardian. ICE says the strike has ended.",
+      "caveman": "ICE (Immigration and Customs Enforcement) holds immigrants in detention centers while their cases are decided; many are run by private companies. A hunger strike, refusing food, is a protest. On 23 November detainees began one at the River correctional center in Ferriday, Louisiana, run by private firm LaSalle Corrections. Five women whose loved ones are held there told the Guardian that guards and officials pepper-sprayed a group of detainees, threatened them with solitary confinement and moved some strikers to other facilities. One said, 'They treat them poorly, they threaten them.' The Guardian counted eight group hunger strikes in immigration detention in one week, including in New Jersey, Texas, Virginia and Wisconsin. ICE and the Department of Homeland Security denied strikes were ongoing at several sites and said the River strike ended on 1 December. LaSalle did not respond.",
+      "why_it_matters": "People in detention have few ways to be heard. How authorities respond to peaceful protest says a lot about how detainees are treated behind closed doors.",
+      "camps": "Families and advocates say detainees are being punished for speaking up about bad conditions. ICE says there are no ongoing strikes at most of the named sites; details are hard to check because access to detention centers is restricted.",
       "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/us-news/2026/dec/03/detained-immigrants-mass-hunger-strike-ice-facilities",
-      "published": "2026-12-03",
+      "source_url": "https://www.theguardian.com/us-news/2026/dec/06/ice-detention-hunger-strike-alleged-retaliation",
+      "published": "2026-12-06",
       "image": "images/wd-soc-3.jpg",
-      "image_alt": "Federal agents outside Delaney Hall detention centre in Newark, New Jersey",
-      "image_credit": "Photograph: Julius Constantine Motal/The Guardian",
+      "image_alt": "The River correctional center, an ICE detention facility in Ferriday, Louisiana",
+      "image_credit": "Photograph: Gerald Herbert/AP (via The Guardian)",
       "terms": [
+        {
+          "term": "ICE",
+          "explain": "Immigration and Customs Enforcement, the US agency that arrests and detains immigrants.",
+          "aliases": [
+            "immigration detention"
+          ]
+        },
         {
           "term": "hunger strike",
           "explain": "Refusing to eat as a form of protest.",
-          "aliases": [
-            "hunger strikes",
-            "hunger strikers"
-          ]
-        },
-        {
-          "term": "ICE",
-          "explain": "Immigration and Customs Enforcement, the US agency that detains and deports immigrants.",
           "aliases": []
         },
         {
-          "term": "detention",
-          "explain": "Being held by authorities and not allowed to leave.",
+          "term": "solitary confinement",
+          "explain": "Keeping a prisoner alone in a cell, cut off from others.",
           "aliases": [
-            "detained",
-            "detention centre"
+            "solitary"
           ]
         },
         {
-          "term": "deportation",
-          "explain": "Forcing someone to leave a country and return to another one.",
-          "aliases": [
-            "deport"
-          ]
+          "term": "detention center",
+          "explain": "A place where people are held, often while immigration cases are decided.",
+          "aliases": []
         }
       ]
     },
@@ -842,42 +810,38 @@
       "id": "wd-soc-4",
       "section": "world",
       "category": "society",
-      "headline": "Fake nudes and bosses spying on camera: a third of Australian workers faced tech abuse at work",
-      "dek": "A national survey found harassment through group chats, monitoring and fake sexual images. Only 15% reported it.",
-      "caveman": "'Tech-facilitated abuse' means using phones, apps, cameras or the internet to harass, control or hurt someone. Australia's online-safety regulator, the eSafety Commissioner, surveyed 2,127 workers. One in three said they had faced this kind of abuse at work in the past three years. The most common types: bullying and harassment (23%), being watched or tracked (15%), sexual harassment through tech (15%) and online hate (8%). One young woman said her manager watched staff on camera for hours from home. Another said a colleague she turned down used his admin access to read her chats. A man said a co-worker made fake nude images of him and posted them online. Gender was the reason most often named (29%). Rates were much higher for First Nations people (61%), people with disabilities (43%) and LGBTQ+ people (40%). Only 15% reported their latest experience, mostly because they wanted to move on and avoid attention.",
-      "why_it_matters": "Work chats, cameras and tracking tools are everywhere now. Without clear rules, they can become tools to control and harass, especially women and minorities.",
-      "camps": "eSafety chief Julie Inman Grant says leaders must set the tone and abuse should never be downplayed. She also notes harm may not be what employers or colleagues intend, but tracking and device control can still become coercive, so workplaces should regularly review their tech policies. Workplace tools are widely used for ordinary reasons, so the debate is about where normal oversight ends and control begins.",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/australia-news/2026/dec/04/technology-facilitated-abuse-australian-workers-bosses-esafety",
-      "published": "2026-12-03",
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
+      "headline": "Fighting in DR Congo is making a record Ebola outbreak worse, WHO chief warns",
+      "dek": "More than 6,000 people have died since May. Attacks on health workers are blocking contact tracing, Tedros says.",
+      "caveman": "Ebola is a deadly virus spread through body fluids. An outbreak of the Bundibugyo strain in the Democratic Republic of the Congo, which began in May, has killed more than 6,000 people, with over 12,000 cases, the deadliest in the country's history; cases have also been reported in Kenya, Uganda and Nigeria. On Saturday World Health Organization head Dr Tedros Adhanom Ghebreyesus warned that 'relentless fighting' in three eastern regions, where over 95% of cases are, is 'actively derailing' the response. Last month 34,000 people fled attacks around one village, including five Ebola patients and more than 1,000 high-risk contacts. Two drivers carrying medical supplies were killed on Saturday. 'Peace is a prerequisite for health,' Tedros said, warning that without it, containment could become 'nearly impossible'. Charity MSF has said aid money is not reaching unpaid front-line workers.",
+      "why_it_matters": "Diseases do not stop at borders. War makes it impossible to trace contacts, isolate patients and bury the dead safely, so outbreaks grow.",
+      "camps": "Health groups say ending violence and paying front-line workers are urgent. Armed groups and governments blame each other for the fighting, and aid groups warn that missing funds and poor oversight are also part of the problem.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o",
+      "published": "2026-12-06",
+      "image": "images/wd-soc-4.jpg",
+      "image_alt": "Health workers in protective gear respond to the Ebola outbreak in DR Congo",
+      "image_credit": "Photo: Reuters (via BBC)",
       "terms": [
         {
-          "term": "tech-facilitated abuse",
-          "explain": "Using technology like phones, apps or cameras to harass, control or hurt someone.",
+          "term": "Ebola",
+          "explain": "A severe, often deadly virus spread through contact with body fluids.",
           "aliases": [
-            "technology-facilitated abuse"
+            "Bundibugyo"
           ]
         },
         {
-          "term": "eSafety Commissioner",
-          "explain": "Australia's government regulator for online safety.",
-          "aliases": [
-            "eSafety"
-          ]
+          "term": "WHO",
+          "explain": "World Health Organization, the UN agency for global health.",
+          "aliases": []
         },
         {
-          "term": "coercive",
-          "explain": "Using pressure or control to make someone do what you want.",
-          "aliases": [
-            "coercive behaviours"
-          ]
+          "term": "contact tracing",
+          "explain": "Finding everyone who was near an infected person so they can be checked or isolated.",
+          "aliases": []
         },
         {
-          "term": "First Nations",
-          "explain": "The Indigenous peoples of Australia.",
+          "term": "outbreak",
+          "explain": "A sudden rise in cases of a disease in one area.",
           "aliases": []
         }
       ]
