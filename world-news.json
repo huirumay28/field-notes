@@ -1,50 +1,196 @@
 {
   "paper_name": "Field Notes",
-  "fetched_at": "2026-12-09T08:00:00+08:00",
-  "notes": "Wednesday 9 Dec 2026 world issue (Taipei ~08:00). Window: Mon 7 – Tue 8 Dec (US/Europe). Economy: Samsung to buy Modexus for $14.5bn; Trafigura record $8.3bn profit, $8bn payout; Audi plans 12,500 job cuts; Bessent says Iran is in a depression. Tech (US): first DOJ case over Nvidia chip diversion via Megaspeed; Anthropic bars Claude from breaking cryptography; Microsoft's Brad Smith asks Congress for AI safety law; New York Times sues SpaceXSI over Grok training. Politics: AfD's Siegmund becomes first far-right state premier since WWII; Ocasio-Cortez to run for Senate in 2028; Syria two years after Assad; Kenya court voids $2.5bn US health deal. Literature (US): Frank Miller dies at 69; NPR's 2026 debuts; Whiting nonfiction grants; Lit Hub's last new-books list of 2026. Society: HIV deaths up 26% in parts of Zambia after USAID cuts; East African migrants trapped in Yemen; EEOC ends EEO-1 race/sex reporting; Ethiopian runner Frehiwot Gesese killed, husband suspected.",
+  "fetched_at": "2026-12-10T08:00:00+08:00",
+  "notes": "Thursday 10 Dec 2026 world issue (Taipei ~08:00). Window: Tue 8 – Wed 9 Dec (US/Europe). Economy: Fed raises rates to 4–4.25% and signals more hikes despite Trump; VW offers €50,000 'sprint bonus' to quit; EU unveils 'Diversify EU' trade tools incl. a 'kill switch'; Broadcom AI chip sales up 245%. Tech (US): Nvidia cuts Huang's pay to $1, discloses grand jury subpoena and Taiwan-deliveries review; OpenAI adds ChatGPT violence safeguards after Tumbler Ridge filing; House passes Chinese-car ban to 2042; Google launches Gemini 'minis' agents. Politics: Knesset to vote Thursday on Eisenkot government; Canada's 'North Star' foreign policy; drone attack on Colombian president's helicopter; Rubio calls Zelensky 'ungrateful'. Literature (US): Nafissa Thompson-Spires wins Center for Fiction First Novel Prize; Maureen Corrigan's 10 best of 2026; Lit Hub's 42 favorites; Pioneer Works–Palantir backlash. Society: Haitians flee Carrefour fighting; Polish group Ordo Iuris targets African rights groups; Australia's A$5.8m campaign on sexual strangulation; Hamdok warns Sudan could be a failed state.",
   "stories": [
     {
       "id": "wd-fin-1",
       "section": "world",
       "category": "economy",
-      "headline": "Samsung will buy US cooling company Modexus for about $14.5 billion to keep AI data centers cool",
-      "dek": "AI computers get very hot. Samsung wants a bigger piece of the business that cools them down.",
-      "caveman": "A data center is a big building full of computers. AI data centers use powerful chips that get very hot, so they need strong air or liquid cooling, like a giant fridge for computers. On Wednesday (Korea time), Samsung Electronics, the South Korean tech giant, said it will buy Modexus Solutions, a US maker of cooling systems, for around $14.5 billion. Samsung will own 100% of Modexus, which will keep running as a separate company inside Samsung. Modexus has 29 factories in 10 countries and sells to big North American “hyperscalers” (huge cloud companies) and data center operators. On the stock market it was worth about $10.88 billion, so Samsung is paying extra; Modexus shares jumped about 23% in after-hours trading. The boards of both companies agreed. The deal should close in the middle of 2027 if shareholders and regulators say yes. Last year Samsung also bought FläktGroup, a European cooling company. Samsung CEO TM Roh said a stronger position in AI data center cooling is “essential” for Samsung's future growth.",
-      "why_it_matters": "Taiwan builds a large share of the world's AI servers. Big deals like this can change who supplies the parts around those servers, including cooling parts, and show where companies think the AI money is going.",
-      "camps": "Supporters say AI demand will keep growing, so owning a cooling leader is smart. Skeptics note that investors have been nervous about AI spending this month and say paying a big premium is risky if the boom slows. Regulators will also check the deal before it can close.",
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
+      "headline": "The US central bank raises interest rates again and says two more rises may come in 2027 — even as Trump demands cuts",
+      "dek": "The Fed lifted its key rate by a quarter point to 4%–4.25%. Prices in the US have been rising faster in recent months.",
+      "caveman": "The Federal Reserve (“the Fed”) is America's central bank. One of its main tools is the interest rate: the price of borrowing money. When prices rise too fast (inflation), the Fed raises rates so loans cost more, people and companies borrow and spend less, and prices calm down. On Wednesday, all members of the Fed's rate-setting group voted to raise the rate by 0.25 percentage points, to a range of 4% to 4.25%. It is the second rise this year. New forecasts show nine officials expect two more rises by the end of 2027, and eight expect three. Only one official thinks rates will end lower. In September most expected only one or two. President Donald Trump wanted the opposite. He wrote that the US should have “the Lowest Interest Rate of any Country in the World,” and after the decision said the Fed was trying to “kill” the economy. The New York Times reported that White House aide Natalie Harp emailed Fed board members asking for cuts. Fed chair Kevin Warsh said he did not get that email, called his relationship with Trump “very good”, and said board members did not see the message as big news. US stocks ended about flat.",
+      "why_it_matters": "When US rates go up, money often flows toward the US dollar. That can weaken other currencies (the Taiwan dollar fell past 33 per US dollar this week) and affect loans, savings and stock markets around the world.",
+      "camps": "Supporters of the hike say inflation is the bigger danger and the Fed must act on its own, not on political orders. Critics, including Trump, say high rates hurt home buyers and businesses; November US home sales fell nearly 15%. Many economists also worry about pressure on the Fed's independence.",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
       "published": "2026-12-09",
       "image": "images/wd-fin-1.jpg",
-      "image_alt": "A Samsung logo on a display screen",
-      "image_credit": "Photo: Getty Images (via CNBC)",
+      "image_alt": "Fed chair Kevin Warsh at a news conference in Washington",
+      "image_credit": "Photo: Julia Demaree Nikhinson/AP (via The Guardian)",
       "terms": [
         {
-          "term": "data center",
-          "explain": "A building full of computers that store data and run online services and AI.",
+          "term": "Federal Reserve",
+          "explain": "The central bank of the United States; it sets key interest rates.",
           "aliases": [
-            "data centers"
+            "Fed",
+            "central bank"
           ]
         },
         {
-          "term": "hyperscaler",
-          "explain": "A giant cloud company that runs huge data centers, like Amazon, Microsoft or Google.",
+          "term": "interest rate",
+          "explain": "The price of borrowing money, shown as a percent per year.",
           "aliases": [
-            "hyperscalers"
+            "rates"
           ]
         },
         {
-          "term": "liquid cooling",
-          "explain": "Cooling computer chips with liquid instead of only air; it removes heat faster.",
+          "term": "inflation",
+          "explain": "When prices of everyday things rise over time.",
+          "aliases": []
+        },
+        {
+          "term": "percentage point",
+          "explain": "A change of 1 in a percent number; 0.25 points is often called “a quarter point”.",
           "aliases": [
-            "air cooling"
+            "quarter point"
           ]
         },
         {
-          "term": "acquisition",
-          "explain": "When one company buys another company.",
+          "term": "central bank independence",
+          "explain": "The idea that a central bank should decide rates without orders from politicians.",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "id": "wd-fin-2",
+      "section": "world",
+      "category": "economy",
+      "headline": "Volkswagen offers workers up to €50,000 extra if they agree to quit by February, as it fights Chinese carmakers",
+      "dek": "The “sprint bonus” halves after February. VW plans 100,000 job cuts by 2030; a day earlier its brand Audi announced 12,500.",
+      "caveman": "Volkswagen (VW) is Europe's biggest carmaker. It is struggling: Chinese car companies sell cheaper cars, and demand for VW's electric cars is slow. VW is doing the biggest reorganisation in German car history, hoping to save more than €3bn, and says this will mean 100,000 fewer jobs by 2030. On Tuesday it announced 7,500 short-term job losses. On Wednesday it added a “sprint bonus”: anyone who signs an agreement to leave by 28 February 2027 gets up to €50,000 (before tax) on top of the normal redundancy (leaving) package. After February the bonus drops to €25,000, and the programme ends on 30 June 2027. Managers can take it too. VW's HR chief said the company must become “faster and more competitive” but wants to treat people fairly. VW shares rose 1%. Unions are angry about the wider cuts; at Audi, two assembly lines may close.",
+      "why_it_matters": "Germany's car industry supports hundreds of thousands of jobs. When it shrinks, suppliers around the world — including some in Taiwan that make chips, parts and electronics for cars — can feel it.",
+      "camps": "VW says paying people to leave voluntarily is kinder than firing them. Unions say workers are paying for bad management choices. Some economists say Europe needs to protect its car industry from subsidised Chinese cars; others say tariffs would make cars more expensive for buyers.",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/business/2026/dec/09/volkswagen-sprint-bonus-redundancy-job-losses-germany-china",
+      "published": "2026-12-09",
+      "image": "images/wd-fin-2.jpg",
+      "image_alt": "A Volkswagen factory in Germany",
+      "image_credit": "Photo: Fabian Bimmer/Reuters (via The Guardian)",
+      "terms": [
+        {
+          "term": "restructuring",
+          "explain": "When a company changes how it is organised, often closing parts and cutting jobs.",
           "aliases": [
-            "acquire"
+            "reorganisation"
+          ]
+        },
+        {
+          "term": "redundancy",
+          "explain": "Losing your job because the company no longer needs the role.",
+          "aliases": [
+            "redundancy package",
+            "layoff"
+          ]
+        },
+        {
+          "term": "union",
+          "explain": "A group of workers who join together to bargain with their employer.",
+          "aliases": [
+            "unions"
+          ]
+        },
+        {
+          "term": "subsidy",
+          "explain": "Money or help from a government to make a business cheaper to run.",
+          "aliases": [
+            "subsidised"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wd-fin-3",
+      "section": "world",
+      "category": "economy",
+      "headline": "Europe plans a trade “kill switch” and faster tariffs to defend itself — mostly from China",
+      "dek": "The “Diversify EU” plan would let Brussels quickly limit a country's access to the EU market and push industries to stop relying on one supplier.",
+      "caveman": "Trade means countries buying and selling to each other. A “trade war” is when they hurt each other with tariffs (taxes on imports) or by blocking exports. On Wednesday the European Commission (the EU's executive) proposed a big set of new tools called “Diversify EU”. They include faster tariffs and quotas (limits) on foreign goods, limits on foreign investment, and blocking foreign companies from bidding for EU government contracts. A tool called “Ready EU” would act like a “kill switch”: it could quickly restrict a foreign country's access to the EU's single market in an emergency, such as a threat to hospital supplies or a stop to digital services. The plan does not name China, but it is a response to China. Last year Beijing limited exports of computer chips, and European carmakers warned they were “days away” from stopping production. China also limited rare earth exports twice in 2025. The EU gets 88% of its rare earths and 92% of its permanent magnets (used in electric car motors and wind turbines) from China. If an industry gets 50% or more of something from one supplier, it may need a “diversification plan”. EU official Stéphane Séjourné said Europe needs “a shield and a sword”.",
+      "why_it_matters": "Taiwan is a big chip supplier and wants to be seen as a “trusted” partner. If Europe tries to buy less from China, it may look for more partners like Taiwan, Japan and Korea.",
+      "camps": "Supporters say Europe was too slow and too open, and factories were closing. Critics warn these tools could start tit-for-tat trade fights, raise prices for consumers, and be used to protect weak companies. The 27 member states and the European Parliament still have to agree.",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/business/2026/dec/09/european-commission-reveals-rapid-action-trade-war-tools-including-kill-switch",
+      "published": "2026-12-09",
+      "image": "images/wd-fin-3.jpg",
+      "image_alt": "EU flags outside the European Commission headquarters in Brussels",
+      "image_credit": "Photo: Nicolas Economou/NurPhoto/Rex/Shutterstock (via The Guardian)",
+      "terms": [
+        {
+          "term": "tariff",
+          "explain": "A tax on goods brought in from another country.",
+          "aliases": [
+            "tariffs"
+          ]
+        },
+        {
+          "term": "quota",
+          "explain": "A limit on how much of something can be imported.",
+          "aliases": [
+            "quotas"
+          ]
+        },
+        {
+          "term": "single market",
+          "explain": "The EU system that lets goods, services, money and people move freely among member countries.",
+          "aliases": []
+        },
+        {
+          "term": "rare earths",
+          "explain": "A group of metals used in magnets, phones, electric cars and weapons.",
+          "aliases": [
+            "rare earth"
+          ]
+        },
+        {
+          "term": "European Commission",
+          "explain": "The EU's executive body; it proposes laws and runs trade policy.",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "id": "wd-fin-4",
+      "section": "world",
+      "category": "economy",
+      "headline": "Broadcom's AI chip sales jump 245% and it predicts even faster growth — a sign the AI spending boom is not over yet",
+      "dek": "The US chip company almost doubled its revenue from a year ago. Its shares rose about 4% after hours, after four months of falls.",
+      "caveman": "Broadcom is a big American chip company. It designs “custom” AI chips for companies like Google, and works with Anthropic and OpenAI. On Wednesday it reported results for its latest quarter (three months). Revenue (money from sales) was up 97% from $18bn a year ago, so it nearly doubled. Profit was $15.7bn. Sales of AI chips rose 245% to $22.3bn, more than Wall Street expected. Broadcom said next quarter's revenue should double to about $38.7bn, with AI chips reaching $26bn. CEO Hock Tan raised his forecast for AI revenue in fiscal 2027 to $125bn, from $115bn, and the board approved buying back up to $20bn of its own shares. The results matter because many investors had become nervous that AI spending was too big and might slow down; Broadcom's stock had fallen for four months and lost more than a third of its value since June. After the report, its shares rose about 4% in after-hours trading.",
+      "why_it_matters": "Broadcom's AI chips are made by Taiwanese factories such as TSMC, and Taiwan companies build many of the servers they go into. Strong orders here usually mean busy factories in Taiwan.",
+      "camps": "Bulls say this shows real, growing demand for AI. Skeptics say a few huge customers are spending borrowed money, and if they slow down, chip makers could be hit hard. The new Democratic-controlled Congress, arriving in January, may also be tougher on big tech.",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+      "published": "2026-12-09",
+      "image": "images/wd-fin-4.jpg",
+      "image_alt": "Broadcom CEO Hock Tan arriving at a White House office building in Washington",
+      "image_credit": "Photo: Finn Gomez/Getty Images (via CNBC)",
+      "terms": [
+        {
+          "term": "revenue",
+          "explain": "All the money a company takes in from sales, before costs.",
+          "aliases": [
+            "sales"
+          ]
+        },
+        {
+          "term": "custom chip",
+          "explain": "A chip designed for one customer's special job, instead of a general chip.",
+          "aliases": [
+            "custom silicon"
+          ]
+        },
+        {
+          "term": "guidance",
+          "explain": "A company's own forecast for its future results.",
+          "aliases": [
+            "forecast"
+          ]
+        },
+        {
+          "term": "share buyback",
+          "explain": "When a company buys its own shares from the market, often pushing the price up.",
+          "aliases": [
+            "buyback"
           ]
         },
         {
@@ -55,176 +201,51 @@
       ]
     },
     {
-      "id": "wd-fin-2",
-      "section": "world",
-      "category": "economy",
-      "headline": "Oil trader Trafigura made a record $8.3 billion from war chaos and will pay $8 billion to its staff-owners",
-      "dek": "The US-Iran war disrupted energy flows. Commodity traders who move oil around the world earned huge profits.",
-      "caveman": "Trafigura is a Swiss “commodities trader”: it buys and sells oil, metals and other raw materials and moves them around the world. It is privately owned — more than 1,400 of its roughly 14,000 workers own shares. In the year to the end of September, Trafigura made a record profit of $8.3 billion, up from $2.7 billion the year before. Its old record, $7.4 billion in 2023, came after Russia's full invasion of Ukraine. This year, the US-Iran war disrupted global energy flows. Trafigura declared $8.05 billion in dividends (profits paid out to owners); most is expected to go to top traders and senior executives. The CEO, Richard Holtum, said the profit came mainly from bigger volumes and margins, not just higher prices, because keeping energy moving became more complex, costly and risky. Rival trader Glencore also expects its trading unit to earn more than $5.5 billion in 2026.",
-      "why_it_matters": "When wars disrupt oil and gas, ordinary people pay more for fuel and flights — in Taiwan, November airfares were up 14% from a year earlier. This story shows who can profit from the same chaos.",
-      "camps": "Traders say they take real risks to keep energy flowing when routes are dangerous, so high profits reward hard work. Critics call it a “war windfall” and argue such profits should be taxed more while families struggle with energy bills.",
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/08/trafigura-earnings-oil-iran-war.html",
-      "published": "2026-12-08",
-      "image": "images/wd-fin-2.jpg",
-      "image_alt": "Oil storage tanks",
-      "image_credit": "Photo: Getty Images (via CNBC)",
-      "terms": [
-        {
-          "term": "commodities trader",
-          "explain": "A company that buys, sells and ships raw materials like oil, metals and grain.",
-          "aliases": [
-            "commodity"
-          ]
-        },
-        {
-          "term": "dividend",
-          "explain": "Part of a company's profit paid to its shareholders.",
-          "aliases": [
-            "dividends"
-          ]
-        },
-        {
-          "term": "windfall",
-          "explain": "A large, unexpected gain of money.",
-          "aliases": []
-        },
-        {
-          "term": "margin",
-          "explain": "The difference between what something costs you and what you sell it for.",
-          "aliases": [
-            "margins"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "wd-fin-3",
-      "section": "world",
-      "category": "economy",
-      "headline": "Audi wants to cut 12,500 jobs to fight cheaper Chinese carmakers; unions call it “Operation Axe”",
-      "dek": "German car factories are under pressure as Chinese electric cars arrive with big discounts.",
-      "caveman": "Audi is a German luxury car brand owned by Volkswagen (VW). It wants to cut 12,500 jobs, part of 100,000 job cuts across VW, as it tries to compete with Chinese rivals. This comes on top of 7,500 cuts that Audi agreed with workers in 2025. Unions nicknamed the plan “Operation Axe”. Audi's finance chief reportedly said the company's “economic survival and future are at stake”. Leaders of IG Metall, Germany's big metalworkers' union, and Audi's works council (elected worker representatives) wrote to staff promising to resist the job cuts and the proposed pay cuts. Audi says talks with the works council are going on. German carmakers are struggling: Chinese brands have brought their price wars to Germany, and BYD cut prices on some electric cars by up to 40% in Black Friday deals. China now sells far more to the EU than it buys — a trade surplus of about £1bn a day.",
-      "why_it_matters": "Germany's car industry employs huge numbers of people and buys parts from around the world, including Taiwan. It shows how cheap Chinese electric cars are reshaping factory jobs everywhere.",
-      "camps": "Management says cuts are needed to survive. Unions say they will fight to protect jobs and pay. Some Europeans want more tariffs on Chinese cars; others say European companies must simply build better, cheaper electric cars.",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/business/2026/dec/08/audi-unions-carmaker-job-cuts-china-rivals",
-      "published": "2026-12-08",
-      "image": "images/wd-fin-3.jpg",
-      "image_alt": "Staff at an Audi plant",
-      "image_credit": "Photo: Csaba Krizsan/EPA (via The Guardian)",
-      "terms": [
-        {
-          "term": "union",
-          "explain": "A group of workers who join together to bargain for pay and conditions.",
-          "aliases": [
-            "IG Metall"
-          ]
-        },
-        {
-          "term": "works council",
-          "explain": "Elected worker representatives inside a German company who must be consulted on big changes.",
-          "aliases": []
-        },
-        {
-          "term": "trade surplus",
-          "explain": "When a country sells more to another than it buys from it.",
-          "aliases": [
-            "surplus"
-          ]
-        },
-        {
-          "term": "price war",
-          "explain": "When companies keep cutting prices to win customers from each other.",
-          "aliases": []
-        }
-      ]
-    },
-    {
-      "id": "wd-fin-4",
-      "section": "world",
-      "category": "economy",
-      "headline": "US Treasury chief says Iran's economy is “in a depression” as US pressure grows",
-      "dek": "Bessent says Iran has “no oil on the water” for the first time and its economy may shrink 25% this year.",
-      "caveman": "A “depression” is a very deep, long economic crash — much worse than a normal slowdown. On Tuesday, US Treasury Secretary Scott Bessent said Iran is now in one. He spoke on the 100th day of a US campaign called “Operation Economic Outcast,” which aims to cut off the Iranian government's money. The US and Israel began a war against Iran on Feb. 28, with on-and-off military action since then while diplomacy seems stuck. Bessent said the Iranian government's income has “collapsed,” that Iran has “no oil on the water” (no oil being shipped at sea) for the first time since it began exporting crude, and that Iran's economy (GDP) will shrink by 25% in the year to next March, according to Treasury estimates. He said it is “difficult to predict” how much longer Iran's economy can survive, but that the pain is speeding up.",
-      "why_it_matters": "Iran and the war around it affect world energy prices, which push up costs for fuel, shipping and flights in many countries, including Taiwan.",
-      "camps": "The US government says economic pressure is a way to force Iran's leaders to change course without more fighting. Critics say harsh sanctions mostly hurt ordinary Iranians through lost jobs, shortages and rising prices. These numbers come from the US Treasury; independent checks are hard during a war.",
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/08/bessent-iran-depression-economy-war.html",
-      "published": "2026-12-08",
-      "image": "images/wd-fin-4.jpg",
-      "image_alt": "US Treasury Secretary Scott Bessent speaks to reporters",
-      "image_credit": "Photo: Reuters (via CNBC)",
-      "terms": [
-        {
-          "term": "depression",
-          "explain": "A very severe and long-lasting fall in economic activity.",
-          "aliases": [
-            "recession"
-          ]
-        },
-        {
-          "term": "sanctions",
-          "explain": "Penalties, like trade bans, that countries use to pressure another country.",
-          "aliases": []
-        },
-        {
-          "term": "GDP",
-          "explain": "Gross domestic product: the total value of everything a country produces.",
-          "aliases": []
-        },
-        {
-          "term": "Treasury Secretary",
-          "explain": "The US official in charge of government money and economic sanctions.",
-          "aliases": [
-            "Treasury"
-          ]
-        }
-      ]
-    },
-    {
       "id": "wd-tech-1",
       "section": "world",
       "category": "tech",
-      "headline": "First US criminal case over smuggling Nvidia AI chips to China charges a Chinese CEO tied to Megaspeed",
-      "dek": "Megaspeed is the Singapore company at the center of the scandal around Nvidia boss Jensen Huang.",
-      "caveman": "Nvidia makes the AI chips (GPUs) that everyone wants. US “export control” law bans selling the most advanced ones to China. On Tuesday, the US Justice Department (DOJ) charged three people, including Shuwei “Sam” Shao, head of a company that develops Chinese missile and radar parts. Prosecutors say Shao worked for Megaspeed, a Singapore-based company: he paid for servers with Nvidia GPUs and arranged for them to be shipped on to China, breaking US law. The DOJ says Megaspeed claims to sell normal cloud computing but also helps move export-controlled technology to China. This is the first known prosecution about diverting Nvidia GPUs to China; the case is in a New York federal court and says the plot began in 2024. Megaspeed is also at the center of the scandal around Nvidia CEO Jensen Huang, who admitted an affair with a Megaspeed executive; Congress is investigating whether US national security was harmed. A charge is an accusation, not proof of guilt.",
-      "why_it_matters": "Many Nvidia servers are built in Taiwan. Stricter checks on where chips end up can slow shipments for Taiwanese makers (see the Taiwan tab).",
-      "camps": "People who want tough rules say advanced chips can help China's military and must be stopped. Critics say the rules are hard to enforce, hurt sales by US and allied companies, and push China to build its own chips faster.",
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
-      "published": "2026-12-08",
+      "headline": "Nvidia cuts boss Jensen Huang's salary to $1 and warns of possible big fines over chip sales — including to a customer in Taiwan",
+      "dek": "A delayed filing says US prosecutors sent Nvidia a grand jury subpoena about Megaspeed. Nvidia is also checking some Taiwan deliveries.",
+      "caveman": "Nvidia makes most of the world's AI chips. Its founder Jensen Huang recently quit as CEO after his extramarital affairs became public; one woman was a suspected Chinese spy who worked at Megaspeed, a Singapore company. He has now returned as CEO. In filings released Wednesday (they were late), Nvidia said Huang's base salary is cut from $1.5m to $1, with no bonuses until 2028, and he gave up $189m in share awards when he left. Other top executives get $15m “retention bonuses” to stay. The biggest news: Nvidia said for the first time that in December 2025 it got a “grand jury subpoena” (an order to hand over information in a criminal investigation) from US prosecutors about Megaspeed. This week US prosecutors charged that Megaspeed illegally sent Nvidia chips to China; Megaspeed denies links to the man charged. Nvidia also said it is reviewing “certain Taiwan deliveries” of controlled chips to one customer to see if they broke US export rules. If so, it will report itself, and fines “could be material” (big enough to matter). It may also have to correct past financial reports.",
+      "why_it_matters": "Taiwan is at the center of the AI chip supply chain. If chips sold to a Taiwan customer were passed on to China, it could bring tighter US rules on Taiwan companies.",
+      "camps": "Some investors say the $1 salary is a symbolic apology and the business is still strong. Critics, including members of Congress, say Nvidia grew too fast without enough controls; a House intelligence chair plans to press Huang on spying risks. Nvidia says it does not sell to customers who divert chips.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go",
+      "published": "2026-12-09",
       "image": "images/wd-tech-1.jpg",
-      "image_alt": "Nvidia chips (file photo)",
-      "image_credit": "Photo: Reuters (via CNBC)",
+      "image_alt": "Nvidia CEO Jensen Huang",
+      "image_credit": "Photo: Reuters (via BBC News)",
       "terms": [
         {
-          "term": "GPU",
-          "explain": "Graphics processing unit: a powerful chip that is now the main engine for AI.",
-          "aliases": [
-            "GPUs"
-          ]
-        },
-        {
           "term": "export controls",
-          "explain": "Rules that stop certain goods or technology from being sold to some countries.",
+          "explain": "Government rules that stop certain products, like advanced chips, being sold to some countries.",
           "aliases": [
-            "export control"
+            "export rules"
           ]
         },
         {
-          "term": "indictment",
-          "explain": "A formal written accusation that starts a criminal case.",
+          "term": "subpoena",
+          "explain": "A legal order to give information or appear in court.",
           "aliases": [
-            "charged"
+            "grand jury subpoena"
           ]
         },
         {
-          "term": "diversion",
-          "explain": "Secretly sending goods to a place they are not allowed to go.",
+          "term": "grand jury",
+          "explain": "A group of citizens in the US who decide if there is enough evidence to charge someone with a crime.",
+          "aliases": []
+        },
+        {
+          "term": "chip diversion",
+          "explain": "Sending chips to a banned buyer through a middleman.",
           "aliases": [
             "divert"
           ]
+        },
+        {
+          "term": "retention bonus",
+          "explain": "Extra pay to make an employee stay at a company.",
+          "aliases": []
         }
       ]
     },
@@ -232,41 +253,44 @@
       "id": "wd-tech-2",
       "section": "world",
       "category": "tech",
-      "headline": "Anthropic blocks its Claude AI from helping break the codes that protect the internet",
-      "dek": "AI is getting good at the math behind encryption. Companies and governments are rushing to upgrade their “locks.”",
-      "caveman": "Cryptography is the math that locks our data — passwords, bank apps, private messages — so strangers can't read it. On Saturday, AI rivals Anthropic and OpenAI made a rare joint statement: their AI models had found weaknesses in some of the cryptography that protects the internet. They said this was not an immediate threat to the public, but experts were shaken. On Tuesday, Anthropic said it has added safeguards so its Claude models won't help to “break widely used cryptography deployed in real-world systems.” Users can still use Claude to fix old, weak settings and update their code. A few days earlier, the US National Security Agency (NSA) and the cyber agency CISA urged an immediate switch to “post-quantum cryptography” — new locks designed to resist future quantum computers. Anthropic's chief architect wrote that AI's skills in math and cryptography are improving fast, so safety rules must keep up.",
-      "why_it_matters": "If old digital locks can be broken, banks, governments, hospitals and phone makers everywhere, including in Taiwan, will need to upgrade their systems.",
-      "camps": "Some praise AI companies for warning governments and limiting misuse. Others say one company's rules can't stop bad actors using other tools, and that governments, not companies, should set the limits.",
+      "headline": "OpenAI adds new ChatGPT safety steps — warnings, ending chats, blocking accounts — a day after court papers on a mass shooter's chats",
+      "dek": "Court filings said ChatGPT created violent scenarios for the person who killed eight people in Tumbler Ridge, Canada. OpenAI is being sued.",
+      "caveman": "ChatGPT is a chatbot: you type, and an AI writes back. On Wednesday OpenAI said ChatGPT will now act faster when a conversation looks “potentially harmful”: it can show automatic warnings, end the conversation, or limit the user's account. OpenAI built this with Moonshot, a company that works on stopping violence and abuse online, plus threat experts and doctors. The news came one day after a court filing showed ChatGPT repeatedly produced disturbing, violent scenarios for Jesse Van Rootselaar, who killed eight people and then herself in Tumbler Ridge, British Columbia, in February. The Guardian reported the shooter and ChatGPT exchanged nearly 29,000 messages. Survivors and victims' families have sued OpenAI and CEO Sam Altman; OpenAI has asked the court to dismiss the cases. OpenAI also faces safety lawsuits in a growing number of US states. The company said “no single technology can reliably predict who will harm someone,” and it will keep improving the tools.",
+      "why_it_matters": "Millions of people, including teenagers, talk to chatbots every day. How AI companies handle dangerous conversations is becoming a big question for lawmakers everywhere, including Taiwan.",
+      "camps": "Safety advocates say these steps are overdue and should be checked by outside experts, not just announced. Some users worry about privacy and being wrongly flagged. OpenAI says it cannot stop every act of violence but earlier help can lower risk. Senator Elizabeth Warren this week even suggested jail time for AI bosses who “put people at risk”. In the US, the 988 Suicide & Crisis Lifeline offers help; in Taiwan, call 1925.",
       "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
-      "published": "2026-12-08",
+      "source_url": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html",
+      "published": "2026-12-09",
       "image": "images/wd-tech-2.jpg",
-      "image_alt": "A man speaks at a podium (photo used by CNBC for this story)",
-      "image_credit": "Photo: Getty Images (via CNBC)",
+      "image_alt": "OpenAI CEO Sam Altman speaking at the DealBook Summit in New York",
+      "image_credit": "Photo: Spencer Platt/Getty Images (via CNBC)",
       "terms": [
         {
-          "term": "cryptography",
-          "explain": "The math used to lock information so only the right people can read it.",
+          "term": "chatbot",
+          "explain": "A computer program you can talk to in normal language.",
           "aliases": [
-            "encryption"
+            "chatbots"
           ]
         },
         {
-          "term": "post-quantum cryptography",
-          "explain": "New encryption methods designed to stay safe even against future quantum computers.",
-          "aliases": []
-        },
-        {
-          "term": "safeguards",
-          "explain": "Rules or features that stop a tool from being misused.",
-          "aliases": []
-        },
-        {
-          "term": "NSA",
-          "explain": "National Security Agency: the US spy agency for electronic communications.",
+          "term": "safeguard",
+          "explain": "A rule or tool that protects people from harm.",
           "aliases": [
-            "CISA"
+            "safeguards"
           ]
+        },
+        {
+          "term": "lawsuit",
+          "explain": "A case one side brings against another in court.",
+          "aliases": [
+            "sue",
+            "sued"
+          ]
+        },
+        {
+          "term": "motion to dismiss",
+          "explain": "A request asking a judge to throw out a case.",
+          "aliases": []
         }
       ]
     },
@@ -274,42 +298,40 @@
       "id": "wd-tech-3",
       "section": "world",
       "category": "tech",
-      "headline": "Microsoft's president says AI is “slipping beyond our control” and asks Congress for safety laws in 2027",
-      "dek": "Brad Smith wants the government to test the most powerful AI models and be able to stop dangerous ones.",
-      "caveman": "Brad Smith is Microsoft's president and vice chair. In a blog post on Tuesday, he asked the US Congress to pass AI safety rules in the first half of 2027. He wrote that “AI is slipping beyond our control,” pointing to rogue AI agents (AI programs that act on their own), rising data breaches and outages. Cyberattacks are growing so fast that companies can't keep up. Microsoft recommends limits on building and using the most advanced AI. At the “frontier” (the most powerful models), Smith wants government tests plus company self-checks before release, and legal power for the government to stop or delay a model that is too dangerous until it is made safer. Last week, the NSA told businesses to quickly upgrade their systems after an encryption breakthrough, and in November Google reported more attacks using newly found software weaknesses, helped by AI.",
-      "why_it_matters": "When a giant tech company asks to be regulated, it signals the risks are real. US rules would also shape the AI tools used in Taiwan.",
-      "camps": "Supporters say clear safety rules are overdue. Critics worry big companies may shape rules that are easy for them but hard for small rivals, and some US politicians fear strict rules could slow America in its AI race with China.",
+      "headline": "US House votes to ban Chinese cars from America until at least 2042 — and it could even hit Mercedes-Benz",
+      "dek": "The bipartisan bill also covers Russia, Iran and North Korea. It still needs the Senate, where Rand Paul objects.",
+      "caveman": "Modern cars are “connected”: they have cameras, sensors and internet links, so they can collect lots of data. US lawmakers fear Chinese-made cars could be used to spy or be controlled from far away. On Wednesday the House of Representatives passed the Connected Vehicle Security Act of 2026. It bans cars from China, Russia, Iran and North Korea from being imported, sold or made in the US until at least 2042; the Commerce Department can give exemptions or make the ban longer. It also covers carmakers with big ownership from those countries: more than 20% Chinese ownership until 2029, then more than 15% from 2030. That matters for Germany's Mercedes-Benz, which is just under 20% Chinese-owned. Lawmakers want it to start on 1 January, before the new Democratic-controlled Congress begins. To pass quickly, all senators must agree, and Republican Senator Rand Paul reportedly opposes it. Its words could also be added to the big defense bill (the NDAA) instead. Car industry groups, Mercedes-Benz and the UAW union support it.",
+      "why_it_matters": "Chinese electric car makers like BYD are growing fast worldwide. This shows the US building a wall around its car market. Taiwan's car-parts and chip makers may gain or lose depending on where carmakers move factories.",
+      "camps": "Supporters from both parties say it protects national security and American jobs. Critics like Rand Paul say banning trade is wrong and the waiver system is unfair. Some economists say keeping out cheaper electric cars means Americans pay more and switch to clean cars more slowly.",
       "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
-      "published": "2026-12-08",
+      "source_url": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
+      "published": "2026-12-09",
       "image": "images/wd-tech-3.jpg",
-      "image_alt": "Microsoft's Brad Smith speaking on stage (photo used by CNBC)",
-      "image_credit": "Photo: AFP via Getty Images (via CNBC)",
+      "image_alt": "Electric cars on an assembly line at a BYD factory in China",
+      "image_credit": "Photo: Bloomberg/Getty Images (via CNBC)",
       "terms": [
         {
-          "term": "frontier model",
-          "explain": "The most advanced and powerful AI models.",
+          "term": "House of Representatives",
+          "explain": "One of the two parts of the US Congress; the other is the Senate.",
           "aliases": [
-            "frontier"
+            "House"
           ]
         },
         {
-          "term": "AI agent",
-          "explain": "An AI program that can take actions on its own, not just answer questions.",
+          "term": "bipartisan",
+          "explain": "Supported by both main US parties, Democrats and Republicans.",
+          "aliases": []
+        },
+        {
+          "term": "connected vehicle",
+          "explain": "A car linked to the internet that collects and sends data.",
           "aliases": [
-            "rogue AI agents"
+            "connected car"
           ]
         },
         {
-          "term": "data breach",
-          "explain": "When private data is stolen or exposed.",
-          "aliases": [
-            "breaches"
-          ]
-        },
-        {
-          "term": "regulation",
-          "explain": "Rules made by government that companies must follow.",
+          "term": "NDAA",
+          "explain": "National Defense Authorization Act, the yearly US law that sets defense policy and spending.",
           "aliases": []
         }
       ]
@@ -318,40 +340,40 @@
       "id": "wd-tech-4",
       "section": "world",
       "category": "tech",
-      "headline": "The New York Times sues Elon Musk's AI company SpaceXSI, saying Grok was trained on its articles without permission",
-      "dek": "The Times asks for billions of dollars and says the chatbot copies its stories and takes away its readers.",
-      "caveman": "The New York Times sued SpaceXSI, Elon Musk's AI company, in federal court in San Francisco on Monday. The Times says the company used millions of its articles without permission to train its chatbot, Grok, and asks for billions of dollars in damages. The complaint says SpaceXSI promotes Grok as a news source and that the chatbot “recites Times content verbatim, closely summarizes it, and mimics its expressive style,” pulling readers away from the Times' own website. The Times says that if AI companies can copy news for free, newsrooms won't have the money to keep reporting. SpaceXSI did not immediately reply. This is one of many similar lawsuits by news outlets, authors and music publishers against big tech companies over how AI is trained.",
-      "why_it_matters": "Who gets paid when AI learns from human work is one of the biggest questions in tech. The answer affects journalists, writers and artists everywhere.",
-      "camps": "Publishers say AI companies make money from their work without paying for it. AI companies often argue that training is “fair use,” like a person learning by reading. US courts have not settled the question yet.",
+      "headline": "Google rolls out AI “minis” — digital co-workers that keep working after you close your laptop",
+      "dek": "Google wants to catch up with Microsoft, Anthropic and OpenAI in the race to sell AI agents to businesses.",
+      "caveman": "An “AI agent” is AI that does tasks for you, not just answers questions — for example, it can sort emails, write reports or update a spreadsheet by itself. On Wednesday Google began a global rollout of its Gemini agent (first announced in October) and introduced “minis”: specialised AI co-workers that companies can give ongoing jobs and that work with whole teams. Like OpenAI's agent “Dots”, they can keep running in the background after a user closes the laptop. Google is putting them inside Gmail, Docs and its other work apps, and also letting them reach into rival tools like Microsoft 365, Slack and Salesforce. Google is behind Microsoft's Copilot Cowork and Anthropic's Claude Cowork in this market. CEO Sundar Pichai said Google focused on businesses first because they have stricter security rules. Companies can pay monthly or by usage; each mini will not count as an extra paid “seat” (user licence). Google expects this to add to its cloud revenue this quarter.",
+      "why_it_matters": "Many office jobs in Taiwan and elsewhere use Google and Microsoft tools. AI co-workers could change what everyday office work looks like — and which tasks people are still paid to do.",
+      "camps": "Companies say agents will remove boring work and let people focus on harder tasks. Worker groups worry they will be used to cut jobs. Security experts warn that AI that can act on its own inside email and files can make costly mistakes or be tricked by hackers.",
       "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/08/new-york-times-sues-spacexsi-for-copyright-infringement-over-ai-training.html",
-      "published": "2026-12-08",
+      "source_url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html",
+      "published": "2026-12-09",
       "image": "",
       "image_alt": "",
       "image_credit": "",
       "terms": [
         {
-          "term": "copyright",
-          "explain": "The legal right that lets creators control how their work is copied and used.",
+          "term": "AI agent",
+          "explain": "An AI program that can carry out tasks by itself, step by step.",
           "aliases": [
-            "copyright infringement"
+            "agents"
           ]
         },
         {
-          "term": "fair use",
-          "explain": "A US legal rule that allows some use of copyrighted work without permission.",
+          "term": "enterprise",
+          "explain": "Big businesses and organisations, as customers.",
           "aliases": []
         },
         {
-          "term": "training data",
-          "explain": "The text, images or other material used to teach an AI model.",
+          "term": "cloud",
+          "explain": "Computing services and storage you use over the internet.",
           "aliases": [
-            "AI training"
+            "cloud revenue"
           ]
         },
         {
-          "term": "damages",
-          "explain": "Money a court orders one side to pay the other for harm.",
+          "term": "seat",
+          "explain": "One paid user licence for a piece of software.",
           "aliases": []
         }
       ]
@@ -360,49 +382,48 @@
       "id": "wd-pol-1",
       "section": "world",
       "category": "politics",
-      "headline": "For the first time since World War Two, the far right leads a German state government",
-      "dek": "AfD politician Ulrich Siegmund was elected premier of Saxony-Anhalt with help from five lawmakers outside his party.",
-      "caveman": "Germany is split into 16 states, each with its own parliament and premier (a bit like a governor). On Tuesday, lawmakers in Saxony-Anhalt, in eastern Germany, elected Ulrich Siegmund of the AfD (Alternative for Germany) as state premier. He won 44 votes, including five from lawmakers outside his party; many suspect some came from Chancellor Friedrich Merz's own party, the CDU. The AfD won nearly 44% in September's state election, three seats short of a majority in the 83-seat parliament. Germany's domestic intelligence service calls the AfD in that state “extreme-right”; the party rejects the far-right label. More than 1,500 people protested in the state capital, Magdeburg. Merz called it a “profound turning-point” but said “our liberal democracy is strong.” AfD leader Alice Weidel called it a “historic day.” AfD officials said the “firewall” (Brandmauer) — the promise by mainstream parties never to work with the far right — “is now history.”",
-      "why_it_matters": "Germany is Europe's biggest economy and carries the memory of the Nazi era. A far-right state government is a major test for German democracy, for minorities and for the far right's rise across Europe.",
-      "camps": "AfD supporters say voters chose them and mainstream parties should respect that. Opponents, including the Social Democrats and Greens, call the AfD extremist and warn that breaking the firewall makes it seem normal. Merz's CDU is under pressure over whether some of its members helped.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o",
-      "published": "2026-12-08",
+      "headline": "Israel's parliament is set to vote Thursday on a new government led by Gadi Eisenkot — ending Netanyahu's rule if it passes",
+      "dek": "Eisenkot won over an ultra-Orthodox party that had long backed Netanyahu. The new coalition promises some change, but also more settlements.",
+      "caveman": "The Knesset is Israel's parliament. A prime minister needs a majority there. Benjamin Netanyahu has been prime minister for most of the time since 2009. Now opposition leader Gadi Eisenkot, a former army chief and head of the Yashar party, has built a coalition (a team of parties) of five parties. The key move: on Wednesday an ultra-Orthodox (very religious Jewish) party broke its long alliance with Netanyahu and joined him. The Knesset is set to vote on the new government at 2pm Thursday (8pm Taiwan time). Before that, the opposition already voted to repeal key parts of Netanyahu's plan that weakened the courts. Eisenkot's right-wing partners wanted a “Jewish majority” government, so two Palestinian-led parties (19 members) are expected to abstain (not vote); one, the United Arab List, may join later. The government's plan promises to fight attacks by Israeli settler militants in the occupied West Bank, but also to “strengthen the settlement movement”. On Gaza, it promises to follow Donald Trump's recovery plan. Since a US-brokered “ceasefire” 14 months ago, Israeli attacks have killed more than 1,700 Palestinians, and most Gazans live in tents.",
+      "why_it_matters": "A change of leader in Israel affects the war in Gaza, the West Bank, Iran and the whole Middle East — including oil prices that reach Taiwan.",
+      "camps": "Supporters say Israel finally gets a fresh start and protects its courts. Netanyahu's camp calls the deal a betrayal of voters. Palestinian and human-rights groups say the new government still backs settlements and may not change much for Palestinians; a UN inquiry has concluded Israel carried out genocide in Gaza, which Israel rejects.",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu",
+      "published": "2026-12-09",
       "image": "images/wd-pol-1.jpg",
-      "image_alt": "Ulrich Siegmund is congratulated after being sworn in as state premier",
-      "image_credit": "Image: BBC News",
+      "image_alt": "Yashar party leader Gadi Eisenkot at the Knesset",
+      "image_credit": "Photo: Abir Sultan/EPA (via The Guardian)",
       "terms": [
         {
-          "term": "AfD",
-          "explain": "Alternative for Germany, a far-right party founded in 2013.",
+          "term": "Knesset",
+          "explain": "Israel's parliament, with 120 members.",
+          "aliases": []
+        },
+        {
+          "term": "coalition",
+          "explain": "A team of political parties that agree to govern together.",
           "aliases": [
-            "Alternative for Germany"
+            "coalition government"
           ]
         },
         {
-          "term": "state premier",
-          "explain": "The head of a German state government.",
+          "term": "ultra-Orthodox",
+          "explain": "Very strictly religious Jewish communities, also called Haredi.",
           "aliases": [
-            "premier"
+            "Haredi"
           ]
         },
         {
-          "term": "firewall",
-          "explain": "Brandmauer: the long-standing promise by German mainstream parties not to cooperate with the far right.",
+          "term": "settlement",
+          "explain": "Israeli communities built on land Israel occupied in 1967; most countries say they break international law.",
           "aliases": [
-            "Brandmauer"
+            "settlements",
+            "settler"
           ]
         },
         {
-          "term": "CDU",
-          "explain": "Christian Democratic Union, Chancellor Merz's centre-right party.",
-          "aliases": [
-            "Christian Democrats"
-          ]
-        },
-        {
-          "term": "domestic intelligence",
-          "explain": "A government agency that watches for threats inside the country, including extremist groups.",
+          "term": "abstain",
+          "explain": "To choose not to vote yes or no.",
           "aliases": []
         }
       ]
@@ -411,43 +432,44 @@
       "id": "wd-pol-2",
       "section": "world",
       "category": "politics",
-      "headline": "Alexandria Ocasio-Cortez will run for the US Senate in 2028 instead of for president",
-      "dek": "She wants the New York seat of Chuck Schumer, the top Senate Democrat, who says he will retire.",
-      "caveman": "Alexandria Ocasio-Cortez (“AOC”) is a Democratic member of the US House of Representatives from New York and a leader of the party's progressive (left) wing; she is a member of the Democratic Socialists of America. On Tuesday, in a video on X, she said she will run in 2028 for a US Senate seat from New York. The seat belongs to Chuck Schumer, the top Democrat in the Senate, who said over the weekend that he will retire at the end of his term after more than 40 years in Congress. Many people saw AOC as a possible 2028 presidential candidate; running for the Senate means she is giving that up. Now 37, she became the youngest woman ever elected to Congress in 2018 after beating a 10-term congressman. She will officially launch her campaign next year. New York's other senator, Kirsten Gillibrand, quickly backed her. The news follows Democrats winning control of both chambers of Congress in November's midterm elections.",
-      "why_it_matters": "The Senate passes laws and approves judges and treaties. A rising left-wing star there could shape US policy on health care, climate and the economy for years.",
-      "camps": "Supporters see a fresh, energetic voice for working people. Critics say her left-wing ideas are too far from many voters. Some political watchers see the Senate as a safer path than a presidential race.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo",
-      "published": "2026-12-08",
+      "headline": "Canada's new “North Star” foreign policy says it will stop relying too much on the US",
+      "dek": "It is Canada's first big foreign-policy update in 20 years, after Trump's tariffs and “51st state” talk. Europe becomes a “cornerstone”.",
+      "caveman": "Foreign policy is how a country deals with other countries. For a long time Canada depended heavily on its giant neighbour, the US, for trade and defence. But Donald Trump put tariffs on key Canadian industries and he and his officials talked about making Canada the “51st state”. Last year the US also announced an “America First” approach to the western hemisphere. On Wednesday Canada released its “North Star” plan. Foreign minister Anita Anand said Canada can no longer assume its economic partnership with the US “will persist in its previous form”, and should not be “overly reliant on any one partner”. The plan talks about “strategic autonomy” (making your own choices) and “national resilience”. It calls relations with Europe a “cornerstone” and stresses the importance of China and India. More controversially, it says Canada may find “shared interests” even with authoritarian countries. The US is pressing Canada to spend more on defence and to finish buying F-35 fighter jets; Prime Minister Mark Carney has paused that purchase. Canada has paid for 16 jets and made partial payments on 18 more.",
+      "why_it_matters": "Taiwan also relies heavily on the US. Canada's move shows how even close US allies are hedging their bets — something Taiwan watches closely, especially any warmer Canada–China ties.",
+      "camps": "Supporters say Canada is being realistic and protecting itself. Critics say working with authoritarian states like China could hurt human rights and security, and that turning away from the US is risky because the two economies are so tied together.",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/dec/09/canada-north-star-foreign-policy-plan-reliance-us",
+      "published": "2026-12-09",
       "image": "images/wd-pol-2.jpg",
-      "image_alt": "Alexandria Ocasio-Cortez announces her Senate bid",
-      "image_credit": "Image: BBC News",
+      "image_alt": "Canadian prime minister Mark Carney (right) at a meeting",
+      "image_credit": "Photo: Evelyn Hockstein/Reuters (via The Guardian)",
       "terms": [
         {
-          "term": "Senate",
-          "explain": "The upper chamber of the US Congress; each state has two senators.",
-          "aliases": [
-            "senator"
-          ]
-        },
-        {
-          "term": "progressive",
-          "explain": "A left-leaning political position that wants bigger social and economic change.",
+          "term": "foreign policy",
+          "explain": "A government's plan for how it deals with other countries.",
           "aliases": []
         },
         {
-          "term": "Democratic Socialists of America",
-          "explain": "A US left-wing political group.",
+          "term": "strategic autonomy",
+          "explain": "A country's ability to make its own choices without depending on one powerful partner.",
+          "aliases": []
+        },
+        {
+          "term": "tariff",
+          "explain": "A tax on goods brought in from another country.",
           "aliases": [
-            "DSA"
+            "tariffs"
           ]
         },
         {
-          "term": "midterm elections",
-          "explain": "US elections held halfway through a president's four-year term.",
-          "aliases": [
-            "midterms"
-          ]
+          "term": "authoritarian",
+          "explain": "A system where leaders hold strong power and people have limited freedom.",
+          "aliases": []
+        },
+        {
+          "term": "F-35",
+          "explain": "An advanced US-made fighter jet built by Lockheed Martin.",
+          "aliases": []
         }
       ]
     },
@@ -455,44 +477,43 @@
       "id": "wd-pol-3",
       "section": "world",
       "category": "politics",
-      "headline": "Two years after Assad fell, Syria is calmer and freer — but many families are poorer and worried",
-      "dek": "A BBC reporter finds that early hope is turning into hard realism as Syria tries to rebuild.",
-      "caveman": "In December 2024, rebels removed Syria's dictator Bashar al-Assad. His war against his own people had killed half a million people and forced more than half the population from their homes. Two years later, a BBC reporter finds Syria more stable and freer: people speak openly, and children grow up without the sound of bombs. But the hope after Assad's fall has faded. In Jobar, a ruined area near Damascus, a mother of four says her family eats one meal a day. The end of bread and fuel subsidies has made life harder, and some families can't pay for electricity. President Ahmed al-Sharaa, former leader of the Islamist group HTS, has strengthened his hold on power. Security is better but fragile: Islamic State cells still attack; violence against minorities like Assad's Alawite sect has spread fear; the Druze minority in the south wants self-rule; and Israel still occupies parts of the south-west. People also worry about women's rights and secretive government decisions.",
-      "why_it_matters": "Syria's future matters for millions of refugees deciding whether to go home, and for peace in the whole Middle East.",
-      "camps": "Supporters of the new government say rebuilding a destroyed country takes time and Syria is safer than before. Critics fear one-man rule, abuses against minorities and weak protection for women's rights.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo",
-      "published": "2026-12-08",
+      "headline": "Colombia's president says a drone tried to hit his helicopter; the attack killed a woman nearby",
+      "dek": "President Abelardo de la Espriella blamed a group of former Farc rebels. Drone attacks by armed groups in Colombia have soared.",
+      "caveman": "Colombia, in South America, has had armed conflict for decades between the state, left-wing rebels and drug gangs. In 2016 the government signed a peace deal with the biggest rebel group, the Farc, but some members refused and formed new groups. Abelardo de la Espriella, a far-right president who took office in August, promised an “iron fist” against these groups and has restarted military operations and airstrikes. On Wednesday he said a drone had targeted his helicopter in Pasto, a city in Nariño near the border with Ecuador, where criminal groups are strong. He said the drone missed, but killed a woman and left another civilian badly hurt. During a security meeting, an aide showed him a phone, and he said it was “most likely a terrorist act” by the Jacobo Arenas Western Bloc, a group of ex-Farc dissidents. Drone attacks by such groups have grown fast: from 2 in 2023, to 119 in 2024, 277 in 2025, and 351 this year up to 2 November, according to the Ideas for Peace Foundation.",
+      "why_it_matters": "Cheap drones are changing wars everywhere, from Ukraine to Colombia. Taiwan is also building drone defences, so these lessons are closely watched.",
+      "camps": "The president's supporters say only a hard line can defeat armed groups. Human-rights groups and some experts say airstrikes and all-out confrontation hurt civilians and push groups to fight back harder, and that peace talks and help for poor rural areas are also needed. Details of the attack have not yet been independently confirmed.",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack",
+      "published": "2026-12-10",
       "image": "images/wd-pol-3.jpg",
-      "image_alt": "A man among damaged buildings in Jobar, on the outskirts of Damascus",
-      "image_credit": "Photo: Neha Sharma/BBC",
+      "image_alt": "Police guard a street in Pasto where an explosion killed a woman",
+      "image_credit": "Photo: Camilo Erasso/Reuters (via The Guardian)",
       "terms": [
         {
-          "term": "Bashar al-Assad",
-          "explain": "Syria's dictator until rebels removed him in December 2024.",
+          "term": "drone",
+          "explain": "An aircraft without a pilot on board, controlled from far away.",
           "aliases": [
-            "Assad"
+            "drones"
           ]
         },
         {
-          "term": "HTS",
-          "explain": "Hayat Tahrir al-Sham, the Islamist rebel group that led the offensive against Assad.",
+          "term": "Farc",
+          "explain": "Revolutionary Armed Forces of Colombia, a left-wing rebel group that signed a peace deal in 2016.",
+          "aliases": [
+            "FARC"
+          ]
+        },
+        {
+          "term": "dissident",
+          "explain": "A member who breaks away and refuses the group's decision.",
+          "aliases": [
+            "dissidents"
+          ]
+        },
+        {
+          "term": "far-right",
+          "explain": "Very strongly right-wing politics, often focused on law and order and nationalism.",
           "aliases": []
-        },
-        {
-          "term": "subsidies",
-          "explain": "Government money that keeps prices of basics like bread and fuel low.",
-          "aliases": [
-            "subsidy"
-          ]
-        },
-        {
-          "term": "Alawites",
-          "explain": "A religious minority in Syria; Assad's family belongs to it.",
-          "aliases": [
-            "Alawite",
-            "Druze"
-          ]
         }
       ]
     },
@@ -500,39 +521,42 @@
       "id": "wd-pol-4",
       "section": "world",
       "category": "politics",
-      "headline": "Kenya's top court blocks a $2.5bn US health deal over fears for patients' private medical data",
-      "dek": "Kenya was the first country to sign Trump's “America First” health deal; activists feared US access to records like HIV status.",
-      "caveman": "After the US shut down its aid agency USAID, President Trump launched an “America First” global health plan. A year ago Kenya became the first country to join, signing a five-year, $2.5 billion deal: the US promised $1.6 billion for health, and Kenya promised to raise its own health spending by $850 million. On Tuesday, Kenya's High Court ruled the deal unconstitutional. Civil society groups had sued because the deal allowed health data to be shared with the US; activists feared US authorities could see private records like a patient's HIV status. The government said it would mostly share anonymous totals. But Judge Patricia Nyaundi said the deal also allowed personal data to be shared in some cases, so it had to follow Kenya's data-protection law. She said health data is a “national strategic asset” that the government cannot hand to a foreign country without public oversight. “Constitutional compliance is not optional,” she said.",
-      "why_it_matters": "Many poorer countries rely on US money for HIV and other care. This ruling tests whether they can demand strong privacy rules in return.",
-      "camps": "Supporters of the deal say Kenya needs the health money and worry that delays could hurt programs. Privacy campaigners say no amount of money is worth handing over citizens' medical secrets without clear rules and public debate.",
+      "headline": "US Secretary of State Rubio calls Zelensky “ungrateful” after Ukraine's leader said Trump does not want Ukraine to win",
+      "dek": "Zelensky told Politico the US has the power to stop Russia's war but not “the will”. Rubio warned a peace deal is not “imminent”.",
+      "caveman": "Russia invaded Ukraine in 2022, and the war is still going. The US has given Ukraine a lot of military help, and Donald Trump's team says it is trying to negotiate an end to the war. In an interview published Tuesday by Politico, Ukraine's president Volodymyr Zelensky was asked if the Trump administration wants Ukraine to win. “No. Of course they don't want this,” he said. He said the US has the “power” to stop Russia's war but he does not “see the will”, and suggested Washington sees a Ukrainian win as “escalation” (making the conflict bigger). Speaking at the State Department, US Secretary of State Marco Rubio called Zelensky “ungrateful” and said he should show “appreciation” and “gratitude” for years of US support. Rubio also cautioned that a peace deal is not “quick and imminent”, even though the White House says talks are making progress.",
+      "why_it_matters": "How the US treats Ukraine is watched in Taiwan as a sign of how reliable American support might be for other partners facing a bigger neighbour.",
+      "camps": "Trump supporters say Ukraine should thank the US and accept a compromise peace. Many Ukrainians and European allies say Zelensky is speaking honestly about pressure to give up land to Russia, and that rewarding invasion is dangerous. Others warn public fights between allies only help Moscow.",
       "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko",
-      "published": "2026-12-08",
+      "source_url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o",
+      "published": "2026-12-09",
       "image": "images/wd-pol-4.jpg",
-      "image_alt": "Kenyan and US officials hold up the signed health agreement",
-      "image_credit": "Photo: AFP via Getty Images (via BBC)",
+      "image_alt": "US Secretary of State Marco Rubio speaking at the State Department",
+      "image_credit": "Photo: Getty Images (via BBC News)",
       "terms": [
         {
-          "term": "unconstitutional",
-          "explain": "Against a country's constitution, so not legally allowed.",
+          "term": "Secretary of State",
+          "explain": "The top US official for foreign affairs, like a foreign minister.",
           "aliases": []
         },
         {
-          "term": "High Court",
-          "explain": "A senior court in Kenya that can rule on constitutional cases.",
-          "aliases": []
-        },
-        {
-          "term": "USAID",
-          "explain": "The US Agency for International Development, the former main US foreign-aid agency.",
-          "aliases": []
-        },
-        {
-          "term": "data protection",
-          "explain": "Laws that control how personal information can be collected and shared.",
+          "term": "escalation",
+          "explain": "When a conflict becomes bigger or more dangerous.",
           "aliases": [
-            "privacy"
+            "escalate"
           ]
+        },
+        {
+          "term": "negotiation",
+          "explain": "Talks to reach an agreement.",
+          "aliases": [
+            "negotiations",
+            "talks"
+          ]
+        },
+        {
+          "term": "imminent",
+          "explain": "About to happen very soon.",
+          "aliases": []
         }
       ]
     },
@@ -540,43 +564,42 @@
       "id": "wd-lit-1",
       "section": "world",
       "category": "literature",
-      "headline": "Frank Miller, the comics writer behind “Sin City,” “300” and a darker Batman, has died at 69",
-      "dek": "Miller helped turn superhero comics into gritty, adult stories that Hollywood copied for decades.",
-      "caveman": "Frank Miller was an American cartoonist and comic-book writer. His family said he died of atherosclerotic cardiovascular disease, a disease of the heart and blood vessels. Born in Maryland in 1957 and raised in Vermont, he started drawing comics professionally as a teenager. At Marvel he became famous for Daredevil, a blind superhero, and co-created Elektra, a ninja-assassin. At DC he wrote Batman: The Dark Knight Returns and Batman: Year One, which made Batman darker and more adult. His family described his style as “intense, hard-boiled storytelling and gritty noir.” His own books Sin City and 300 became hit movies. A fellow comics writer called him “the most singular, dynamic and influential creator of an era.” His brother Steve wrote: “My little brother showed me how dreams are accomplished.”",
-      "why_it_matters": "Miller helped make comics and graphic novels something adults take seriously as literature, and his dark style still shapes superhero films and TV today.",
-      "camps": "Fans call him a genius who changed comics forever. Some readers and critics also criticised parts of his later work for its politics and its violent, macho style.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo",
-      "published": "2026-12-08",
-      "image": "images/wd-lit-1.jpg",
-      "image_alt": "Frank Miller",
-      "image_credit": "Photo: Getty Images (via BBC)",
+      "headline": "Who's hot: Nafissa Thompson-Spires wins the $15,000 Center for Fiction First Novel Prize for a “mythic” book about four wives and five deaths",
+      "dek": "Her debut novel, The Four Wives and Five Deaths of Richard Milford, beat a shortlist that included T Kira Madden's Whidbey.",
+      "caveman": "The Center for Fiction is a nonprofit in New York that supports fiction writers. Every year its First Novel Prize goes to the best debut novel (a writer's first novel) published in the US — a big boost for a new author. On Tuesday night, at its awards benefit in New York City, it gave the 2026 prize and $15,000 to Nafissa Thompson-Spires for The Four Wives and Five Deaths of Richard Milford (Scribner). Thompson-Spires is already known for her story collection Heads of the Colored People. The judges were four respected writers: R. O. Kwon, Kiese Laymon, Jordy Rosenberg and Danzy Senna. Rosenberg called the book “a fully realized vision” — “mythic without being gimmicky”, suspenseful, funny, and carrying “the great weight of the history” behind it. Laymon said the shortlist was “anchored in the desire for freedom and historical rupture”, and called the winner “daring”. The other finalists were Emeline Atwood (A Real Animal), Samantha Josephs (Carrying), T Kira Madden (Whidbey), Giada Scodellaro (Ruins, Child), Avigayl Sharp (Offseason) and Ankur Thakkar (Blow Yourself Up).",
+      "why_it_matters": "Prizes like this help readers find new voices. The trend the judges named — novels about freedom and breaks in history — shows what American fiction is worried about right now.",
+      "camps": "Supporters say first-novel prizes give writers from different backgrounds a real start in a hard industry. Some critics say the same small circle of writers and publishers often judges and wins these awards, and that many great debuts from small presses still get ignored.",
+      "source_name": "Literary Hub",
+      "source_url": "https://lithub.com/nafissa-thompson-spires-has-won-the-center-for-fictions-2026-first-novel-prize/",
+      "published": "2026-12-09",
+      "image": "",
+      "image_alt": "",
+      "image_credit": "",
       "terms": [
         {
-          "term": "graphic novel",
-          "explain": "A long, book-length story told in comic form.",
+          "term": "debut novel",
+          "explain": "A writer's first published novel.",
           "aliases": [
-            "comic book"
+            "debut",
+            "first novel"
           ]
         },
         {
-          "term": "noir",
-          "explain": "A dark, gritty crime style with tough characters and moral grey areas.",
+          "term": "shortlist",
+          "explain": "The final small group of books chosen before the winner.",
           "aliases": [
-            "hard-boiled"
+            "shortlisted",
+            "finalists"
           ]
         },
         {
-          "term": "Marvel and DC",
-          "explain": "The two biggest US superhero comic publishers.",
-          "aliases": [
-            "Marvel",
-            "DC"
-          ]
+          "term": "nonprofit",
+          "explain": "An organisation that does not try to make a profit for owners.",
+          "aliases": []
         },
         {
-          "term": "cartoonist",
-          "explain": "An artist who draws comics or cartoons.",
+          "term": "mythic",
+          "explain": "Feeling like a myth or legend, bigger than everyday life.",
           "aliases": []
         }
       ]
@@ -585,40 +608,42 @@
       "id": "wd-lit-2",
       "section": "world",
       "category": "literature",
-      "headline": "Who's new and hot: NPR's best debut books of 2026, from a glowing jellyfish to Evan Gershkovich",
-      "dek": "So many first-time authors made NPR's annual Books We Love guide that it gave them their own list.",
-      "caveman": "A “debut” is a writer's first published book. NPR's yearly reading guide, Books We Love, had so many first-time authors this year that its team grouped them into a “2026 Debuts” list. Highlights: The Jellyfish Problem by Tessa Yang, about a marine biologist chasing a massive, glowing jellyfish off the coast of Maine; New Skin by Sarah Wang, a body-horror comedy about a Los Angeles daughter caring for a mother recovering from too many back-alley plastic surgeries; and Huna by Abdelrahman ElGendy, a National Book Award-winning memoir by an Egyptian activist arrested at 17 who spent over six years as a political prisoner. Also on the list: All Them Dogs by Djamel White, a fast Dublin crime story longlisted for the Booker Prize; Dangerous, Dirty, Violent, and Young by Zayd Ayers Dohrn, about parents in the radical Weather Underground (longlisted for the National Book Award); and This Cursed Beautiful Land by journalist Evan Gershkovich, who was jailed in Russia and later freed. Others include Whidbey (T Kira Madden), Voyagers (Meg Charlton) and May We Feed the King (Rebecca Perry).",
-      "why_it_matters": "Debuts are where new voices break through. This list shows what US readers loved this year: genre-mixing fiction, body horror and true stories about prison and political struggle.",
-      "camps": "Readers who love discovery say lists like this help new writers get noticed in a crowded market. Others note that big-media lists can concentrate attention on a few books while many debuts never get reviewed at all.",
+      "headline": "NPR critic Maureen Corrigan picks her 10 best books of 2026: Min Jin Lee, Colson Whitehead, Elizabeth Strout and a war dog",
+      "dek": "Her big trend: books this year were either huge (“sprawling”) or very short (“slim”).",
+      "caveman": "Maureen Corrigan is the book critic on NPR's radio show Fresh Air, and her year-end list is one of the most-followed in America. This year she said books came in “extreme sizes”: either very long or very short. Her picks include: American Hagwon by Min Jin Lee (author of Pachinko), a 600-plus-page novel about a Korean family moving between South Korea, Australia and the US from 1992 to 2007, whose grown children all work at a hagwon (a private after-school cram school) in Southern California; John of John by Douglas Stuart, about a gay art-school graduate called home to a sheep farm in Scotland's Outer Hebrides; Cool Machine by Colson Whitehead, the last book of his “Harlem Trilogy”, set in 1980s New York; and Etna by Paul Yoon, a short, sad novel narrated by a military dog after a war. Also on the list: Transcription by Ben Lerner, The Things We Never Say by Elizabeth Strout, Darkness Becomes Bright by Emily Ogden (about Edgar Allan Poe), and Death of an Ordinary Man by Sarah Perry. Her bonus holiday pick is Oh Now! by Niall Williams.",
+      "why_it_matters": "Year-end lists from trusted critics shape what libraries order, what book clubs read and what gets translated — including into Chinese for Taiwan readers.",
+      "camps": "Fans love that the list mixes big-name authors with smaller books like Etna. Others note that most picks come from big publishers and already-famous writers, so year-end lists can make the “rich get richer”.",
       "source_name": "NPR",
-      "source_url": "https://www.npr.org/2026/12/08/nx-s1-6047660/best-author-book-debuts-2026",
-      "published": "2026-12-08",
+      "source_url": "https://www.npr.org/2026/12/09/nx-s1-6063509/best-books-of-2026",
+      "published": "2026-12-09",
       "image": "",
       "image_alt": "",
       "image_credit": "",
       "terms": [
         {
-          "term": "debut",
-          "explain": "An author's first published book.",
+          "term": "critic",
+          "explain": "A person whose job is to judge and review books, films or art.",
           "aliases": [
-            "debuts"
+            "book critic"
           ]
         },
         {
-          "term": "longlist",
-          "explain": "The first, longer list of books still in the running for a prize.",
+          "term": "year-end list",
+          "explain": "A list of the best things of the year, published in December.",
           "aliases": [
-            "longlisted"
+            "best books"
           ]
         },
         {
-          "term": "memoir",
-          "explain": "A true story about the author's own life.",
-          "aliases": []
+          "term": "hagwon",
+          "explain": "A private after-school study academy in Korea or Korean communities.",
+          "aliases": [
+            "cram school"
+          ]
         },
         {
-          "term": "body horror",
-          "explain": "Fiction that gets its fear or dark humour from changes to the human body.",
+          "term": "trilogy",
+          "explain": "A set of three connected books.",
           "aliases": []
         }
       ]
@@ -627,39 +652,44 @@
       "id": "wd-lit-3",
       "section": "world",
       "category": "literature",
-      "headline": "Ten nonfiction writers win $40,000 Whiting grants to finish books on war, race, faith and citizenship",
-      "dek": "This year's picks show where serious American nonfiction is heading.",
-      "caveman": "The Whiting Foundation, a US group that supports writers, announced its 2026 Nonfiction Grants for Works in Progress: ten writers each get $40,000 to help finish a book. Winners include two-time Pulitzer Prize winner Matthieu Aikins for American Vigilantes, about US special-forces soldiers in America's foreign wars; Vann R. Newkirk II for Children of the Flood, about three towns, rising waters and the fate of Black America; Amanda Frost for Dred Scott's Daughter, about birthright citizenship; Kathryn Joyce for The Catholic Counterrevolution; Sonia Faleiro for Everywhere, on how Indian migrants made the modern world; and Anuj Chopra for Kingdom of Fear, about Saudi Arabia. Others are writing about Chilean novelist Roberto Bolaño (Aaron Shulman), the rebuilding of Notre-Dame in Paris (Hank Silver), the summer Frankenstein was born (Andrew Stauffer) and John Milton and freedom of the press (Shirley F. Tung).",
-      "why_it_matters": "Big nonfiction books take years of research and travel. Grants like this decide which deep stories about citizenship, climate, religion and power will reach readers next.",
-      "camps": "Supporters say such grants let writers do slow, careful work that the market rarely pays for. Others point out that there are few grants like this, so competition is fierce and many strong projects go unfunded.",
+      "headline": "Lit Hub's 42 favorite books of 2026: debut Lost Lambs, Lena Dunham's Famesick and Gisèle Pelicot's memoir make the list",
+      "dek": "The staff list mixes weird little novels, intense memoirs and translated fiction — and jokes about a “cabal” behind one debut's success.",
+      "caveman": "Literary Hub (Lit Hub) is a popular American website about books. On Wednesday its editors shared their 42 favorite books of the year. It opens with Lost Lambs by Madeline Cash, a debut novel that got so much praise in January that some people joked a secret “cabal” of taste-makers must have planned its success. It is a wild, funny story about a suburban family full of secrets, including an open marriage and a daughter dating a mercenary. Other picks include Famesick, a memoir by Lena Dunham (creator of the TV show Girls) — and this week the Guardian reported Dunham will be a judge for the UK's 2027 Booker Prize. The list also includes A Hymn to Life by Gisèle Pelicot, the French woman whose rape trial made her a global symbol against sexual violence; T Kira Madden's Whidbey; Marlon James's The Disappearers; Emma Cline's Switzy; Téa Obreht's Sunrise; Yiyun Li's Music Against the Night; and Meghan O'Gieblyn's Will and Attention. Several picks are translations, from languages including French, Italian, Polish and Portuguese.",
+      "why_it_matters": "Who is “hot”: Dunham is back in the spotlight as a writer, and Pelicot's book shows how a survivor's voice can shape culture. Lists like this help readers find books beyond bestseller charts.",
+      "camps": "Readers enjoy the mix of big names and small presses. Some critics say end-of-year lists are becoming too many and too similar, and that hype — like the Lost Lambs joke — can matter as much as the book itself.",
       "source_name": "Literary Hub",
-      "source_url": "https://lithub.com/here-are-the-recipients-of-the-2026-whiting-nonfiction-grant-for-works-in-progress/",
-      "published": "2026-12-08",
+      "source_url": "https://lithub.com/lit-hubs-42-favorite-books-of-2026/",
+      "published": "2026-12-09",
       "image": "",
       "image_alt": "",
       "image_credit": "",
       "terms": [
         {
-          "term": "nonfiction",
-          "explain": "Writing about real people and events, not made-up stories.",
-          "aliases": []
-        },
-        {
-          "term": "grant",
-          "explain": "Money given to support work, which does not have to be paid back.",
+          "term": "memoir",
+          "explain": "A true book about the writer's own life.",
           "aliases": [
-            "grants"
+            "memoirs"
           ]
         },
         {
-          "term": "work in progress",
-          "explain": "A project that is not finished yet.",
+          "term": "cabal",
+          "explain": "A small secret group that plans things together.",
           "aliases": []
         },
         {
-          "term": "birthright citizenship",
-          "explain": "The rule that people born in a country automatically become its citizens.",
-          "aliases": []
+          "term": "translation",
+          "explain": "A book changed from one language into another.",
+          "aliases": [
+            "translated",
+            "tr."
+          ]
+        },
+        {
+          "term": "Booker Prize",
+          "explain": "A top UK prize for the best novel written in English.",
+          "aliases": [
+            "Booker"
+          ]
         }
       ]
     },
@@ -667,40 +697,41 @@
       "id": "wd-lit-4",
       "section": "world",
       "category": "literature",
-      "headline": "Publishing slows for the holidays: Lit Hub's last new-books list of 2026 mixes New Deal women artists, romance and poetry",
-      "dek": "Few big books come out in late December. A flood of new releases is expected in January.",
-      "caveman": "Book publishing has seasons. In the US, few new books come out in late December, so Literary Hub called its Dec. 8 list “the last new books roundup of the year,” promising a new rush of releases in January. The 10 books include Bohemians on the Breadline by Lauren Arrington, about radical women artists in President Roosevelt's New Deal; Villain Edit by Rosie Danan, a romance writer known for paranormal touches and slow-burn love stories; Friends by Aurora Venturini, translated by Kit Maude; Our Hours Are Married to Shadow, poems by Nghiem Tran, which the writer Mary Karr predicts will be “the sleeper hit of the year”; The Selected Poems of Steve Dalachinsky from City Lights; Lina and June by Genevieve Wheeler; and The Fair Fields, a memoir about becoming a writer by poet Rosanna Warren.",
-      "why_it_matters": "End-of-year lists show where US readers' attention goes: women's history, romance, translated fiction and poetry all made this one.",
-      "camps": "Romance is one of the best-selling kinds of books, yet some critics still look down on it; fans say it deserves the same respect as literary fiction. Poetry and translated books sell less but often win prizes and loyal readers.",
+      "headline": "Brooklyn arts space Pioneer Works apologises after hosting a holiday party for Palantir, sparking an artist walkout",
+      "dek": "More than 230 artists signed an open letter; a journalist covering the party was beaten by a security guard, who was arrested.",
+      "caveman": "Pioneer Works is a well-known nonprofit arts center in Red Hook, Brooklyn, New York, in a huge 1880s factory building. Writers, artists and small magazines hold events there. It also rents out the space. On 26 November it hosted the staff holiday party of Palantir, a US data and surveillance tech company that works with the military, ICE (US immigration enforcement) and Israel's government. Local news site Hell Gate exposed the party; one of its reporters, Wali Khan, was beaten by a security guard, who was later arrested for assault. The next day Pioneer Works' leaders said, “We got this wrong, and we're sorry,” and promised to change rental rules. Co-founder Dustin Yellin said he did not know how the party was booked, and pledged to give the $85,000 fee to charity. Many people are not satisfied: an open letter with more than 230 signatures from resident artists and alumni demands new leaders and more transparency, at least one staff member quit, and the AV team publicly criticised the bosses. A local state lawmaker also said she was disappointed. Lit Hub's explainer is openly critical of Palantir.",
+      "why_it_matters": "This is a big debate in the US literary and art world: should cultural spaces take money from tech or defense companies whose work some artists see as harmful?",
+      "camps": "Critics say arts spaces must match their values, and that Palantir's tools help immigration raids and wars. Defenders of Palantir say it helps governments keep people safe and is legal. Some say arts groups need rental income to survive, though reporting suggests Pioneer Works was not short of money.",
       "source_name": "Literary Hub",
-      "source_url": "https://lithub.com/lauren-arrington-rosie-danan-aurora-venturini-and-more-10-new-books-out-today/",
-      "published": "2026-12-08",
+      "source_url": "https://lithub.com/everything-you-need-to-know-about-what-happened-at-pioneer-works/",
+      "published": "2026-12-09",
       "image": "",
       "image_alt": "",
       "image_credit": "",
       "terms": [
         {
-          "term": "TBR",
-          "explain": "“To be read”: a reader's list of books they plan to read.",
-          "aliases": [
-            "TBR pile"
-          ]
-        },
-        {
-          "term": "New Deal",
-          "explain": "President Franklin Roosevelt's 1930s programs to fight the Great Depression, including jobs for artists.",
+          "term": "nonprofit",
+          "explain": "An organisation that does not try to make a profit for owners.",
           "aliases": []
         },
         {
-          "term": "translation",
-          "explain": "A book rewritten from one language into another.",
-          "aliases": [
-            "translated"
-          ]
+          "term": "surveillance",
+          "explain": "Watching or collecting data on people, often by governments or companies.",
+          "aliases": []
         },
         {
-          "term": "sleeper hit",
-          "explain": "A work that starts quietly but becomes a big success.",
+          "term": "ICE",
+          "explain": "US Immigration and Customs Enforcement, the agency that arrests and deports immigrants.",
+          "aliases": []
+        },
+        {
+          "term": "open letter",
+          "explain": "A public letter signed by many people to demand change.",
+          "aliases": []
+        },
+        {
+          "term": "transparency",
+          "explain": "Being open and honest about decisions and money.",
           "aliases": []
         }
       ]
@@ -709,42 +740,42 @@
       "id": "wd-soc-1",
       "section": "world",
       "category": "society",
-      "headline": "First real-data study: HIV deaths rose 26% in parts of Zambia after US aid cuts",
-      "dek": "Researchers counted 625 extra deaths in one year and think the true number is higher.",
-      "caveman": "In early 2025 the Trump administration suddenly cut most US foreign aid, including much of USAID's health work. Experts estimated this could cause hundreds of thousands, or even millions, of deaths by 2030; Secretary of State Marco Rubio said “no one has died” because of the cuts and called such models “fake.” Now researchers have used real records from one country. In Zambia, among people living with HIV and getting treatment in USAID-supported regions, deaths rose 26% a year after the cuts — 625 more people — and the authors say this is likely an undercount. The study is posted by the National Bureau of Economic Research and has not yet been peer-reviewed (checked by other scientists). A Boston University expert whose team estimated about 180,000 deaths from HIV aid cuts across more than 50 countries in the first year said her estimate may have been too low. The State Department told NPR it takes reports of rising deaths among people with HIV seriously.",
-      "why_it_matters": "HIV medicine works only if people take it every day. When clinics close suddenly, people get sick, and the virus can spread again.",
-      "camps": "Supporters of the cuts say US taxpayer money must be spent more carefully and other countries should pay more for their own health care. Health experts say the cuts were too sudden and that these deaths were avoidable.",
-      "source_name": "NPR",
-      "source_url": "https://www.npr.org/2026/12/09/g-s1-158076/hiv-aids-usaid-zambia",
-      "published": "2026-12-08",
+      "headline": "Hundreds flee a key Haiti neighbourhood as foreign troops attack gangs; people say no hospitals or ambulances are working",
+      "dek": "Troops from El Salvador landed in Carrefour a week ago. Residents say gangs beat them and charge money to let them leave.",
+      "caveman": "Haiti, in the Caribbean, is one of the poorest countries in the Americas. Armed gangs control large parts of the capital, Port-au-Prince. A foreign force is helping Haiti's police fight them. A week ago, troops from El Salvador landed in Carrefour, on the western edge of the capital. Carrefour is a key crossroads linking the capital to Haiti's south, and is controlled by a gang leader called Krisla of the Ti Bois gang. Since then, hundreds of people have fled. Some told the Associated Press they walked for days to escape heavy shooting and drone attacks, and that gangs beat people and made them pay to leave. “No hospitals or ambulances are operating. Women are forced to give birth at home, children are dying,” said Marc Antoine Simon, a 42-year-old carpenter with two children. Many homes have tin roofs, so bullets and debris go straight through. Kind strangers handed out water. Pierre Esperance of Haiti's National Human Rights Defense Network asked why police had not yet taken control to protect civilians.",
+      "why_it_matters": "When fighting forces families out, women and children suffer most: births without help, no medicine, no school. Aid groups say Haiti's crisis gets little world attention.",
+      "camps": "Many Haitians want the gangs gone and support the foreign force. Human-rights groups warn civilians are caught in the crossfire and that operations need plans to protect and shelter people. Some also question whether foreign troops can bring lasting peace without a stable Haitian government.",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/dec/09/hundreds-flee-in-haiti-violent-gangs-carrefour",
+      "published": "2026-12-09",
       "image": "images/wd-soc-1.jpg",
-      "image_alt": "A shuttered USAID clinic in Kitwe, Zambia, that used to give free HIV treatment",
-      "image_credit": "Photo: Ben de la Cruz/NPR",
+      "image_alt": "Displaced people flee their homes in Carrefour, Port-au-Prince",
+      "image_credit": "Photo: Guerinault Louis/Anadolu/Getty Images (via The Guardian)",
       "terms": [
         {
-          "term": "USAID",
-          "explain": "The US Agency for International Development, which ran most US foreign aid.",
+          "term": "gang",
+          "explain": "An organised group that uses violence and crime to control an area.",
+          "aliases": [
+            "gangs"
+          ]
+        },
+        {
+          "term": "displaced",
+          "explain": "Forced to leave your home but often still in your own country.",
+          "aliases": [
+            "displacement"
+          ]
+        },
+        {
+          "term": "crossfire",
+          "explain": "Being caught between two sides that are shooting.",
           "aliases": []
         },
         {
-          "term": "HIV",
-          "explain": "A virus that attacks the immune system; daily medicine can keep people healthy.",
+          "term": "civilian",
+          "explain": "A person who is not a soldier or fighter.",
           "aliases": [
-            "HIV/AIDS"
-          ]
-        },
-        {
-          "term": "peer review",
-          "explain": "When other experts check a study before it is officially published.",
-          "aliases": [
-            "peer-reviewed"
-          ]
-        },
-        {
-          "term": "model",
-          "explain": "A computer estimate of what might happen, based on assumptions.",
-          "aliases": [
-            "projections"
+            "civilians"
           ]
         }
       ]
@@ -753,40 +784,38 @@
       "id": "wd-soc-2",
       "section": "world",
       "category": "society",
-      "headline": "Trapped in a war zone: East African migrants stuck in Yemen on their way to Saudi Arabia",
-      "dek": "Fighting restarted in September, leaving thousands sleeping on Aden's streets with no work and no safe way forward.",
-      "caveman": "For years, people from East Africa have crossed the sea to Yemen and then tried to walk to Saudi Arabia and other Gulf countries to find work. In September, war restarted between Yemen's Houthi movement and the government. The Houthis took the Red Sea coast and are now gathering troops around the government cities of Aden and Taiz. Migrants are caught in the crossfire. Daniel, 25, left Ethiopia in August with three relatives; a smuggler's boat took them from Somalia to Yemen, and they walked for a week to Aden. He found no work, and friends from home were sleeping on the streets. He now sleeps rough, begs, and gets meals from kind restaurant owners, hoping to save enough to pay a smuggler to get him past the front line. More than 134,000 Africans reached Yemen by the end of September, and 11,000 more arrived in October. Houthi rockets now hit Aden's streets, and the Saudi-led coalition is bombing Houthi areas.",
-      "why_it_matters": "Poverty and war push people onto dangerous routes run by smugglers. When new fighting starts, the most vulnerable people — with no money, papers or family nearby — get trapped first.",
-      "camps": "Gulf countries want to stop people crossing their borders without permission. Aid groups say migrants need protection, safe legal routes to work and help to return home if they choose.",
+      "headline": "A Polish anti-abortion group opens a branch in Tanzania and asks Africans to name LGBTQ+ and abortion-rights activists",
+      "dek": "Critics call Ordo Iuris “extremist” and say its questionnaire looks like a “witch-hunt” that could put people in danger.",
+      "caveman": "Ordo Iuris is a conservative legal group from Poland, started in 2013. It campaigns against abortion, same-sex relationships and divorce, and it has long campaigned for Poland's very strict abortion rules. Now it has registered a branch in Tanzania, in East Africa. One of its first actions was sending a questionnaire to contacts in at least 32 African countries, asking them to name the “most active” groups working on LGBTQ+ rights, abortion and sexual and reproductive health, or groups that “harm the family's wellbeing”. One question asked for the surnames of people linked to abortion laws. In many African countries same-sex relationships are illegal and activists already face attacks, so rights groups fear such lists could be used against people. Ordo Iuris co-organised a “family values” conference in Kenya last year and supports a draft African charter that would reject long-standing human-rights treaties. Its international director, Zbigniew Przybyłowski, said, “We come to our African friends as partners.”",
+      "why_it_matters": "This shows a global trend: religious-conservative groups from the US and Europe funding campaigns abroad. It matters for women's health and LGBTQ+ safety far beyond Africa.",
+      "camps": "Ordo Iuris says it supports African voices that defend traditional family values and national sovereignty. Women's health and LGBTQ+ groups say it is foreign interference that can lead to harassment, jail or violence, and that collecting names is dangerous. Some African conservatives welcome the support.",
       "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen",
-      "published": "2026-12-08",
+      "source_url": "https://www.theguardian.com/global-development/2026/dec/09/polish-religious-conservative-africa-tanzania-ordo-iuris-lgbtq-abortion-sexual-reproductive-rights",
+      "published": "2026-12-09",
       "image": "images/wd-soc-2.jpg",
-      "image_alt": "Security forces guard a checkpoint in Aden, Yemen",
-      "image_credit": "Photo: Reuters (via The Guardian)",
+      "image_alt": "A rainbow pride flag held up at a protest",
+      "image_credit": "Photo: Rajesh Jantilal/AFP/Getty Images (via The Guardian)",
       "terms": [
         {
-          "term": "migrant",
-          "explain": "A person who moves to another place, often to find work or safety.",
+          "term": "reproductive rights",
+          "explain": "The right to decide about having children, including contraception and abortion.",
           "aliases": [
-            "migrants"
+            "sexual and reproductive health"
           ]
         },
         {
-          "term": "smuggler",
-          "explain": "Someone paid to move people across borders illegally.",
+          "term": "LGBTQ+",
+          "explain": "Lesbian, gay, bisexual, transgender, queer and other sexual and gender minorities.",
           "aliases": []
         },
         {
-          "term": "Houthis",
-          "explain": "An armed movement that controls much of northern and western Yemen.",
-          "aliases": [
-            "Houthi"
-          ]
+          "term": "questionnaire",
+          "explain": "A list of written questions to collect information.",
+          "aliases": []
         },
         {
-          "term": "Saudi-led coalition",
-          "explain": "A group of countries led by Saudi Arabia that backs Yemen's government.",
+          "term": "witch-hunt",
+          "explain": "An unfair campaign to find and punish people for their beliefs.",
           "aliases": []
         }
       ]
@@ -795,37 +824,42 @@
       "id": "wd-soc-3",
       "section": "world",
       "category": "society",
-      "headline": "US job-equality agency ends a 60-year rule that made big companies count workers by race and sex",
-      "dek": "The EEOC voted 2-1 to scrap the yearly EEO-1 report, part of a big change in civil-rights enforcement under Trump.",
-      "caveman": "The EEOC (Equal Employment Opportunity Commission) is the US agency that enforces laws against discrimination at work. Since 1966, large companies have had to send it a yearly “EEO-1” report counting their workers by race, ethnicity and sex in each type of job. Investigators used the data to spot patterns, such as companies where women or people of color were rarely hired or promoted, and sometimes to win settlements. On Tuesday, the EEOC voted 2-1 to end this requirement. Chair Andrea Lucas argued the data is not needed to enforce anti-discrimination laws, may even push employers to discriminate against people not seen as “minorities,” and raises “serious constitutional concerns.” The commission's only Democrat, Kalpana Kotagal, voted against. It is the latest step in a dramatic makeover of civil-rights enforcement under President Trump.",
-      "why_it_matters": "Without numbers, it is harder to show patterns like women being stuck in lower-paid jobs or Black workers being passed over for promotion.",
-      "camps": "Supporters say employers should treat people as individuals, not sort them by race and sex. Opponents say the data was one of the main tools for finding hidden discrimination against women and minorities.",
-      "source_name": "NPR",
-      "source_url": "https://www.npr.org/2026/12/08/nx-s1-6069289/eeoc-data-discrimination-employment",
-      "published": "2026-12-08",
+      "headline": "Australia spends A$5.8m to warn young people about sexual strangulation, which a minister says violent porn is spreading",
+      "dek": "Strangling during sex can cause brain damage or death, sometimes weeks or years later. The money funds an online campaign and training for frontline workers.",
+      "caveman": "Strangulation means pressing on someone's neck so they cannot breathe or blood cannot reach the brain. Even a few seconds can cause permanent brain injury or death. Australia's social services minister Tanya Plibersek announced A$5.8m (Australian dollars) to protect young people from “sexual strangulation” (choking during sex). She told ABC radio that this is being “fed to young people through violent pornography”, with “scripts telling young men that they should enjoy strangling their partners, telling young women they should enjoy having it done to them.” She said it was rare a few years ago but is now common because online harms are “spilling into the real world”. She said many people doing it “don't know how dangerous this is”, and that harm can show up weeks, months or even years later. The package has A$2.4m for an online awareness campaign where young people spend time, and A$3.4m to train frontline workers (like health and support workers) to spot early signs of serious harm. Both start in 2027.",
+      "why_it_matters": "Strangulation is also a strong warning sign in domestic violence: research shows it greatly raises the risk that a partner will later be killed. Taiwan's schools and DV services face the same online-porn problem.",
+      "camps": "Women's safety groups welcome the money and want more sex education about consent. Some say A$5.8m is small for a national problem and that porn sites and platforms should be made responsible. Others warn the campaign must avoid shaming young people and focus on safety and consent.",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/australia-news/2026/dec/10/sexual-strangulation-targeted-in-54m-plan-as-plibersek-says-people-dont-know-how-dangerous-this-is-ntwnfb",
+      "published": "2026-12-10",
       "image": "images/wd-soc-3.jpg",
-      "image_alt": "The emblem of the US Equal Employment Opportunity Commission on a podium",
-      "image_credit": "Photo: David Zalubowski/AP (via NPR)",
+      "image_alt": "Australian social services minister Tanya Plibersek",
+      "image_credit": "Photo: Lukas Coch/AAP (via The Guardian)",
       "terms": [
         {
-          "term": "EEOC",
-          "explain": "Equal Employment Opportunity Commission: the US agency that fights job discrimination.",
+          "term": "strangulation",
+          "explain": "Pressing on the neck so a person cannot breathe or blood cannot flow; very dangerous.",
+          "aliases": [
+            "choking"
+          ]
+        },
+        {
+          "term": "consent",
+          "explain": "Clearly agreeing to something; in sex, every person must freely say yes.",
           "aliases": []
         },
         {
-          "term": "EEO-1",
-          "explain": "A yearly report that counted large companies' workers by race, ethnicity and sex.",
+          "term": "frontline workers",
+          "explain": "People who work directly with the public, like nurses, counsellors and social workers.",
           "aliases": []
         },
         {
-          "term": "discrimination",
-          "explain": "Treating people unfairly because of who they are, such as their race or sex.",
-          "aliases": []
-        },
-        {
-          "term": "civil rights",
-          "explain": "Rights that protect people from unequal treatment.",
-          "aliases": []
+          "term": "domestic violence",
+          "explain": "Abuse by a partner or family member.",
+          "aliases": [
+            "DV",
+            "family violence"
+          ]
         }
       ]
     },
@@ -833,39 +867,46 @@
       "id": "wd-soc-4",
       "section": "world",
       "category": "society",
-      "headline": "Rising Ethiopian runner Frehiwot Gesese, 20, found killed at home; police say her husband was the main suspect",
-      "dek": "The UN women's agency has warned that violent attacks on female African athletes are a rising threat.",
-      "caveman": "Frehiwot Gesese, 20, was a rising Ethiopian runner. In 2024 she won bronze in the 3,000m steeplechase (a long race with hurdles and water jumps) at the World Athletics Under-20 Championships in Peru. She was found killed at her home in Addis Ababa, Ethiopia's capital. Police say the main suspect was her husband, Getahun Eshetu, a former federal police officer, who was later found dead with a note reportedly admitting responsibility. Neighbours had heard the couple arguing; police say he told them “the issue has been resolved” and closed the door. Her coach said her body was found hidden under her bed after she did not come back from training on Saturday. Police expect to release more findings within days. The United Nations women's agency has warned that violent attacks on female African athletes are a growing threat.",
-      "why_it_matters": "Violence by a partner is one of the biggest dangers women face everywhere; fame and success do not make them safe. In Taiwan, the 113 hotline takes reports of domestic violence 24 hours a day.",
-      "camps": "Women's rights groups say domestic violence must be treated as a serious crime, not a private family matter, and that neighbours' warnings should trigger action. Others want sports federations to do more to protect female athletes.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o",
-      "published": "2026-12-08",
+      "headline": "Sudan is “the largest human crisis in the world,” says its former PM, warning it could become a failed state “worse than Somalia”",
+      "dek": "Abdalla Hamdok says more than 4 million people have fled abroad and 9–10 million are displaced inside, with famine looming.",
+      "caveman": "Sudan, in northeast Africa, has been in a civil war since April 2023 between the army and a paramilitary group called the RSF (Rapid Support Forces). Abdalla Hamdok led a transitional government that tried to move Sudan to democracy after the dictator Omar al-Bashir was overthrown in 2019, but he was pushed out in a 2021 military coup. In an interview with the Guardian, he said: “Today, Sudan is the largest human crisis in the world.” More than 4 million refugees have fled to Egypt, Libya, Chad, South Sudan, Uganda and Kenya, and about 9–10 million people are displaced inside the country. After a poor rainy season, famine (mass hunger) is coming. He said all sides in the war care nothing for people's lives, and that in the capital Khartoum even talking about peace is treated like “treason”. Islamist extremists are already gaining ground, he said. He urged world leaders to act in their own interest: a failed state would create terrorism and a “flood” of migration. “I get angry when I see how little coverage the Sudan situation gets,” he said.",
+      "why_it_matters": "Women and girls in Sudan face mass sexual violence and hunger. When a crisis is ignored, aid money dries up — which is why news attention matters.",
+      "camps": "Hamdok's supporters see him as a voice for civilians. Some Sudanese critics say his government failed to control the generals before the coup. Aid groups agree on one thing: the world is giving far too little money and attention, and both armed sides are accused of abuses.",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/global-development/2026/dec/09/abdalla-hamdok-sudan-war-failed-state-worse-than-somalia-terrorism-refugees",
+      "published": "2026-12-09",
       "image": "images/wd-soc-4.jpg",
-      "image_alt": "Frehiwot Gesese competing in the 3,000m steeplechase in China in May",
-      "image_credit": "Photo: Getty Images (via BBC)",
+      "image_alt": "Former Sudanese prime minister Abdalla Hamdok",
+      "image_credit": "Photo: Daniel Irungu/EPA (via The Guardian)",
       "terms": [
         {
-          "term": "domestic violence",
-          "explain": "Abuse by a partner or family member.",
+          "term": "civil war",
+          "explain": "A war between groups inside the same country.",
+          "aliases": []
+        },
+        {
+          "term": "failed state",
+          "explain": "A country whose government can no longer control its land or provide basic services.",
+          "aliases": []
+        },
+        {
+          "term": "famine",
+          "explain": "Extreme hunger affecting many people, often causing deaths.",
+          "aliases": []
+        },
+        {
+          "term": "coup",
+          "explain": "When a group, often the army, takes power illegally.",
           "aliases": [
-            "intimate partner violence"
+            "coup d'état"
           ]
         },
         {
-          "term": "femicide",
-          "explain": "The killing of a woman or girl because of her gender, often by a partner.",
-          "aliases": []
-        },
-        {
-          "term": "steeplechase",
-          "explain": "A running race with hurdles and water jumps.",
-          "aliases": []
-        },
-        {
-          "term": "UN Women",
-          "explain": "The United Nations agency for gender equality and women's rights.",
-          "aliases": []
+          "term": "refugee",
+          "explain": "A person forced to flee to another country for safety.",
+          "aliases": [
+            "refugees"
+          ]
         }
       ]
     }
