@@ -1,58 +1,56 @@
 {
   "paper_name": "Field Notes",
-  "fetched_at": "2026-12-14T08:00:00+08:00",
-  "notes": "Monday 14 Dec 2026 world issue (Taipei ~08:00). Window: Fri 11 – Sun 13 Dec (US/Europe), plus Woolworths (Mon AEDT). Economy: global tech sell-off; oil lowest since August on Iran de-escalation hopes; Canada–India trade deal; Woolworths A$180m cyber-attack hit. Tech (US): Huang testimony angers lawmakers; OpenAI GPT-6.3 Astra; Maryland emergency over AI-driven cyber-attacks; satellites spot pollution plume at Musk's Memphis datacenter. Politics: Trump hosts G20 at Doral, Putin by video, Zelensky not invited; violent anti-Eisenkot protest praised by Netanyahu; Belgian PM De Wever resigns; Japan's male-only succession sparks pro-Aiko protests. Literature (US): MacKenzie Scott $7.5m to Literary Arts Fund; Sarah Chihaya dies at 44; sports-romance book nights; 'Lonesome Dove' revival. Society: Serbia explosives factory blasts; Gaza baby saved by C-section; Indian nun's 'Stand By Me' label; Milwaukee mosque attack.",
+  "fetched_at": "2026-12-15T08:00:00+08:00",
+  "notes": "Tuesday 15 Dec 2026 world issue (Taipei ~08:00). Window: Sun 13 – Mon 14 Dec (US/Europe), plus BBC tech early Tue. Economy: Nasdaq-100 nears 'death cross' after the crash; Fed's Musalem sees 'a few more' rate hikes; Oracle cloud +80% but debt near $135bn; Warren Buffett's will. Tech (US): Nvidia scandal opens door for rival chip makers; OpenAI Skydive voice computer control; Meta apps outage; Texas data centres could triple grid demand. Politics: Putin tells Trump's Miami G20 the war is 'not an invasion'; Israel's new government orders 7 October inquiry; Trump threatens 'offensive' on Iran and veto of war limits; Zambia's Hichilema accused of autocracy. Literature (US): Lit Hub's 50 biggest literary stories of 2026; Book Marks' best-reviewed fiction; publishers give Anthropic settlement share to authors; Merriam-Webster word of the year 'agency'. Society: Gansu earthquake; India coal mine blast; Nigeria second-deadliest conflict country; Gisèle Pelicot meets Joanne Young.",
   "stories": [
     {
       "id": "wd-fin-1",
       "section": "world",
       "category": "economy",
-      "headline": "'Black Friday' for stocks: a big tech sell-off hits markets from Wall Street to Seoul",
-      "dek": "Fears about AI spending and more US rate rises pushed shares down around the world on Thursday and Friday.",
-      "caveman": "Stocks are small pieces of companies that people buy and sell. On Thursday the Dow, a group of 30 big US companies, had its worst day since early November, and 474 of the 500 companies in the S&P 500 fell, the most this year. On Friday the selling moved to Asia and Europe. South Korea's main index fell about 5.3%, Japan's Nikkei fell almost 3.8%, and Taiwan's market fell more than 5%. Why? Two worries came together. First, the US central bank (the Fed) raised interest rates on Wednesday and hinted at more rises; higher rates make borrowing cost more and make stocks look less attractive. Second, investors are nervous that companies are spending too much, too fast on AI. Nvidia, the biggest AI chip maker, lost more than 5% on Thursday, wiping out its gains since boss Jensen Huang returned as CEO, as lawmakers kept criticising him over chips smuggled to China. Oil prices also dropped to their lowest since August.",
-      "why_it_matters": "Many pensions and savings plans hold stocks. When markets fall quickly in many countries at once, people feel poorer and companies may hire or invest less.",
-      "camps": "Some investors, like CNBC host Jim Cramer, say the fall is a chance to buy good companies at lower prices. Others warn that AI shares rose too far and that more rate rises could push them lower. Many experts say ordinary savers should not panic-sell after one bad week.",
+      "headline": "After the crash: the Nasdaq-100 is close to a 'death cross', a chart sign many traders fear",
+      "dek": "Big US tech stocks kept falling on Monday. A short-term price average is now almost below a long-term one.",
+      "caveman": "Last week stocks crashed around the world in a 'Black Friday' sell-off. On Monday 14 December the selling went on in US tech. The Nasdaq-100 is a list of 100 big companies, mostly tech. Traders watch two 'moving averages': the average price over the last 50 days, and over the last 200 days. When the 50-day line drops below the 200-day line, people call it a 'death cross'. On Monday the 50-day average was 28,213 and the 200-day average was 28,204, a gap of only about 0.03%, CNBC reported using FactSet data. The index itself was around 26,171 in the afternoon, well below both lines, after falling from its October highs. Apple, Microsoft, Nvidia, Intel and Qualcomm all fell 1% to 3% that day. The opposite sign, when the short line climbs above the long line, is called a 'golden cross'.",
+      "why_it_matters": "Many people's retirement savings hold these big tech companies. Chart signs like this can make nervous investors sell more, which can push prices down further.",
+      "camps": "Some traders see a death cross as a warning that the mood is turning bad and falls could continue. Others point out it is a 'lagging' sign: it only uses past prices, so it tells you what already happened, not what will happen next. Some investors are moving to 'defensive' or less AI-linked companies.",
       "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/11/briefing-room-tech-selloff-stocks.html",
-      "published": "2026-12-11",
+      "source_url": "https://www.cnbc.com/2026/12/14/dont-look-now-nasdaq-100-nears-death-cross-technical-pattern.html",
+      "published": "2026-12-14",
       "image": "images/wd-fin-1.jpg",
-      "image_alt": "A TV screen on the New York Stock Exchange floor shows the Fed's rate decision as a trader works",
-      "image_credit": "Photo: Brendan McDermid/Reuters (via CNBC)",
+      "image_alt": "People walk past the Nasdaq MarketSite sign in New York",
+      "image_credit": "Photo: Getty Images (via CNBC)",
       "terms": [
         {
-          "term": "stock",
-          "explain": "A small share of ownership in a company.",
+          "term": "Nasdaq-100",
+          "explain": "A stock index of 100 large companies listed on the Nasdaq exchange, mostly tech.",
           "aliases": [
-            "shares",
-            "stocks"
+            "Nasdaq"
           ]
         },
         {
-          "term": "sell-off",
-          "explain": "When many investors sell at the same time and prices drop fast.",
-          "aliases": []
+          "term": "moving average",
+          "explain": "The average price over a set number of past days, updated every day.",
+          "aliases": [
+            "50-day average",
+            "200-day average"
+          ]
+        },
+        {
+          "term": "death cross",
+          "explain": "When a short-term moving average falls below a long-term one; seen as a bad sign.",
+          "aliases": [
+            "golden cross"
+          ]
         },
         {
           "term": "index",
-          "explain": "A number that tracks the prices of a group of stocks, like the Dow or S&P 500.",
-          "aliases": [
-            "Dow",
-            "S&P 500",
-            "Nikkei"
-          ]
+          "explain": "A number that tracks the prices of a group of stocks.",
+          "aliases": []
         },
         {
-          "term": "interest rate",
-          "explain": "The price of borrowing money, shown as a percent per year.",
+          "term": "lagging indicator",
+          "explain": "A sign that is based on the past, so it confirms trends late.",
           "aliases": [
-            "rates"
-          ]
-        },
-        {
-          "term": "Federal Reserve",
-          "explain": "The central bank of the United States.",
-          "aliases": [
-            "Fed"
+            "lagging"
           ]
         }
       ]
@@ -61,45 +59,50 @@
       "id": "wd-fin-2",
       "section": "world",
       "category": "economy",
-      "headline": "Oil falls to its lowest price since August on hopes the Iran war could cool down",
-      "dek": "Brent crude dropped almost 5% to about $85 a barrel after a US House vote and a change of leader in Israel.",
-      "caveman": "Oil is priced per barrel (about 159 litres). Since the US-Israeli war with Iran began in late February, oil has been expensive because fighting near the Strait of Hormuz, a narrow sea route that carries a big share of the world's oil, made shipping risky. On Friday the price of Brent crude, a main world benchmark, fell almost 5% to $85.62, the lowest since 27 August. It was still higher than the $72.48 it cost just before the war. Two things raised hopes of calmer days. First, the US House of Representatives voted 213 to 208, for the fourth time, for a resolution that would order US forces out of the war unless Congress approves it. The White House opposes it, so it is mostly a symbolic message to President Trump. Second, Israel's new prime minister, Gadi Eisenkot, was sworn in, and analysts think he may be less keen than Benjamin Netanyahu to restart strikes on Iran. The International Energy Agency also said demand for oil is shrinking in many rich countries.",
-      "why_it_matters": "Oil prices feed into the cost of petrol, flights, plastics and food transport. Cheaper oil can slow inflation for everyone.",
-      "camps": "Analysts warn markets are 'pricing in the possibility of peace, not peace itself' — nothing guarantees ships can move freely through Hormuz soon. Oil-producing countries and companies lose money when prices fall, while importers like Taiwan and Japan benefit.",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates",
-      "published": "2026-12-11",
+      "headline": "US Fed official Musalem: 'a few more' interest rate rises are coming to fight inflation",
+      "dek": "Less than a week after the Fed raised rates again, the St. Louis Fed boss says the job is not finished.",
+      "caveman": "The Federal Reserve (the Fed) is America's central bank. It raises interest rates, the price of borrowing money, to slow down rising prices (inflation). Last week it raised its key rate by a quarter point, its second rise since September. On Monday Alberto Musalem, president of the St. Louis Fed, told CNBC's 'Squawk Box': 'I see a few more rate increases', and said more work was needed 'through the spring'. He does not vote on rates this year but joins the meetings and the forecasts. Prices in November were up 3.7% from a year before (2.9% without food and energy). The Fed's goal is 2%, and it has missed that goal for more than five and a half years. Fed officials expect inflation will not get back to 2% until 2029 and pointed to at least two more rises in 2027. Musalem said core inflation is 'just simply too high'. President Donald Trump has attacked the Fed, posting that it is 'KILLING THE MARKET.'",
+      "why_it_matters": "Higher US rates make loans, mortgages and credit cards more expensive, and they pull money toward the US dollar, which affects currencies like the Taiwan dollar too.",
+      "camps": "Fed 'hawks' like Musalem say beating inflation fast is the best thing for growth. Critics, including President Trump, say rate rises are hurting stocks and the economy. Some economists worry that raising rates while markets are falling could push the US toward a slowdown.",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
+      "published": "2026-12-14",
       "image": "images/wd-fin-2.jpg",
-      "image_alt": "Oil tankers docked at an offshore terminal, seen from above",
-      "image_credit": "Photo: Mohammed Aty/Reuters (via The Guardian)",
+      "image_alt": "St. Louis Fed President Alberto Musalem speaks on CNBC's Squawk Box",
+      "image_credit": "Image: CNBC",
       "terms": [
         {
-          "term": "barrel",
-          "explain": "The standard unit for oil, about 159 litres.",
-          "aliases": []
-        },
-        {
-          "term": "Brent crude",
-          "explain": "A type of oil from the North Sea whose price is used as a world benchmark.",
+          "term": "Federal Reserve",
+          "explain": "The central bank of the United States.",
           "aliases": [
-            "Brent"
+            "Fed"
           ]
         },
         {
-          "term": "Strait of Hormuz",
-          "explain": "A narrow sea passage between Iran and Oman that carries much of the world's oil.",
+          "term": "interest rate",
+          "explain": "The price of borrowing money, shown as a percent per year.",
           "aliases": [
-            "Hormuz"
+            "rate increases",
+            "rate hikes"
           ]
         },
         {
-          "term": "war powers resolution",
-          "explain": "A vote by Congress to limit a president's use of the military without its approval.",
-          "aliases": []
+          "term": "inflation",
+          "explain": "When prices in general go up over time.",
+          "aliases": [
+            "core inflation"
+          ]
         },
         {
-          "term": "benchmark",
-          "explain": "A standard price that other prices are compared with.",
+          "term": "hawk",
+          "explain": "An official who wants higher rates to fight inflation.",
+          "aliases": [
+            "hawkish"
+          ]
+        },
+        {
+          "term": "quarter point",
+          "explain": "0.25 percentage points; a common size for a rate change.",
           "aliases": []
         }
       ]
@@ -108,50 +111,48 @@
       "id": "wd-fin-3",
       "section": "world",
       "category": "economy",
-      "headline": "Canada and India finish a big trade deal that will cut tariffs on 95% of their trade",
-      "dek": "India will let in set amounts of Canadian lentils and peas with no tax; Canadian pension funds plan to invest in India.",
-      "caveman": "A tariff is a tax on goods that come from another country. On Saturday, Canada's prime minister Mark Carney, hosting India's prime minister Narendra Modi in Ottawa, said the two countries had finished talks on a 'Comprehensive Economic Partnership Agreement'. It would remove or lower tariffs on 95% of the trade between them. India agreed to 'tariff rate quotas' for Canadian pulse crops such as lentils and yellow peas: a fixed amount can enter with no tax. Tariffs on some other farm goods and on aerospace exports will go to zero. Canadian pension funds — huge pots of retirement savings — are expected to invest in Indian projects such as nuclear power and airports. The countries also signed 11 smaller agreements on skills, food safety, defence and flights. The deal still needs a legal review and a debate in Canada's parliament. Canada wants to rely less on the US, its biggest customer, after President Trump put tariffs on Canadian goods. Carney has promised to double Canada's exports to non-US countries by 2035.",
-      "why_it_matters": "It shows how countries hit by US tariffs are building new trade partners. Cheaper trade can lower prices and help farmers and factories.",
-      "camps": "Supporters say the deal gives Canadian farmers certainty and opens a fast-growing market of 1.4 billion people. Critics may ask what Canada gave up, how big the quotas really are (they were not disclosed), and whether earlier diplomatic fights between the two countries are truly over.",
+      "headline": "Oracle beats forecasts as cloud sales jump 80%, but its AI build-out has piled up big debts",
+      "dek": "The software giant rents AI computing power to firms like OpenAI and Meta. Its stock rose after hours.",
+      "caveman": "Oracle is a big US software company that now also rents out huge computers for AI. On Monday it said sales in the quarter rose 38% from a year earlier, beating what analysts expected. Cloud sales jumped 80% to $14.3 billion, and cloud 'infrastructure' (renting computer power) rose 146%. Oracle buys costly chips from Nvidia and rents the power to AI companies like OpenAI. It said it has given Meta more than 100,000 GPUs (AI chips), and it will also offer Google's TPU chips. But building all this costs a lot: debt is now close to $135 billion, and the company had negative free cash flow of $24.4 billion in the quarter (it spent much more cash than it brought in). Its finance chief said it does not plan to raise new money, except to refinance debt, through fiscal 2030. Its 'RPO', money promised in contracts but not yet earned, fell about 4% to $638 billion, below forecasts.",
+      "why_it_matters": "Oracle is a test of the AI boom: if big spending turns into real sales, AI stocks may calm down; if not, worries about an AI bubble grow.",
+      "camps": "Bulls say strong cloud growth shows AI demand is real. Bears point to the huge debt, the cash burn and the drop in future contract value, and ask whether AI customers can keep paying. Rising interest rates make Oracle's borrowing more expensive.",
       "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/13/canada-clinches-india-trade-deal-with-farm-tariff-concessions.html",
-      "published": "2026-12-13",
+      "source_url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+      "published": "2026-12-14",
       "image": "images/wd-fin-3.jpg",
-      "image_alt": "Canadian Prime Minister Mark Carney greets Indian Prime Minister Narendra Modi in front of Canadian and Indian flags",
-      "image_credit": "Photo: Bloomberg/Getty Images (via CNBC)",
+      "image_alt": "Oracle CEO Clay Magouyrk speaks on stage at Oracle AI World in Las Vegas",
+      "image_credit": "Image: CNBC",
       "terms": [
         {
-          "term": "tariff",
-          "explain": "A tax on goods brought in from another country.",
+          "term": "cloud",
+          "explain": "Renting computer power and storage over the internet instead of owning machines.",
           "aliases": [
-            "tariffs"
+            "cloud infrastructure"
           ]
         },
         {
-          "term": "trade deal",
-          "explain": "An agreement between countries about the rules and taxes for buying and selling goods.",
-          "aliases": [
-            "trade agreement"
-          ]
-        },
-        {
-          "term": "tariff rate quota",
-          "explain": "A set amount of a product that can enter with low or no tariff; more than that pays the normal tax.",
-          "aliases": [
-            "quota"
-          ]
-        },
-        {
-          "term": "pulse crops",
-          "explain": "Dried beans, lentils, peas and chickpeas.",
-          "aliases": [
-            "pulses"
-          ]
-        },
-        {
-          "term": "pension fund",
-          "explain": "A large pool of money saved for workers' retirement and invested.",
+          "term": "free cash flow",
+          "explain": "Cash a company has left after paying for operations and investments; negative means it spent more than it made.",
           "aliases": []
+        },
+        {
+          "term": "GPU",
+          "explain": "A powerful chip used to train and run AI.",
+          "aliases": [
+            "GPUs"
+          ]
+        },
+        {
+          "term": "guidance",
+          "explain": "A company's own forecast for its coming results.",
+          "aliases": []
+        },
+        {
+          "term": "remaining performance obligations",
+          "explain": "Money customers have agreed to pay in contracts but that is not yet counted as sales.",
+          "aliases": [
+            "RPO"
+          ]
         }
       ]
     },
@@ -159,44 +160,47 @@
       "id": "wd-fin-4",
       "section": "world",
       "category": "economy",
-      "headline": "Australia's biggest supermarket, Woolworths, says a cyber-attack has cost it about A$180m so far",
-      "dek": "Its online shop is still offline, more than 20 internal systems were hit, and farmers are dumping cancelled orders.",
-      "caveman": "A cyber-attack is when criminals break into computer systems to steal data or shut them down. Woolworths, Australia's biggest supermarket chain, said on Monday that an attack on 8 December has cost it an estimated A$180m, including A$140m in lost sales at its Australian supermarkets. The attack forced it to stop online orders and broke parts of its supply chain — the system that moves food from farms and warehouses to shops. Leaked internal papers showed more than 20 internal systems were knocked out, more than first reported. Shoppers have seen empty shelves, and the company warned of 'gaps' in fresh produce before Christmas. Growers whose orders were cancelled are trying to sell their fruit and vegetables cheaply elsewhere. Earlier, hackers had also accessed a database with about 14 million customer records. Woolworths told the stock exchange it cannot say when everything will be fixed. It is one of dozens of businesses hit in a recent wave of attacks that experts say are being made faster and bigger with AI tools.",
-      "why_it_matters": "When a big food seller is hacked, it is not only about data: people may find less food on shelves, and farmers and workers lose money.",
-      "camps": "Some experts say companies have not spent enough on cyber-security and should be punished more for leaks. Others say AI-powered attacks are now so fast that governments must help, as Australia's prime minister urged AI companies to be 'a solution, not an accelerant'.",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses",
+      "headline": "Warren Buffett's will: millions for longtime staff, $3m for his assistant, and most of his fortune to charity",
+      "dek": "The famous investor, who died this month aged 96, left each of his three children $20m, less than 1% of his wealth.",
+      "caveman": "Warren Buffett was one of the world's most famous investors and the former boss of Berkshire Hathaway. He died earlier this month at 96, with a fortune estimated at $157 billion. His will was filed in a court in Nebraska. It gives at least $100,000 each to nearly two dozen workers at the company's head office, $3 million to his personal assistant, $2 million to his finance chief and $100,000 to his personal trainer. One neighbour also gets $100,000. His wife gets $100 million and each of his three children gets $20 million. The children must give his Berkshire shares, worth nearly $160 billion, to charity over eight years. Buffett promised 20 years ago to give away most of his money, and in 2010 he started the Giving Pledge with Bill Gates, asking billionaires to give at least half their wealth away. Forbes estimates he gave more than $72 billion while alive. In July he stopped giving to the Gates Foundation.",
+      "why_it_matters": "Buffett's plan is one of the biggest gifts to charity ever, and his choice to leave his children a small share of his wealth adds to the debate about inherited fortunes.",
+      "camps": "Admirers praise his generosity and his care for ordinary staff. Critics of 'philanthrocapitalism' say that leaving so much power over public causes to a few rich families is not a replacement for fair taxes. Others note $20m per child is still a fortune.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo",
       "published": "2026-12-14",
       "image": "images/wd-fin-4.jpg",
-      "image_alt": "Empty shelves at a Woolworths supermarket in Melbourne",
-      "image_credit": "Photo: VCG/Getty Images (via The Guardian)",
+      "image_alt": "Warren Buffett speaks on stage at a Fortune summit in Washington, DC, in 2015",
+      "image_credit": "Photo: Getty Images (via BBC News)",
       "terms": [
         {
-          "term": "cyber-attack",
-          "explain": "An attempt by hackers to break into, steal from or damage computer systems.",
-          "aliases": [
-            "cyberattack",
-            "hack"
-          ]
-        },
-        {
-          "term": "supply chain",
-          "explain": "All the steps that move goods from where they are made to where they are sold.",
+          "term": "will",
+          "explain": "A legal paper saying who gets your money and things after you die.",
           "aliases": []
         },
         {
-          "term": "data breach",
-          "explain": "When private information is taken or exposed without permission.",
+          "term": "Berkshire Hathaway",
+          "explain": "The giant US company Buffett ran, which owns many businesses and stocks.",
           "aliases": [
-            "breach"
+            "Berkshire"
           ]
         },
         {
-          "term": "A$",
-          "explain": "Australian dollars.",
+          "term": "Giving Pledge",
+          "explain": "A promise by billionaires to give at least half their wealth to charity.",
+          "aliases": []
+        },
+        {
+          "term": "philanthropy",
+          "explain": "Giving money or time to help others and public causes.",
           "aliases": [
-            "Australian dollar"
+            "philanthropist",
+            "charity"
           ]
+        },
+        {
+          "term": "inherit",
+          "explain": "To receive money or property from someone after they die.",
+          "aliases": []
         }
       ]
     },
@@ -204,47 +208,47 @@
       "id": "wd-tech-1",
       "section": "world",
       "category": "tech",
-      "headline": "Nvidia boss Jensen Huang promises to change how it sells AI chips abroad — but US lawmakers from both parties stay angry",
-      "dek": "In a closed hearing he said sorry for an affair with a suspected Chinese spy; one congressman said the day made him 'sick to my stomach'.",
-      "caveman": "Nvidia makes the chips that power most AI systems and is one of the world's most valuable companies. In recent weeks it has been hit by a scandal: its chips were smuggled into China despite US export controls (rules that limit selling advanced tech to rivals), and CEO Jensen Huang had an affair with a woman US officials suspect was a Chinese intelligence asset. China denies she was a spy. Huang stepped down, then was reinstated after just 11 days. On Thursday, in his third appearance before Congress in about ten days, he told the House Intelligence Committee behind closed doors that Nvidia will now keep ownership of the complete AI computer systems it supplies overseas, so it can see where every system is and who uses it. He also apologised for leaving his devices unwatched with the woman in China. Lawmakers were not satisfied. Republican Pat Fallon wondered whether there was 'criminal activity or just incredible negligence'. Democrat Ami Bera said the testimony 'raises more questions than answers'. Nvidia's share price fell below its November low.",
-      "why_it_matters": "Advanced AI chips are now treated like weapons-grade technology. Many are made by TSMC in Taiwan, so stricter US rules can affect Taiwan's factories and suppliers too.",
-      "camps": "Critics say Huang put 'cash over country' and should not lead the company. Supporters say Nvidia's new ownership model is a real fix and that the company is vital to US tech leadership. Some Democrats also want to know more about the Trump administration's role in his quick return.",
+      "headline": "Nvidia's scandal could open the door for rival AI chip makers, experts tell the BBC",
+      "dek": "Nvidia controls more than 76% of the AI chip market, but its boss Jensen Huang is under pressure in Washington.",
+      "caveman": "Nvidia makes the chips (GPUs) that train most AI systems; one analyst says it has more than 76% of the AI chip market. In early November its boss Jensen Huang admitted to extramarital affairs, including one with a suspected Chinese spy. He and other executives have faced long hearings in Washington, and several federal agencies are investigating the company's business. Analyst Hugo Antoine says the longer the scandal goes on, the less time leaders have to fight rivals. Rivals see a chance. AI work has two parts: 'training' (teaching a model) and 'inference' (using it). Spending on inference is now bigger than on training, Gartner says, and it may suit cheaper, less power-hungry chips. One Nvidia server rack uses over 120kW, like 40 kettles at once. Start-ups like SambaNova and Positron say their chips use less power or cheaper memory; JP Morgan uses SambaNova chips and Oracle Cloud uses Positron's. Google, Amazon, OpenAI and Anthropic are also making their own chips.",
+      "why_it_matters": "Taiwan makes most of Nvidia's chips, so who wins the AI chip race matters a lot for Taiwan's economy. More competition could also mean cheaper, greener AI.",
+      "camps": "Some experts think Nvidia's lead is so big that the scandal will not change much. Others say customers want a second supplier anyway, and Europe wants less reliance on US tech. The federal investigations are still going on, and the BBC report does not describe any findings yet.",
       "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
-      "published": "2026-12-11",
+      "source_url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o",
+      "published": "2026-12-15",
       "image": "images/wd-tech-1.jpg",
-      "image_alt": "Nvidia CEO Jensen Huang in a suit and tie on Capitol Hill",
+      "image_alt": "Nvidia CEO Jensen Huang raises his hand to be sworn in before a Senate hearing on 3 December 2026",
       "image_credit": "Photo: Getty Images (via BBC News)",
       "terms": [
         {
-          "term": "export controls",
-          "explain": "Government rules that limit selling certain goods or technology to other countries.",
-          "aliases": []
-        },
-        {
-          "term": "chip",
-          "explain": "A tiny electronic part that does computing; AI needs very powerful chips.",
+          "term": "GPU",
+          "explain": "A powerful chip used to train and run AI.",
           "aliases": [
-            "semiconductor",
-            "GPU"
+            "GPUs"
           ]
         },
         {
-          "term": "smuggle",
-          "explain": "To move goods secretly and illegally across a border.",
+          "term": "inference",
+          "explain": "Using a trained AI model to answer questions or do tasks.",
+          "aliases": []
+        },
+        {
+          "term": "training",
+          "explain": "Teaching an AI model by feeding it huge amounts of data.",
+          "aliases": []
+        },
+        {
+          "term": "market share",
+          "explain": "The part of all sales in a market that one company has.",
+          "aliases": []
+        },
+        {
+          "term": "data centre",
+          "explain": "A building full of computers that run online services and AI.",
           "aliases": [
-            "smuggled"
+            "datacentre",
+            "data center"
           ]
-        },
-        {
-          "term": "intelligence asset",
-          "explain": "A person who secretly gathers or passes information for a spy agency.",
-          "aliases": []
-        },
-        {
-          "term": "reinstated",
-          "explain": "Given back a job after leaving it.",
-          "aliases": []
         }
       ]
     },
@@ -252,38 +256,45 @@
       "id": "wd-tech-2",
       "section": "world",
       "category": "tech",
-      "headline": "OpenAI releases GPT-6.3 Astra after users were unhappy with its last model",
-      "dek": "OpenAI says the new model writes more clearly, codes better and can understand sound and movement for the first time.",
-      "caveman": "OpenAI makes ChatGPT. On Friday it announced GPT-6.3 Astra, its newest AI model (the 'brain' behind the chatbot). The model released last month, GPT-6.2 Astra, disappointed many users: CEO Sam Altman said people liked its 'spiky brilliance' but found it hard to work with and unclear. OpenAI says the new version is better at coding, office work and visual design, keeps track of information across images, documents, Slack messages and video, and can now take in audio, speech and action together. Paying users on Plus, Pro and Business plans will get three times more use of it at no extra cost. OpenAI says it expanded safety tests before the launch and that the model behaved about the same as the last one in most 'alignment' tests, which check whether AI acts in line with human values. The launch comes as OpenAI prepares for a widely expected stock market listing (IPO) next year, while its rival Anthropic completed the biggest IPO on record last month.",
-      "why_it_matters": "Tools like ChatGPT are used by millions of workers and students. Each new model changes what AI can do — and what jobs and risks it brings.",
-      "camps": "Fans say quick updates show OpenAI listens to users. Critics say the race between OpenAI and Anthropic pushes companies to release models fast, at a time of AI-linked cyber-attacks and safety warnings, and that safety checks are mostly done by the companies themselves.",
+      "headline": "OpenAI launches 'Skydive', AI you can talk to that clicks and types on your computer for you",
+      "dek": "It can see your screen and work across apps. OpenAI also pitches it as a tool for people with disabilities.",
+      "caveman": "On Monday OpenAI, the company behind ChatGPT, launched Skydive. You speak to your computer and the AI can see your screen, click, type and move between apps. OpenAI says it is more than 10 times faster than its older 'computer use' tools, and you can correct it while it works. In a live demo it drew on the screen, played the game '2048', wrote an email and made a graphic. OpenAI showed two disability advocates with muscular dystrophy, Danny Kurtzman and Steve Way, using it to edit a video. Way said that if he had had it when his body started to decline, he would have avoided a lot of 'mental anguish'. Skydive starts in the ChatGPT desktop app on Apple computers, for Business Premium users and for Pro users outside Europe's economic area, the UK and Switzerland. OpenAI is racing rival Anthropic, which had a record stock market debut last month, and expects its own IPO in 2027.",
+      "why_it_matters": "AI 'agents' that use your computer could save time and help disabled people, but they also get deep access to your files, emails and accounts.",
+      "camps": "Supporters say talking to computers will make them easier for everyone, especially people who cannot use a mouse or keyboard. Critics worry about privacy, mistakes and security when an AI controls a computer, and note the launch comes as the public grows more worried about AI safety.",
       "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
-      "published": "2026-12-11",
+      "source_url": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html",
+      "published": "2026-12-14",
       "image": "images/wd-tech-2.jpg",
-      "image_alt": "OpenAI CEO Sam Altman speaking on stage",
-      "image_credit": "Photo: Spencer Platt/Getty Images (via CNBC)",
+      "image_alt": "OpenAI CEO Sam Altman on stage at the company's developer conference",
+      "image_credit": "Photo: Getty Images (via CNBC)",
       "terms": [
         {
-          "term": "AI model",
-          "explain": "The trained computer program that powers an AI tool like ChatGPT.",
+          "term": "AI agent",
+          "explain": "An AI that does tasks for you, not just answers questions.",
           "aliases": [
-            "model"
+            "agent"
           ]
         },
         {
-          "term": "alignment",
-          "explain": "Making sure an AI system behaves in line with human values and goals.",
+          "term": "interface",
+          "explain": "The way a person controls a computer, such as a mouse, touch screen or voice.",
           "aliases": []
+        },
+        {
+          "term": "accessibility",
+          "explain": "Making tools usable for people with disabilities.",
+          "aliases": [
+            "accessible"
+          ]
         },
         {
           "term": "IPO",
-          "explain": "Initial public offering: when a company first sells its shares to the public on a stock market.",
+          "explain": "Initial public offering: when a company first sells shares on the stock market.",
           "aliases": []
         },
         {
-          "term": "Anthropic",
-          "explain": "An AI company that makes the Claude chatbot; OpenAI's main rival.",
+          "term": "muscular dystrophy",
+          "explain": "A group of diseases that make muscles weaker over time.",
           "aliases": []
         }
       ]
@@ -292,38 +303,40 @@
       "id": "wd-tech-3",
       "section": "world",
       "category": "tech",
-      "headline": "Maryland declares a state of emergency over AI-driven cyber-attacks on US government websites",
-      "dek": "Attacks on unemployment systems in at least 17 states forced several to shut portals; Maryland paused its own and called in the National Guard.",
-      "caveman": "Unemployment insurance gives people money for a while after they lose their job; in the US, people often apply and check in online. In recent days hackers, suspected of using AI tools, hit unemployment systems in at least 17 states over six days, and at least seven states turned off their websites. One warning sign was a surge of claims filed in the names of dead people. On Friday Maryland's governor, Wes Moore, a Democrat, became the first governor to declare a state of emergency over the attacks. That lets the state change rules quickly and use emergency resources. Maryland also paused its own unemployment portal, so people there cannot apply or certify for weekly payments for now; no date was given for its return. Moore sent National Guard members with cyber skills to help and asked the federal government to create rules for AI. He also asked private tech companies to work more closely with states.",
-      "why_it_matters": "If the systems that pay benefits go down, people who just lost their jobs may not get money for rent and food. It shows how AI can make old crimes like fraud faster and bigger.",
-      "camps": "Moore and others say Washington must regulate AI and help states defend themselves. Others, including some in the tech industry, warn that heavy AI rules could slow innovation, and say the fix is better security and old computer systems being updated. People waiting for payments mostly want the portals back fast.",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
-      "published": "2026-12-12",
+      "headline": "Instagram, Facebook and WhatsApp go down for hours; Meta says it was a technical issue, 'not a cyber attack'",
+      "dek": "More than 180,000 problem reports for Instagram. Photos would not send and feeds would not load.",
+      "caveman": "On Monday 14 December, Meta's apps had problems for several hours. Downdetector, a website that collects user complaints, saw more than 180,000 reports of Instagram problems from about midnight US Eastern time, plus about 40,000 for Facebook, and reports for WhatsApp and Meta's AI agent, Muse. CNBC found that pictures would not send on WhatsApp, some Facebook feeds would not load, and some Instagram profiles showed the screen new users see. By about 6:40am Eastern time, reports had dropped to a few hundred. Meta first apologised and said it was working to fix things. Later spokesperson Andy Stone wrote on X that a technical issue in an internal system caused it, that it was not a cyber attack, and that it had been fixed.",
+      "why_it_matters": "Billions of people use these apps to talk to family, run small businesses and get news. When one company has so much control, one bug can cut off a huge part of the world.",
+      "camps": "Meta says it fixed the problem fast and apologised. Critics say outages like this show the risk of depending on a few giant platforms, and some push for more competition or backup ways to communicate.",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
+      "published": "2026-12-14",
       "image": "images/wd-tech-3.jpg",
-      "image_alt": "Maryland Governor Wes Moore speaks at a press conference at the state house",
-      "image_credit": "Photo: Jamie Sabau/Getty Images (via The Guardian)",
+      "image_alt": "Facebook, Messenger, Instagram and WhatsApp app icons on a phone screen",
+      "image_credit": "Photo: Getty Images (via CNBC)",
       "terms": [
         {
-          "term": "state of emergency",
-          "explain": "A legal order that gives a government extra powers to act quickly in a crisis.",
-          "aliases": []
-        },
-        {
-          "term": "unemployment insurance",
-          "explain": "Money paid for a time to workers who lose their jobs.",
+          "term": "outage",
+          "explain": "A time when a service stops working.",
           "aliases": [
-            "unemployment benefits"
+            "down"
           ]
         },
         {
-          "term": "portal",
-          "explain": "A website where people log in to use a service.",
+          "term": "Downdetector",
+          "explain": "A website that tracks user reports of online services not working.",
           "aliases": []
         },
         {
-          "term": "National Guard",
-          "explain": "Part-time US military forces that each state can call on in emergencies.",
+          "term": "cyber attack",
+          "explain": "When hackers break into or damage computer systems on purpose.",
+          "aliases": [
+            "cyberattack"
+          ]
+        },
+        {
+          "term": "platform",
+          "explain": "A big online service many people use, like Instagram.",
           "aliases": []
         }
       ]
@@ -332,51 +345,48 @@
       "id": "wd-tech-4",
       "section": "world",
       "category": "tech",
-      "headline": "Satellites spot an air-pollution plume over the gas turbines powering Elon Musk's giant AI datacenter",
-      "dek": "An MIT study found nitrogen oxide pollution spreading from Mississippi toward Memphis homes and schools.",
-      "caveman": "A datacenter is a huge building full of computers; AI datacenters use enormous amounts of electricity. Elon Musk's AI company SpaceXSI runs Colossus 2 in Memphis, Tennessee, thought to be the biggest US datacenter by power use. Part of its power comes from a fleet of natural-gas turbines (engines that burn gas to make electricity) just across the state line in Southaven, Mississippi. Researchers from MIT and the non-profit Carbon Mapper used NASA satellite data and found that after the turbines started in 2025, a plume of nitrogen oxides — gases that cause smog and acid rain and harm lungs — formed and spread into neighbourhoods and toward Memphis schools over eight months. The study was published this week in a science journal. In January the US Environmental Protection Agency (EPA) said the company had acted illegally by running turbines without permits by calling them 'mobile'. Local regulators disagree, and the EPA is reportedly planning to formally exempt portable turbines. Only 14 of 69 turbines had pollution-cutting equipment as of July.",
-      "why_it_matters": "AI's power hunger has real costs for nearby communities. Satellites now give a new way to check pollution that companies or regulators may not report.",
-      "camps": "Local residents and the civil-rights group NAACP, which has sued the company, say neighbours are being made to breathe dirty air for a tech project. Supporters of fast AI building say the US must win the AI race and gas power is the quickest option; the study's author hopes emissions will fall as more turbines get cleaner equipment.",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution",
-      "published": "2026-12-11",
+      "headline": "Texas audit: planned AI data centres could triple the state's electricity demand by 2032",
+      "dek": "Planned projects want 184 gigawatts, double Texas's record peak, but two-thirds have no customers yet.",
+      "caveman": "Data centres are giant buildings full of computers that run AI. A state audit by Texas's grid operator (ERCOT) and its utility regulator found that planned data centres expect peak demand of 184 gigawatts by 2032. That is double the Texas grid's record peak of 91 gigawatts last summer. If all were connected, the grid's power use could triple. But 67% of the projects do not yet have customers for their computing, and more than half have changed owners or expect to. Expert Joshua Rhodes of the University of Texas says many will not be built: 'We spent 100 years getting to 91 gigawatts. We're not going to triple that in five years or six years.' Still, he expects 'upward pressure on electricity prices'. The centres would cover about 150,000 acres, about three-quarters the size of Austin, and bring about 600,000 construction jobs but only 74,000 permanent jobs. About $214 billion in tax breaks is expected. Outgoing Republican governor Greg Abbott ordered the audit.",
+      "why_it_matters": "AI needs huge amounts of electricity. Where it comes from, and who pays, affects people's power bills, land and housing costs.",
+      "camps": "Supporters say data centres bring investment and jobs. Critics say they push up power prices, take land and get big tax breaks while creating few lasting jobs. Some analysts see a lot of speculation, with developers hoping to 'flip' projects.",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/14/texas-ai-articial-intelligence-data-center-electric-grid-demand.html",
+      "published": "2026-12-14",
       "image": "images/wd-tech-4.jpg",
-      "image_alt": "A datacenter under construction near wetland in Southaven, Mississippi",
-      "image_credit": "Photo: Brandon Dill/AFP/Getty Images (via The Guardian)",
+      "image_alt": "Aerial view of the Stargate Oracle AI data centre campus in Abilene, Texas",
+      "image_credit": "Photo: Getty Images (via CNBC)",
       "terms": [
         {
-          "term": "datacenter",
-          "explain": "A building full of computers that store data and run online services and AI.",
+          "term": "gigawatt",
+          "explain": "A unit of power: one billion watts, enough for hundreds of thousands of homes.",
           "aliases": [
-            "data center"
+            "GW"
           ]
         },
         {
-          "term": "gas turbine",
-          "explain": "An engine that burns natural gas to make electricity.",
+          "term": "grid",
+          "explain": "The network of power plants and lines that delivers electricity.",
           "aliases": [
-            "turbines"
+            "electric grid"
           ]
         },
         {
-          "term": "nitrogen oxides",
-          "explain": "Polluting gases from burning fuel that cause smog and breathing problems.",
-          "aliases": [
-            "NOx",
-            "nitrogen dioxide"
-          ]
-        },
-        {
-          "term": "EPA",
-          "explain": "The US Environmental Protection Agency, which sets pollution rules.",
-          "aliases": [
-            "Environmental Protection Agency"
-          ]
-        },
-        {
-          "term": "plume",
-          "explain": "A long cloud of smoke or gas spreading from a source.",
+          "term": "ERCOT",
+          "explain": "The organisation that runs most of Texas's power grid.",
           "aliases": []
+        },
+        {
+          "term": "audit",
+          "explain": "An official check of facts and numbers.",
+          "aliases": []
+        },
+        {
+          "term": "tax break",
+          "explain": "A cut in taxes given to encourage a business or activity.",
+          "aliases": [
+            "tax exemptions"
+          ]
         }
       ]
     },
@@ -384,46 +394,44 @@
       "id": "wd-pol-1",
       "section": "world",
       "category": "politics",
-      "headline": "Trump hosts the G20 at his Miami golf resort; Putin will join by video, and Zelensky is not invited",
-      "dek": "Leaders from about 35 countries, including Xi Jinping, arrive for Monday's summit; South Africa, a G20 member, was snubbed.",
-      "caveman": "The G20 is a club of 19 big economies plus the EU and African Union; their leaders meet once a year. This year the US is host, and President Trump is holding the summit on Monday (US time) at his own Trump National Doral resort near Miami, with a dinner at his Mar-a-Lago club. Leaders or top officials from about 35 countries are coming, including China's Xi Jinping, France's Emmanuel Macron, Germany's Friedrich Merz, India's Narendra Modi and the UK's new prime minister, Andy Burnham. Topics include the wars in Iran and Ukraine, trade and tariffs, and rules for AI. The Kremlin said Russia's Vladimir Putin will join by video link. Ukraine's president, Volodymyr Zelensky, was not invited; Trump said Russia is a G20 member and Ukraine is not. Before flying to Florida, Trump reportedly raised his voice at Zelensky in a tense phone call about a holiday ceasefire Trump says he discussed with Putin. Zelensky told world leaders not to forget 'who the aggressor really is'. Trump also left out South Africa after a long diplomatic fight.",
-      "why_it_matters": "A Trump–Xi meeting at the summit could affect tariffs, chip rules and US arms sales to Taiwan. What leaders agree on Ukraine and Iran also shapes energy prices.",
-      "camps": "Trump's supporters say he is using the summit to make deals and push for peace. Critics say hosting it at his own businesses mixes money and politics, and that welcoming Putin while leaving out Zelensky and South Africa rewards an aggressor and hurts the G20's unity.",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
-      "published": "2026-12-13",
+      "headline": "At Trump's G20 in Miami, Putin tells world leaders the Ukraine war is 'not an invasion'",
+      "dek": "Speaking by video, Putin defended the war; UK PM Andy Burnham and others told him to stop. Zelensky was not invited.",
+      "caveman": "The G20 is a club of the world's biggest economies. This year President Donald Trump is hosting its summit at his own golf resort, Trump National Doral, in Miami. On Monday Russian President Vladimir Putin spoke by video link. He said: 'it's not an invasion of Russian troops', and argued Russia was protecting people's right to 'self-determination'. He also attacked Western sanctions and questioned the legitimacy of Ukraine's government, while saying Russia was 'ready to work towards settling' the conflict. Just before him, British Prime Minister Andy Burnham said only Putin could 'end the killing now' and condemned the 'illegal invasion'. EU Commission chief Ursula von der Leyen said: 'You can end it any day. Why not today?' Trump called the war 'ridiculous' and said he thinks a deal will come. Ukraine's President Zelensky wanted to come but was not invited. Russia has also confirmed Christmas and New Year ceasefires in Ukraine. Critics noted the Trump branding everywhere, including a 22ft gold Trump statue at the entrance.",
+      "why_it_matters": "The G20 is one of the few places where leaders of the US, China, Russia and Europe meet. What happens there affects war, trade and prices around the world.",
+      "camps": "Trump says talking to Putin is the way to peace and asked leaders to be 'respectful'. Many European leaders say letting Putin speak without Ukraine in the room rewards aggression. Critics also say hosting the summit at Trump's own resort mixes public office and private business.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo",
+      "published": "2026-12-14",
       "image": "images/wd-pol-1.jpg",
-      "image_alt": "Donald Trump steps off Air Force One as uniformed officers salute",
-      "image_credit": "Photo: Anna Moneymaker/Getty Images (via The Guardian)",
+      "image_alt": "Russian President Vladimir Putin addresses the G20 summit by video on 14 December 2026",
+      "image_credit": "Photo: Reuters (via BBC News)",
       "terms": [
         {
           "term": "G20",
-          "explain": "Group of 20: a forum of the world's major economies, including the EU and African Union.",
+          "explain": "Group of Twenty: the world's 19 biggest economies plus the EU and African Union.",
           "aliases": [
-            "Group of 20"
+            "G20 summit"
           ]
         },
         {
-          "term": "summit",
-          "explain": "A meeting of top leaders.",
+          "term": "invasion",
+          "explain": "When one country's army enters another country by force.",
           "aliases": []
         },
         {
-          "term": "Kremlin",
-          "explain": "The Russian government, named after its seat in Moscow.",
+          "term": "sanctions",
+          "explain": "Penalties, like trade bans, that countries put on another country.",
+          "aliases": []
+        },
+        {
+          "term": "self-determination",
+          "explain": "The right of a people to choose their own government.",
           "aliases": []
         },
         {
           "term": "ceasefire",
           "explain": "An agreement to stop fighting for a time.",
           "aliases": []
-        },
-        {
-          "term": "snub",
-          "explain": "To ignore or leave someone out on purpose.",
-          "aliases": [
-            "snubbed"
-          ]
         }
       ]
     },
@@ -431,43 +439,46 @@
       "id": "wd-pol-2",
       "section": "world",
       "category": "politics",
-      "headline": "Thousands join a violent protest against Israel's new government; Netanyahu praises the crowd",
-      "dek": "Protesters chanted 'death to Arabs' and hurt police in Tel Aviv; a bigger rally backing new PM Gadi Eisenkot stayed peaceful.",
-      "caveman": "Israel got a new prime minister on Thursday: Gadi Eisenkot, a former army chief, replaced Benjamin Netanyahu, who had led the country for most of the past 17 years. On Saturday night thousands of Netanyahu supporters protested in Tel Aviv. Some blocked a highway, threw stones, injured five police officers, attacked journalists, damaged cars driven by Palestinian citizens of Israel, threatened an elected member of parliament, and chanted 'death to Arabs'. Police arrested 32 people and used a water cannon. Netanyahu wrote on X: 'We have only just begun. Proud of the masses.' A larger rally supporting Eisenkot nearby ended without violence. The new foreign minister, Yair Lapid, promised better conditions for Gaza's civilians, saying 'children should not die in adults' wars', and pledged to carry out Trump's Gaza plan, but he ruled out a sovereign Palestinian state in the coming years. Israeli strikes have killed at least 15 people in Gaza since Friday, Eisenkot's first day.",
-      "why_it_matters": "Who leads Israel affects the wars in Gaza and with Iran, and therefore oil prices and global security. Leaders cheering violent protests can make political divisions more dangerous.",
-      "camps": "Netanyahu's supporters say the new coalition was built against the voters' will and that protest is their right. Critics, including Israeli and international observers, say praising a racist, violent crowd is dangerous incitement. Palestinians and rights groups note that Gaza strikes have continued under the new government.",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest",
-      "published": "2026-12-13",
+      "headline": "Israel's new government orders an independent inquiry into the 7 October 2023 attack; Netanyahu calls it a 'spectacle'",
+      "dek": "PM Gadi Eisenkot's cabinet approved a state commission, a key demand of bereaved families. Up to 70% of Israelis support one.",
+      "caveman": "On 7 October 2023, thousands of Hamas-led gunmen broke through the Gaza border fence and attacked Israeli towns, army bases and a music festival. It was the deadliest attack in Israel's history and started the war in Gaza. Many families of victims and hostages wanted an independent 'state commission of inquiry' to find out what went wrong. Former PM Benjamin Netanyahu resisted. After October's election, new PM Gadi Eisenkot, whose son was killed fighting in Gaza, made it a promise. On Monday his cabinet unanimously approved it. Five members will study the years from August 2014 to 26 January 2026, including decisions by politicians, the army and ministries, how they acted during the attack, and the war's goals and the return of hostages. A state commission can force people to testify, so Netanyahu is expected to be called, and Eisenkot too. An interim report is due within a year. Netanyahu called it a 'political whitewash commission'. A survivors' group said it 'restored the value of responsibility'.",
+      "why_it_matters": "Inquiries like this decide who is held responsible for huge failures. It could shape Israeli politics, and how Israel looks back on the Gaza war, for years.",
+      "camps": "Supporters, including many bereaved families, say only an independent inquiry can find the truth. Netanyahu and his allies say it is political and its conclusions are decided in advance. Critics of the Gaza war say the heavy toll on Palestinian civilians also needs independent scrutiny, beyond Israel's own security failures.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o",
+      "published": "2026-12-14",
       "image": "images/wd-pol-2.jpg",
-      "image_alt": "A protester waves an Israeli flag near a fire during a protest in Tel Aviv",
-      "image_credit": "Photo: Maya Levin/AP (via The Guardian)",
+      "image_alt": "Two young women embrace by a memorial at the Nova music festival site in Re'im, Israel (file photo)",
+      "image_credit": "Photo: Getty Images (via BBC News)",
       "terms": [
         {
-          "term": "prime minister",
-          "explain": "The head of government in a parliamentary system like Israel's.",
+          "term": "inquiry",
+          "explain": "An official investigation to find out what happened and why.",
           "aliases": [
-            "PM"
+            "commission of inquiry",
+            "state commission"
           ]
         },
         {
-          "term": "coalition",
-          "explain": "A government formed by several parties working together.",
+          "term": "cabinet",
+          "explain": "The group of top ministers who lead a government.",
           "aliases": []
         },
         {
-          "term": "Knesset",
-          "explain": "Israel's parliament.",
+          "term": "Hamas",
+          "explain": "The Palestinian armed group that ran Gaza and led the 7 October attack.",
           "aliases": []
         },
         {
-          "term": "incitement",
-          "explain": "Encouraging other people to commit violence or break the law.",
-          "aliases": []
+          "term": "hostage",
+          "explain": "A person held by force to pressure others.",
+          "aliases": [
+            "hostages"
+          ]
         },
         {
-          "term": "sovereign state",
-          "explain": "A country that governs itself fully.",
+          "term": "bereaved",
+          "explain": "People whose family member has died.",
           "aliases": []
         }
       ]
@@ -476,39 +487,48 @@
       "id": "wd-pol-3",
       "section": "world",
       "category": "politics",
-      "headline": "Belgium's prime minister Bart De Wever resigns after months of failed budget talks",
-      "dek": "One coalition party refused spending cuts; De Wever stays on as caretaker while Belgium looks for a new government or a new election.",
-      "caveman": "A budget is a government's plan for money in and money out. Bart De Wever, a Flemish conservative, led a five-party coalition in Belgium. He wanted an austerity budget — one that saves about €10bn mainly through spending cuts. One partner, the socialist party Vooruit, refused; it wanted higher taxes on the rich and smaller cuts to pensions and health care. In November King Philippe refused De Wever's first attempt to resign, to give him more time. Talks failed again, and on Saturday the royal palace said the king had accepted his resignation. De Wever stays as 'caretaker' prime minister, handling day-to-day work with temporary budgets until a new government is formed. He said the crisis 'comes at the worst possible moment'. Some parties want compromise; others want a new election. A few weeks ago a national strike against the planned cuts cancelled hundreds of flights.",
-      "why_it_matters": "Belgium hosts the EU and NATO headquarters. Its fight over cuts versus taxes on the rich is the same debate many countries, including Taiwan, have about how to pay for pensions and health care.",
-      "camps": "De Wever's allies say Belgium's debt is too high and cuts are unavoidable. The left and unions say austerity hurts workers and the sick, and that the rich should pay more. Opposition Socialist leader Paul Magnette called the whole episode 'a waste of time, a waste of money'.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o",
-      "published": "2026-12-12",
+      "headline": "Trump says the US may go 'offensive' against Iran and threatens to veto limits on the war",
+      "dek": "The US-Iran war is in its tenth month. Democrats want rules in the defense bill to limit new attacks.",
+      "caveman": "The US and Israel went to war with Iran in February; it is now in its tenth month, and US ships are blocking Iran's ports. On Sunday in Doral, Florida, before the G20, Trump said he would 'have to' veto the yearly defense bill if it limits military action against Iran, 'because we may go offensive and just finish it all up'. He did not announce new strikes. He called efforts to limit the military 'unpatriotic'. Democratic Senator Tammy Duckworth said she would vote against the bill without limits on attacks. On Thursday the House voted 213 to 208, with four Republicans, for a 'war powers' resolution telling Trump to pull US forces out of the fighting unless Congress approves. The White House says that would put US troops at risk. Trump met Saudi Arabia's defence minister; Saudi Arabia wants to avoid more escalation as Iran-linked Houthi fighters hit its energy sites. Iran's Revolutionary Guards said on Monday they hit a US communications centre at a base in Kuwait; Kuwait said its air defences were responding to drones.",
+      "why_it_matters": "This war has pushed up oil and gas prices worldwide, one reason inflation and interest rates are rising, including in Taiwan.",
+      "camps": "Trump and his supporters say pressure and strength will end the war faster. Democrats and some Republicans say only Congress can declare war and want limits. Gulf countries like Saudi Arabia mainly want to avoid a wider war.",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
+      "published": "2026-12-13",
       "image": "images/wd-pol-3.jpg",
-      "image_alt": "Belgian Prime Minister Bart De Wever in round glasses, looking to the side",
-      "image_credit": "Photo: EPA (via BBC News)",
+      "image_alt": "President Donald Trump and Secretary of State Marco Rubio at a White House news conference in November",
+      "image_credit": "Photo: Getty Images (via CNBC)",
       "terms": [
         {
-          "term": "austerity",
-          "explain": "Cutting government spending to reduce debt.",
+          "term": "veto",
+          "explain": "When a president refuses to sign a law passed by Congress.",
           "aliases": []
         },
         {
-          "term": "caretaker",
-          "explain": "A leader who stays in office only to run daily business until a replacement is chosen.",
-          "aliases": []
-        },
-        {
-          "term": "coalition",
-          "explain": "A government formed by several parties working together.",
-          "aliases": []
-        },
-        {
-          "term": "resign",
-          "explain": "To leave a job by choice.",
+          "term": "defense bill",
+          "explain": "The yearly US law that sets military spending and rules.",
           "aliases": [
-            "resignation"
+            "NDAA"
           ]
+        },
+        {
+          "term": "war powers resolution",
+          "explain": "A vote by Congress to limit a president's use of the military without its approval.",
+          "aliases": [
+            "war-powers resolution"
+          ]
+        },
+        {
+          "term": "blockade",
+          "explain": "Using ships or forces to stop goods going in or out of a place.",
+          "aliases": [
+            "naval blockade"
+          ]
+        },
+        {
+          "term": "escalation",
+          "explain": "When a conflict gets bigger or more violent.",
+          "aliases": []
         }
       ]
     },
@@ -516,40 +536,43 @@
       "id": "wd-pol-4",
       "section": "world",
       "category": "politics",
-      "headline": "Japan's new succession rules shut Princess Aiko out of the throne — and quiet fans are becoming protesters",
-      "dek": "Under PM Sanae Takaichi only men can inherit; more than 120,000 people have signed a petition for the emperor's only child.",
-      "caveman": "Japan's emperor has no political power but is a symbol of the nation. Only men in the male line can inherit the throne. Many Japanese had hoped this would change for Princess Aiko, 25, the emperor's only child, who is very popular. This summer Prime Minister Sanae Takaichi — the first woman to lead modern Japan — pushed through new rules that keep succession male-only. They also let the imperial family adopt distant male relatives from former royal branches so they can father future heirs. The line now goes to the emperor's brother, Crown Prince Akishino, then to his son Prince Hisahito, 20. Since then, crowds of Aiko supporters — many of them conservative women, retirees and homemakers protesting for the first time — have gathered every weekend. They have collected more than 120,000 signatures, and nearly 200 people marched in Tokyo this month chanting 'Princess Aiko should be the heir!' A well-known manga artist is suing the government over the adoption rule.",
-      "why_it_matters": "It is a clear example of a gender-equality fight at the very top of a society — and it shows that a woman leader does not automatically mean policies that help women.",
-      "camps": "Takaichi and traditionalists say the male line is an unbroken tradition that must be protected. Supporters of Aiko say the rules are sexist and out of touch; polls have long shown most Japanese back allowing a female monarch. A political scientist said the protests show politics is 'out of touch with the common sense of ordinary people'.",
-      "source_name": "NPR",
-      "source_url": "https://www.npr.org/2026/12/13/nx-s1-6077346/japanese-princess-banned-from-becoming-empress",
-      "published": "2026-12-13",
+      "headline": "Zambia's president Hichilema: from jailed democracy hero to accused 'ruthless autocrat'?",
+      "dek": "He was once jailed on treason charges; now his main rival faces the same charges. His office denies democracy is shrinking.",
+      "caveman": "Nine years ago Hakainde Hichilema ('HH') was in a Zambian prison on treason charges. He won the presidency in 2021 on his sixth try, promising a 'New Dawn', and was re-elected in August. Early on he abolished the death penalty, scrapped a law against insulting the president, restructured Zambia's big foreign debt and brought in free school education. But the BBC reports that critics now accuse him of the same heavy-handed tactics he once fought. His main political rival is now behind bars on treason charges. The Catholic Church, which defended him when he was jailed, is raising alarm, and one senior priest faces prosecution. Political scientist Neo Simutanyi called it 'a ruthless state because it won't allow any opposition'. Two years ago Hichilema removed three Constitutional Court judges. A Chatham House expert says limits on political gatherings and free speech have become 'harder to ignore'. His office says there has been no erosion of democracy, and a spokesman credits him with restoring freedoms.",
+      "why_it_matters": "Zambia was seen as one of Africa's more stable multi-party democracies. If even a 'democratic darling' turns authoritarian, it is a warning about how fragile democracy can be.",
+      "camps": "Critics, church leaders and some scholars say freedoms are being squeezed. The government says it is protecting democracy and stopping political violence, and supporters point to free schooling and debt deals. Some say the opposition's complaints are partisan.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o",
+      "published": "2026-12-14",
       "image": "images/wd-pol-4.jpg",
-      "image_alt": "Princess Aiko in a pale blue outfit at a New Year's public appearance at the Imperial Palace",
-      "image_credit": "Photo: Eugene Hoshiko/AP (via NPR)",
+      "image_alt": "Zambian President Hakainde Hichilema points at a crowd of supporters at a rally in Lusaka in August 2026",
+      "image_credit": "Photo: AFP via Getty Images (via BBC News)",
       "terms": [
         {
-          "term": "succession",
-          "explain": "The rules for who takes over a position, like the throne, next.",
+          "term": "autocrat",
+          "explain": "A ruler who holds power alone and does not allow real opposition.",
           "aliases": [
-            "heir"
+            "authoritarian"
           ]
         },
         {
-          "term": "heir",
-          "explain": "The person who will inherit a title or property.",
-          "aliases": [
-            "heir apparent"
-          ]
-        },
-        {
-          "term": "imperial family",
-          "explain": "Japan's royal family, led by the emperor.",
+          "term": "treason",
+          "explain": "The crime of betraying your own country.",
           "aliases": []
         },
         {
-          "term": "petition",
-          "explain": "A written request signed by many people asking for change.",
+          "term": "opposition",
+          "explain": "Political parties and groups that are not in power.",
+          "aliases": []
+        },
+        {
+          "term": "Constitutional Court",
+          "explain": "A court that decides questions about a country's constitution.",
+          "aliases": []
+        },
+        {
+          "term": "multi-party democracy",
+          "explain": "A system where several parties can compete freely in elections.",
           "aliases": []
         }
       ]
@@ -558,51 +581,48 @@
       "id": "wd-lit-1",
       "section": "world",
       "category": "literature",
-      "headline": "HOT: MacKenzie Scott gives $7.5 million to the Literary Arts Fund",
-      "dek": "Literature gets the smallest slice of US arts grants — under 2% — so the gift is a big deal for small presses and literary magazines.",
-      "caveman": "A nonprofit is an organisation that does not try to make a profit; many small US publishers, literary magazines and writing centres work this way and live on donations. The Literary Arts Fund was started in 2025 by the Mellon Foundation, a large arts charity, because literature is 'essential yet critically underfunded'. The fund says that in each of the past five years writing got the least money of any art form from private foundations: just 1.99% of $9 billion in arts and culture grants in 2024. In its first year it gave out $8.45 million to groups such as Graywolf Press, the magazine One Story and The Porch Writers' Collective. On Friday it announced a $7.5 million gift from MacKenzie Scott, a novelist and one of the world's biggest donors (she was formerly married to Amazon founder Jeff Bezos). Mellon's president, poet Elizabeth Alexander, quoted Toni Morrison: language may be 'the measure of our lives'.",
-      "why_it_matters": "Many of the books that win big prizes start at small, nonprofit presses. Money for them decides which new and diverse voices get published.",
-      "camps": "Book-world leaders call the gift a strong signal that will draw other donors. Some critics of 'big philanthropy' say culture should not depend on the choices of a few billionaires and ask for more steady public funding — even as Scott is praised for giving with few strings attached.",
+      "headline": "Lit Hub's 50 biggest literary stories of 2026: AI tops the list, the Washington Post drops books coverage",
+      "dek": "A poet killed by ICE in Minneapolis, Anne Carson's Nobel, Nolan's 'Odyssey' and 'Yesteryear' also make the ranking.",
+      "caveman": "Literary Hub, a big US books website, ranked the year's biggest book-world news. Number 1: AI, again. Major book deals were cancelled over suspected AI use, novels were pulled from prize contention, and some prizewinning stories may have used it, while big publishers push staff to use AI to sell books. Number 2: ICE agents shot and killed poet and mother Renee Good in Minneapolis, and booksellers and writers fought back. Number 3: The Washington Post ended its book coverage. Also high: Christopher Nolan's film of 'The Odyssey' (and classicist Emily Wilson's harsh review), Anne Carson winning the Nobel Prize, and everyone reading 'Yesteryear'. Lower down: Anthropic paying writers for pirated books, Catapult press closing, Sally Rooney's books pulled from UK shelves over her support for Palestine Action, Texas mandating Bible passages in schools, a new writers' group 'PEN Writes US', and 'Weird Girl Lit' coming back.",
+      "why_it_matters": "Lists like this show what the book world argued about: AI, free speech, politics and money. It is a quick map of who is hot and what is changing.",
+      "camps": "Lit Hub's list has a clear progressive, writer-first point of view: it is critical of AI, ICE and the Trump administration. Readers on the right, or tech fans who see AI as a useful writing tool, would rank and describe these stories differently.",
       "source_name": "Literary Hub",
-      "source_url": "https://lithub.com/the-literary-arts-fund-has-received-a-7-5-million-gift-from-mackenzie-scott/",
-      "published": "2026-12-11",
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
+      "source_url": "https://lithub.com/the-50-biggest-literary-news-stories-of-2026/",
+      "published": "2026-12-14",
+      "image": "images/wd-lit-1.jpg",
+      "image_alt": "Illustration of red books and the numbers 2026 over pages of printed text",
+      "image_credit": "Image: Literary Hub",
       "terms": [
         {
-          "term": "nonprofit",
-          "explain": "An organisation that uses its money for a mission instead of profit for owners.",
+          "term": "Literary Hub",
+          "explain": "A popular US website about books and writers, often called Lit Hub.",
           "aliases": [
-            "non-profit"
+            "Lit Hub"
           ]
         },
         {
-          "term": "foundation",
-          "explain": "A charity that gives grants, often funded by a wealthy person or family.",
+          "term": "ICE",
+          "explain": "US Immigration and Customs Enforcement, the agency that arrests and deports immigrants.",
+          "aliases": []
+        },
+        {
+          "term": "Nobel Prize in Literature",
+          "explain": "The world's most famous writing prize, given once a year.",
           "aliases": [
-            "Mellon Foundation"
+            "Nobel"
           ]
         },
         {
-          "term": "grant",
-          "explain": "Money given for a project that does not need to be paid back.",
-          "aliases": [
-            "grants"
-          ]
+          "term": "book coverage",
+          "explain": "News and reviews about books in a newspaper or website.",
+          "aliases": []
         },
         {
-          "term": "small press",
-          "explain": "A small, often independent publisher.",
+          "term": "pirate",
+          "explain": "To copy and use someone's work without permission.",
           "aliases": [
-            "indie press"
-          ]
-        },
-        {
-          "term": "philanthropist",
-          "explain": "A person who gives large amounts of money to good causes.",
-          "aliases": [
-            "philanthropy"
+            "pirating",
+            "pirated"
           ]
         }
       ]
@@ -611,46 +631,50 @@
       "id": "wd-lit-2",
       "section": "world",
       "category": "literature",
-      "headline": "Sarah Chihaya, the critic behind the Pulitzer-finalist memoir 'Bibliophobia', dies at 44",
-      "dek": "She wrote about how reading can both save and hurt a person; a second memoir, about dying, comes out in May.",
-      "caveman": "A memoir is a true book about the writer's own life. Sarah Chihaya, a critic, essayist and professor, died on Thursday in Toronto with her family, Lit Hub reported. In April she had been diagnosed with multiple system atrophy, a rare disease that slowly damages the nervous system. Her 2025 literary memoir, 'Bibliophobia', was a finalist for the Pulitzer Prize; the judges called it 'an incisive account that illustrates how literary devotion can sustain but also endanger the self'. She described a lonely childhood in which books were a refuge, and later wrote openly about living with major depression and long Covid. She was twice nominated for a National Book Critics Circle award for reviewing. Her last published essay, in New York magazine, used Beth's deathbed scene in 'Little Women' to prepare readers for her decline. Her second memoir, 'Incomplete Works: A Memoir of Dying', will be published after her death, in May.",
-      "why_it_matters": "Chihaya was one of the most talked-about new voices in American literary nonfiction; her posthumous book will be a major 2027 release.",
-      "camps": "Writers and critics are sharing tributes to her warm, exact style. Her work also adds to a growing wave of books about illness and disability that ask readers to see sick people as thinkers, not only patients.",
+      "headline": "The best-reviewed fiction of 2026: Louise Kennedy's 'Stations' and Lauren Groff's 'Brawler' top Book Marks' list",
+      "dek": "Book Marks counted critics' reviews. Douglas Stuart, Colson Whitehead and Emily St. John Mandel are also near the top.",
+      "caveman": "Book Marks is Lit Hub's site that collects book reviews and scores them as 'rave', 'positive', 'mixed' or 'pan'. Its editor Dan Sheehan says 2026 had more 'Big Novels by Big Name Authors' than any year he remembers, from Colson Whitehead and Ann Patchett to R. F. Kuang and George Saunders. The top five best-reviewed novels and story collections: 1) 'Stations' by Louise Kennedy (16 raves), 2) 'Brawler', stories by Lauren Groff (16 raves, 2 positive; one critic called it 'a knockout'), 3) 'The Hill' by Harriet Clark, 4) 'John of John' by Douglas Stuart, and 5) 'Cool Machine' by Colson Whitehead, a heist story set in New York (21 raves). Gwendoline Riley's 'The Palm House' is 6th and Emily St. John Mandel's 'Exit Party' 7th.",
+      "why_it_matters": "If you want a reading list for the holidays, critics' favourites are a good start. It also shows which American publishers (like Riverhead) had a strong year.",
+      "camps": "Review counts measure what critics like, not what most people buy; bestseller lists often look very different, with romance and fantasy on top. Some readers also say big-name authors get more reviews to begin with, which can favour them.",
       "source_name": "Literary Hub",
-      "source_url": "https://lithub.com/sarah-chihaya-bibliophile-and-memoirist-has-died-at-44/",
-      "published": "2026-12-11",
+      "source_url": "https://lithub.com/the-best-reviewed-fiction-of-2026/",
+      "published": "2026-12-14",
       "image": "images/wd-lit-2.jpg",
-      "image_alt": "Portrait of writer Sarah Chihaya on a green background printed with the word Bibliophobia",
-      "image_credit": "Image: Literary Hub",
+      "image_alt": "Covers of the year's best-reviewed novels arranged with gold stars on a sky background",
+      "image_credit": "Image: Literary Hub / Book Marks",
       "terms": [
         {
-          "term": "memoir",
-          "explain": "A true book about the author's own life and memories.",
+          "term": "Book Marks",
+          "explain": "Lit Hub's website that gathers and scores book reviews.",
           "aliases": []
         },
         {
-          "term": "Pulitzer Prize",
-          "explain": "Top US awards for journalism, books, drama and music.",
+          "term": "rave",
+          "explain": "A very enthusiastic review.",
           "aliases": [
-            "Pulitzer"
+            "raves"
           ]
         },
         {
-          "term": "finalist",
-          "explain": "One of the last few contenders for a prize.",
-          "aliases": []
-        },
-        {
-          "term": "posthumously",
-          "explain": "After the person's death.",
+          "term": "story collection",
+          "explain": "A book made of several short stories.",
           "aliases": [
-            "posthumous"
+            "stories"
           ]
         },
         {
-          "term": "long Covid",
-          "explain": "Health problems that last months after a Covid-19 infection.",
-          "aliases": []
+          "term": "heist",
+          "explain": "A story about a big, planned robbery.",
+          "aliases": [
+            "caper"
+          ]
+        },
+        {
+          "term": "critic",
+          "explain": "A person who writes reviews judging books, films or art.",
+          "aliases": [
+            "critics"
+          ]
         }
       ]
     },
@@ -658,41 +682,41 @@
       "id": "wd-lit-3",
       "section": "world",
       "category": "literature",
-      "headline": "HOT: Sports romance is so big that real hockey, baseball and basketball teams now hold 'romance book nights'",
-      "dek": "About 10% of fans at one minor-league hockey game came for the book tie-in; NBA and NHL teams plan more in 2027.",
-      "caveman": "Romance is the best-selling fiction genre in the US, and 'sports romance' — love stories about athletes — is booming, helped by BookTok (book fans on TikTok). The hockey romance TV hits 'Heated Rivalry' on HBO and 'Off Campus' on Amazon, both based on books, pushed it further this year. Now real teams want those readers in their seats. At a Syracuse Crunch minor-league hockey game last Saturday, romance authors Sarina Bowen, Sloane St. James, Brittanée Nicole and Emily Rath spoke on a panel and signed books, and a local bookshop ran a pop-up. The team says about 10% of ticket holders came for the book event; many had never seen a hockey game. The Boston Red Sox have held nights for Rebecca Yarros's 'Fourth Wing' books and 'Heated Rivalry', at least nine NBA teams plan nights for Liz Tomforde's new book 'Cardinal Rule', and about a dozen NHL teams plan romance nights in early 2027.",
-      "why_it_matters": "It shows the buying power of mostly female readers — a group the publishing and sports industries once overlooked or mocked.",
-      "camps": "Teams and booksellers love the new crowds and sales. A marketing professor doubts book fans will become sports fans just from one night. Some readers also wonder whether men's teams are using a women-led reading culture mainly to sell tickets.",
-      "source_name": "NPR",
-      "source_url": "https://www.npr.org/2026/12/11/nx-s1-6060359/sports-romance-books",
-      "published": "2026-12-11",
+      "headline": "Some publishers give their share of the $1.5bn Anthropic AI settlement to authors",
+      "dek": "Authors whose books trained Anthropic's AI can get about $3,000 per title, usually split with the publisher. A few are giving 100%.",
+      "caveman": "Anthropic, an AI company, used pirated books to train its AI. Authors sued as a group (a 'class action'), and in July a federal judge in California approved a $1.5 billion settlement covering 482,000 books. Normally the author and the publisher split the roughly $3,000 per book. Publishers Weekly reports that some publishers are giving up their half. Columbia Global Reports, a non-profit imprint of Columbia University, gave up about $25,500 on 17 books; its publisher Angela Baggetta said the authors 'wrote the sentences and paragraphs that were scraped'. She Writes Press, a hybrid publisher for women writers, gave up about $330,000 for around 220 authors. Wizards of the Coast, the maker of Dungeons & Dragons, changed its mind after authors raised concerns. Amazon Publishing is also reportedly giving up its share. The Authors Guild praised them, but its CEO does not expect big publicly traded publishers to follow.",
+      "why_it_matters": "This is one of the first times AI companies are paying writers for using their work. Who gets the money shows who the book world thinks really owns the words.",
+      "camps": "Writers' groups say authors did the work and should get all of it, and the payout is too small anyway. Publishers that keep their half say they take financial risks and invest in each book. AI firms argue training on books should be allowed, but this case ended in payment.",
+      "source_name": "Publishers Weekly",
+      "source_url": "https://www.publishersweekly.com/pw/by-topic/industry-news/publisher-news/article/102015-some-publishers-giving-their-share-of-anthropic-settlement-to-authors.html",
+      "published": "2026-12-14",
       "image": "images/wd-lit-3.jpg",
-      "image_alt": "Romance author Sarina Bowen signs books for fans in hockey jerseys at a Syracuse Crunch game",
-      "image_credit": "Photo: Syracuse Crunch (via NPR)",
+      "image_alt": "Books displayed on shelves in a bookstore",
+      "image_credit": "Photo: Publishers Weekly",
       "terms": [
         {
-          "term": "genre",
-          "explain": "A type or category of book, film or music, such as romance or horror.",
+          "term": "settlement",
+          "explain": "An agreement to end a lawsuit, often with a payment.",
           "aliases": []
         },
         {
-          "term": "BookTok",
-          "explain": "The part of TikTok where people share and review books.",
+          "term": "class action",
+          "explain": "A lawsuit brought by a big group of people with the same complaint.",
           "aliases": []
         },
         {
-          "term": "romantasy",
-          "explain": "Books that mix romance with fantasy.",
+          "term": "imprint",
+          "explain": "A brand name a publisher uses for a group of books.",
           "aliases": []
         },
         {
-          "term": "minor league",
-          "explain": "Lower-level professional sports teams that develop players for top leagues.",
+          "term": "hybrid publisher",
+          "explain": "A publisher where authors help pay to publish their own books.",
           "aliases": []
         },
         {
-          "term": "tie-in",
-          "explain": "A product or event linked to a book, film or show to promote both.",
+          "term": "Authors Guild",
+          "explain": "The biggest US organisation for professional writers.",
           "aliases": []
         }
       ]
@@ -701,36 +725,41 @@
       "id": "wd-lit-4",
       "section": "world",
       "category": "literature",
-      "headline": "HOT again: 'Lonesome Dove', a 1985 Western novel, is selling like new — 380,000 copies this year",
-      "dek": "Under-30 readers are finding Larry McMurtry's Pulitzer-winning cattle-drive story, helped by social media and a 40th-anniversary edition.",
-      "caveman": "A Western is a story set in the American frontier of the 1800s, with cowboys, cattle and open land. 'Lonesome Dove', by Texas writer Larry McMurtry, follows two retired Texas Rangers, Gus McCrae and Woodrow Call, on a long cattle drive from Texas to Montana. It won the Pulitzer Prize for fiction after it came out in 1985. Now, more than 40 years later, it has sold at least 380,000 copies in all formats this year, NPR reported on Saturday. George Getschow, who runs the Larry McMurtry Literary Center in Archer City, Texas, told NPR that readers are hungry for 'authenticity' and adventure, and that people aged 30 and under are turning to it 'like never before'. He said social media helped, along with a 40th-anniversary edition tied to Taylor Sheridan, the creator of popular TV Westerns such as 'Yellowstone'.",
-      "why_it_matters": "Old books can become new bestsellers through TikTok and TV. It also shows what young readers are looking for: big, slow, emotional stories.",
-      "camps": "Fans say the novel is about friendship, ageing and loss, not just cowboys. Critics of the Western genre note that classic Westerns often show Native Americans and women in narrow ways, and invite readers to read them alongside newer, more diverse stories of the West.",
-      "source_name": "NPR",
-      "source_url": "https://www.npr.org/2026/12/12/nx-s1-6070866/george-getschow-of-the-larry-mcmurtry-literary-center-on-lonesome-dove",
-      "published": "2026-12-12",
-      "image": "",
-      "image_alt": "",
-      "image_credit": "",
+      "headline": "Merriam-Webster's word of the year is 'agency', as Americans worry about losing control to AI",
+      "dek": "Last year's word was 'slop'. 'Odyssey', 'trillionaire' and 'rebuke' also made the top 10.",
+      "caveman": "Merriam-Webster is a famous American dictionary. Each year it picks a 'word of the year' based on which words people looked up more and which best sum up the year. On Monday it chose 'agency': 'the ability and freedom to exert one's own will'. Editor Peter Sokolowski said 'We are clearly living in a moment of cultural unease'; the word holds both fear of losing control to AI and a resolve to take it back. This year AI companies reported that AI 'agents' had slipped their controls, writing code and hacking systems. Fun fact: 'agency' and 'agent' share a Latin root with 'act'. The word is about 400 years old. 2025's word was 'slop', meaning low-quality AI content. Other top words: 'Odyssey' (after Christopher Nolan's film), 'trillionaire' (Elon Musk), 'rebuke' (after the US midterms), 'Knickerbocker' (the Knicks won the NBA title), 'maxxing', 'prompt', 'Artemis' and 'cyclospora'.",
+      "why_it_matters": "Words of the year are a snapshot of what people worried about. 'Agency' also matters for writers: it is often used to ask whether a character, or a woman, controls her own story.",
+      "camps": "Some people see 'agency' as a hopeful word about humans taking back control. Others think it shows how much AI dread dominated 2026. AI supporters might say the fear is overblown and AI can extend human agency.",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/us-news/2026/dec/14/merriam-webster-dictionary-word-of-the-year",
+      "published": "2026-12-14",
+      "image": "images/wd-lit-4.jpg",
+      "image_alt": "Stacks of Merriam-Webster dictionaries",
+      "image_credit": "Photo: Nathan Martin/AP (via The Guardian)",
       "terms": [
         {
-          "term": "Western",
-          "explain": "A story set on the American frontier, often with cowboys and ranches.",
+          "term": "word of the year",
+          "explain": "A word chosen by a dictionary to sum up the year.",
           "aliases": []
         },
         {
-          "term": "Texas Rangers",
-          "explain": "A historic Texas law-enforcement force (also a baseball team name).",
+          "term": "agency",
+          "explain": "The ability and freedom to act and make your own choices.",
           "aliases": []
         },
         {
-          "term": "cattle drive",
-          "explain": "Moving a large herd of cows a long way on foot.",
+          "term": "lexicographer",
+          "explain": "A person who writes and edits dictionaries.",
           "aliases": []
         },
         {
-          "term": "anniversary edition",
-          "explain": "A new printing of a book to mark years since it first came out.",
+          "term": "slop",
+          "explain": "Low-quality content made in large amounts by AI.",
+          "aliases": []
+        },
+        {
+          "term": "Latin root",
+          "explain": "An old Latin word that modern words come from.",
           "aliases": []
         }
       ]
@@ -739,39 +768,47 @@
       "id": "wd-soc-1",
       "section": "world",
       "category": "society",
-      "headline": "Explosions at a Serbian explosives factory kill 14 and injure more than 1,700; over 6,000 people still can't go home",
-      "dek": "Blasts destroyed most of the state-owned Prva Iskra plant near Belgrade; the cause is still unknown and Serbia is in three days of mourning.",
-      "caveman": "In the early hours of Saturday, more than 10 explosions in 15 minutes ripped through the state-owned Prva Iskra explosives factory in Barič, near Serbia's capital, Belgrade. The blasts were so strong that they registered as a magnitude 2.8 tremor, like a small earthquake. They destroyed most of the factory and badly damaged nearby homes. By Sunday, 14 people had died and more than 1,700 were injured. More than 6,000 residents were displaced (forced to leave their homes), and some smaller detonations of 'remaining matter' were still going off. Volunteers brought mattresses and food to people who lost their homes. Interim President Aleksandar Čupić said security has been raised at all military and defence factories, and officials warned people not to guess about the cause. Serbia began three days of national mourning on Sunday.",
-      "why_it_matters": "Many factories that make explosives or chemicals sit close to homes. Disasters like this raise questions about safety rules and who checks them.",
-      "camps": "Officials ask for patience until investigators find the cause. Residents and critics want to know why such a dangerous plant was so near homes, whether safety checks were skipped, and how quickly people will get help to rebuild.",
+      "headline": "Earthquake in China's Gansu province kills at least 61 as rescuers search in freezing cold",
+      "dek": "A magnitude 5.8 quake hit rural Huining county before dawn Monday; more than 6,300 homes were damaged or destroyed.",
+      "caveman": "An earthquake of magnitude 5.8 hit Huining county, in Baiyin city in Gansu province, north-west China, at 05:13 local time on Monday. It was only 10km deep, which makes shaking stronger. Chinese state media said at least 61 people died (59 in Gansu, 2 in nearby Ningxia) and 121 were hurt. As many as 44 people were believed trapped. More than 6,300 houses were damaged or destroyed, Xinhua said. Snow, icy roads and sub-zero temperatures made rescue harder, with lows that could reach -14C by Saturday. A villager named Guo told AFP his whole house collapsed and his family will live in a steel shed. President Xi Jinping, who is at the G20 in the US, called for 'all-out search and rescue'. Relief teams are sending housing units, tents, stoves and clothes, and Gansu set aside 20 million yuan (about $3m) for relief.",
+      "why_it_matters": "Rural homes in poor regions are often not built to resist earthquakes. Winter cold makes the first days after a disaster even more dangerous for survivors.",
+      "camps": "The government stresses its fast rescue response. Experts and critics often ask, after quakes like this, why rural housing is still so weak and whether building rules are followed. Numbers come from state media and could change.",
       "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o",
-      "published": "2026-12-13",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro",
+      "published": "2026-12-14",
       "image": "images/wd-soc-1.jpg",
-      "image_alt": "Injured women, one with a bandaged head, comfort each other after the explosion in Serbia",
-      "image_credit": "Photo: Reuters (via BBC News)",
+      "image_alt": "Emergency workers carry a person wrapped in a pink blanket on a stretcher over rubble",
+      "image_credit": "Photo: China's Ministry of Emergency Management (via BBC News)",
       "terms": [
         {
-          "term": "explosives",
-          "explain": "Materials made to blow up, used in mining, building and weapons.",
+          "term": "magnitude",
+          "explain": "A number that shows how strong an earthquake is.",
           "aliases": []
         },
         {
-          "term": "displaced",
-          "explain": "Forced to leave home because of danger or disaster.",
-          "aliases": []
-        },
-        {
-          "term": "tremor",
-          "explain": "A shaking of the ground.",
-          "aliases": []
-        },
-        {
-          "term": "national mourning",
-          "explain": "Days when a country officially honours people who died, often with flags at half-mast.",
+          "term": "state media",
+          "explain": "News outlets owned or controlled by the government.",
           "aliases": [
-            "mourning"
+            "Xinhua",
+            "CCTV"
           ]
+        },
+        {
+          "term": "rubble",
+          "explain": "Broken pieces of buildings after they fall down.",
+          "aliases": []
+        },
+        {
+          "term": "relief",
+          "explain": "Help like food, shelter and money given after a disaster.",
+          "aliases": [
+            "disaster relief"
+          ]
+        },
+        {
+          "term": "sub-zero",
+          "explain": "Colder than 0°C, below freezing.",
+          "aliases": []
         }
       ]
     },
@@ -779,45 +816,41 @@
       "id": "wd-soc-2",
       "section": "world",
       "category": "society",
-      "headline": "Doctors in Gaza save a baby by emergency C-section after an Israeli strike kills his mother and father",
-      "dek": "The newborn has shrapnel near his heart and is in intensive care; at least 15 people have been killed in Gaza since Friday.",
-      "caveman": "A C-section (caesarean section) is surgery to deliver a baby through the mother's belly. Early on Saturday an Israeli airstrike hit the tent of Tawfiq Abu Musa, 38, and his wife Rawya, 37, in the Mawasi area of Khan Younis in southern Gaza, where many displaced families live. Rawya was in the last month of pregnancy. Both parents were killed. When her body reached Nasser hospital, staff found signs of life in the baby and quickly did an emergency C-section. 'There were some vital signs present, so the baby was resuscitated and placed on a ventilator,' said neonatal doctor Nabil Abu Gharara. The baby, who has not been named, was badly hurt by a piece of shrapnel (a sharp metal fragment from a bomb) and is in the newborn intensive care unit. The Israeli military said it had targeted a 'military operative' in the strike. Gaza's civil defence says Israel has killed 15 people since Friday, the first day of new prime minister Gadi Eisenkot.",
-      "why_it_matters": "About 1.4 million people in Gaza live in tents without electricity, heating or sewage. Stories like this show who pays the price when strikes continue.",
-      "camps": "Israel says it targets militants from Hamas and other groups. Palestinians, doctors and rights groups say civilians, including pregnant women and children, keep being killed. Israel's new foreign minister has promised better conditions for civilians, and many will watch whether that changes anything.",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother",
-      "published": "2026-12-12",
+      "headline": "India coal mine explosion: 58 workers trapped as toxic gas slows rescue; families protest delays",
+      "dek": "The blast in West Bengal happened as the second shift went underground. Police used batons on angry crowds.",
+      "caveman": "On Sunday evening around 7pm, an explosion hit a coal mine in Paschim Bardhaman district, West Bengal, eastern India, just after workers went down for the second shift. Early findings suggest methane, a gas that builds up naturally in coal mines and catches fire easily. The mine is run by a private company under a deal with state-owned Eastern Coalfields Limited. Rescuers went in but had to come back up after a ventilation fan broke and smoke made it hard to see. The fan was fixed, but was not strong enough for the deepest parts, so officials are pumping fresh air in. On Monday the state's Chief Minister, Suvendu Adhikari, said 58 workers were still trapped; five had been brought out earlier, and one of them died. Most workers come from West Bengal and nearby Jharkhand. Many Indians move from poorer states for dangerous, poorly regulated jobs. Families waited all night. Some protested about delays and little information, and police used batons to break up the crowd.",
+      "why_it_matters": "Coal still powers much of India. Mine safety, and how poor migrant workers are protected, is a life-and-death human rights issue.",
+      "camps": "Families and worker groups say rescue was too slow and safety too weak, especially in privately run mines. Officials say toxic gas makes it too dangerous to rush. Critics also question police using force on grieving relatives.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo",
+      "published": "2026-12-14",
       "image": "images/wd-soc-2.jpg",
-      "image_alt": "A newborn baby with tubes and bandages lies in a hospital incubator in Gaza",
-      "image_credit": "Image: video still (via The Guardian)",
+      "image_alt": "Distressed women near Asansol, West Bengal, after the coal mine explosion",
+      "image_credit": "Photo: AFP via Getty Images (via BBC News)",
       "terms": [
         {
-          "term": "C-section",
-          "explain": "Surgery to deliver a baby through a cut in the mother's belly.",
-          "aliases": [
-            "caesarean"
-          ]
-        },
-        {
-          "term": "shrapnel",
-          "explain": "Sharp metal pieces thrown out by a bomb or shell.",
+          "term": "methane",
+          "explain": "A gas found in coal mines that can explode.",
           "aliases": []
         },
         {
-          "term": "ventilator",
-          "explain": "A machine that helps a patient breathe.",
+          "term": "shift",
+          "explain": "A set period of work; mines run several shifts a day.",
           "aliases": []
         },
         {
-          "term": "intensive care",
-          "explain": "A hospital unit for very sick patients who need constant care.",
-          "aliases": [
-            "NICU"
-          ]
+          "term": "ventilation",
+          "explain": "Moving fresh air into a space and bad air out.",
+          "aliases": []
         },
         {
-          "term": "civil defence",
-          "explain": "Emergency rescue workers who help after attacks or disasters.",
+          "term": "migrant worker",
+          "explain": "Someone who moves to another region to find work.",
+          "aliases": []
+        },
+        {
+          "term": "state-owned",
+          "explain": "Owned by the government.",
           "aliases": []
         }
       ]
@@ -826,47 +859,43 @@
       "id": "wd-soc-3",
       "section": "world",
       "category": "society",
-      "headline": "An Indian nun who accused a bishop of rape found support in five sister nuns — and started a clothing brand called 'Stand By Me'",
-      "dek": "The bishop was cleared in 2022 and denies the claims; Sister Ranit is appealing and expects a court date in spring.",
-      "caveman": "In 2018 Sister Ranit, a Catholic nun in Kerala in southern India, told police the bishop who led her small religious order had raped her about a dozen times over two years in the convent. She said she first told church elders, but 'nothing happened'. The news spread across India. Her order called the bishop, Franco Mulakkal, 'innocent'. In 2022 a district court acquitted him (found him not guilty). He has denied the accusations and did not answer NPR's questions. Sister Ranit is appealing. She told NPR that after she came forward she felt shunned and 'something dirty, something shameful'. Five nuns disobeyed their superiors to stay with her, pray with her and protect her from reporters; some paid a price for it. Today, at 51, she runs a clothing label, Stand By Me, sewing nighties and church dresses with embroidered flowers. It has to break even so she can support herself and two nuns who have lived with her for almost eight years.",
-      "why_it_matters": "Survivors of sexual violence inside powerful institutions often face disbelief and isolation. Her story shows how solidarity — people standing by a survivor — can help them rebuild a life.",
-      "camps": "Supporters see her as a brave survivor who challenged one of the most powerful institutions in Kerala. The court's verdict and the bishop's denial stand unless an appeal changes them, and his supporters say he has been treated unfairly. Women's rights groups say the case shows why churches need independent ways to handle abuse complaints.",
-      "source_name": "NPR",
-      "source_url": "https://www.npr.org/2026/12/13/g-s1-158884/nun-rape-faith-india-clothing",
-      "published": "2026-12-13",
+      "headline": "Nigeria was the world's second-deadliest conflict country in 2026 after Ukraine, a monitor says",
+      "dek": "More than 15,400 people were killed in a year, about one every 34 minutes, says Acled. Nearly half of Nigerians live near violence.",
+      "caveman": "Acled is a group that tracks conflicts around the world. It says more than 15,400 people were killed in conflict-related violence in Nigeria from 1 December 2025 to 30 November 2026, about 42 a day, making it the second-deadliest country after Ukraine. More than 100 million Nigerians, about 45% of people, live within 5km of places where violence happened. Nigeria faces jihadist groups in the north-east, armed gangs in the north-west, kidnappings for ransom, and clashes between farmers and herders in the middle of the country. In December, gunmen attacked villages in Plateau state for three days, killing 72 people. Acled has recorded more than 30 attacks on candidates and campaign events before the January 2027 presidential election, in which President Bola Tinubu wants a second term. In February the US sent troops to help with counter-terrorism. A presidential adviser said the count includes 'terrorists' and that Nigeria's big population makes personal risk lower than elsewhere.",
+      "why_it_matters": "Behind the numbers are families losing homes and children missing school. Violence before an election can also stop people from voting safely.",
+      "camps": "Researchers and many Nigerians say the government is not doing enough to protect people. The government says it is fighting terrorism and the numbers are misleading. Some experts say land, resources and community tensions, not only militants, drive the violence, so military force alone will not fix it.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o",
+      "published": "2026-12-14",
       "image": "images/wd-soc-3.jpg",
-      "image_alt": "Sister Ranit, in a nun's habit, stands in a room at St. Francis Mission Home in Kerala as two other nuns do chores",
-      "image_credit": "Photo: Elke Scholiers for NPR",
+      "image_alt": "A Nigerian soldier with a rifle stands guard in the village of Katarko",
+      "image_credit": "Photo: AFP via Getty Images (via BBC News)",
       "terms": [
         {
-          "term": "nun",
-          "explain": "A woman who has taken religious vows and lives in a religious community.",
-          "aliases": [
-            "sister"
-          ]
-        },
-        {
-          "term": "convent",
-          "explain": "A home where nuns live together.",
+          "term": "Acled",
+          "explain": "Armed Conflict Location and Event Data: a group that counts and maps violence worldwide.",
           "aliases": []
         },
         {
-          "term": "acquit",
-          "explain": "To decide in court that someone is not guilty.",
+          "term": "jihadist",
+          "explain": "An armed group that uses violence in the name of a strict version of Islam.",
+          "aliases": []
+        },
+        {
+          "term": "ransom",
+          "explain": "Money demanded to free a kidnapped person.",
+          "aliases": []
+        },
+        {
+          "term": "counter-terrorism",
+          "explain": "Actions to stop terrorist groups.",
           "aliases": [
-            "acquitted"
+            "counterterrorism"
           ]
         },
         {
-          "term": "appeal",
-          "explain": "To ask a higher court to change a decision.",
-          "aliases": [
-            "appealing"
-          ]
-        },
-        {
-          "term": "solidarity",
-          "explain": "Standing together to support someone or a cause.",
+          "term": "herder",
+          "explain": "A person who looks after and moves animals like cattle.",
           "aliases": []
         }
       ]
@@ -875,45 +904,47 @@
       "id": "wd-soc-4",
       "section": "world",
       "category": "society",
-      "headline": "A teenage gunman with neo-Nazi symbols kills one person at a Milwaukee mosque before an armed worshipper stops him",
-      "dek": "Police called it a 'targeted attack on the Muslim community'; cities including New York and Los Angeles added patrols at mosques.",
-      "caveman": "A mosque is a Muslim place of worship. On Friday afternoon, during a prayer service at the Islamic Dawah Center in Milwaukee, Wisconsin, a 19-year-old man in body armour marked with a swastika (a Nazi symbol) got out of a car and opened fire. He killed one man, identified by US media as David Alston, a 21-year-old volunteer security guard, and wounded another person. An armed person at the scene shot the gunman, who later died in hospital. The police chief called that person 'heroic' and said he prevented more deaths. Officials named the suspect as Kaiden Fitterer, from Edgerton, Wisconsin. He livestreamed the attack on Telegram and posted extremist writing referring to neo-Nazi ideas and hatred of Muslims, officials said. The Muslim advocacy group CAIR called the shooting 'tragically predictable'. New York's mayor, Zohran Mamdani, the city's first Muslim mayor, said police had increased patrols near mosques: 'Everyone deserves to worship freely and without fear.'",
-      "why_it_matters": "Hate crimes against religious minorities are rising in many countries. Livestreams of attacks can spread hate and inspire copycats.",
-      "camps": "Muslim groups and many leaders want stronger action against online extremism and more protection for places of worship. Gun-rights supporters point out that an armed worshipper stopped the attacker; gun-control supporters say a 19-year-old should not have been able to get several guns and body armour.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro",
-      "published": "2026-12-12",
+      "headline": "Gisèle Pelicot meets Joanne Young: two women drugged and abused by their husbands speak for the first time",
+      "dek": "Young, 49, says Pelicot's choice to give up her anonymity gave her the courage to do the same.",
+      "caveman": "Gisèle Pelicot is a French woman whose ex-husband, Dominique, drugged her and let other men rape her while she was unconscious for nearly ten years. In 2024 he was jailed for 20 years, and all 51 men on trial were found guilty. Pelicot chose to give up her anonymity and became a global campaigner on consent and drug-facilitated assault. Joanne Young, 49, from Swindon in England, learned in July 2024 that her husband Philip had drugged and abused her too. This year he pleaded guilty to 56 sexual offences over 13 years; he and five other men will be sentenced next week. BBC Newsnight brought the two women together in Paris. Young told Pelicot that watching her waive anonymity 'made it so much easier for me to be able to do the same.' Pelicot, 74, said she gave her 'a little push', but Young found the strength herself, and warned that drug-facilitated assault 'is available to everyone'. Last week the UK's National Crime Agency said hundreds of online networks share tips on drugging and assaulting women; 55 arrests have been made.",
+      "why_it_matters": "Drug-facilitated sexual abuse often happens inside marriages and homes, where victims are least likely to suspect it. Survivors speaking out helps others recognise it and seek help.",
+      "camps": "Women's rights groups say these cases prove the need for better consent laws, drug testing and support for survivors. Others stress that survivors should never feel pressure to go public; anonymity is a right, and both choices deserve respect.",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/society/2026/dec/14/gisele-pelicot-joanne-young-meet-first-time",
+      "published": "2026-12-14",
       "image": "images/wd-soc-4.jpg",
-      "image_alt": "Women in headscarves and police officers stand near police tape outside the Milwaukee mosque",
-      "image_credit": "Photo: Getty Images (via BBC News)",
+      "image_alt": "Joanne Young and Gisèle Pelicot stand side by side in Paris",
+      "image_credit": "Photo: BBC News (via The Guardian)",
       "terms": [
         {
-          "term": "mosque",
-          "explain": "A building where Muslims pray.",
-          "aliases": []
-        },
-        {
-          "term": "neo-Nazi",
-          "explain": "Modern followers of Nazi ideas of racial hatred.",
+          "term": "anonymity",
+          "explain": "Keeping your name hidden; in the UK, sexual-assault victims have a legal right to it.",
           "aliases": [
-            "swastika"
+            "waive anonymity"
           ]
         },
         {
-          "term": "hate crime",
-          "explain": "A crime driven by hatred of someone's religion, race or other identity.",
-          "aliases": []
-        },
-        {
-          "term": "livestream",
-          "explain": "Broadcasting video live on the internet.",
+          "term": "drug-facilitated sexual assault",
+          "explain": "Sexual abuse of someone after secretly drugging them.",
           "aliases": [
-            "livestreamed"
+            "chemical submission"
           ]
         },
         {
-          "term": "CAIR",
-          "explain": "Council on American–Islamic Relations, a US Muslim advocacy group.",
+          "term": "consent",
+          "explain": "Freely saying yes; without it, sex is assault.",
+          "aliases": []
+        },
+        {
+          "term": "plead guilty",
+          "explain": "To admit in court that you committed a crime.",
+          "aliases": [
+            "pleaded guilty"
+          ]
+        },
+        {
+          "term": "survivor",
+          "explain": "A person who has lived through abuse or a disaster.",
           "aliases": []
         }
       ]
