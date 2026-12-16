@@ -1,57 +1,54 @@
 {
   "paper_name": "Field Notes",
-  "fetched_at": "2026-12-15T08:00:00+08:00",
-  "notes": "Tuesday 15 Dec 2026 world issue (Taipei ~08:00). Window: Sun 13 – Mon 14 Dec (US/Europe), plus BBC tech early Tue. Economy: Nasdaq-100 nears 'death cross' after the crash; Fed's Musalem sees 'a few more' rate hikes; Oracle cloud +80% but debt near $135bn; Warren Buffett's will. Tech (US): Nvidia scandal opens door for rival chip makers; OpenAI Skydive voice computer control; Meta apps outage; Texas data centres could triple grid demand. Politics: Putin tells Trump's Miami G20 the war is 'not an invasion'; Israel's new government orders 7 October inquiry; Trump threatens 'offensive' on Iran and veto of war limits; Zambia's Hichilema accused of autocracy. Literature (US): Lit Hub's 50 biggest literary stories of 2026; Book Marks' best-reviewed fiction; publishers give Anthropic settlement share to authors; Merriam-Webster word of the year 'agency'. Society: Gansu earthquake; India coal mine blast; Nigeria second-deadliest conflict country; Gisèle Pelicot meets Joanne Young.",
+  "fetched_at": "2026-12-16T08:00:00+08:00",
+  "notes": "Wednesday 16 Dec 2026 world issue (Taipei ~08:00). Window: Tue 15 Dec (US/Europe/Africa). Economy: Dow falls ~800 points and turns negative for 2026 as Nvidia hits year low and core PPI runs hot; NY Fed's Williams sees more hikes, calls AI an inflation driver; US petrol lowest since the Iran war began; UK real pay growth hits zero before Thursday's BoE decision. Tech (US): OpenAI lobbies for mandatory AI rules and a federal agency; Anthropic's Jack Clark says the 'singularity' began; Trump's cyber chief pick owns Anthropic stock; Apple ships first Houston-assembled Mac minis. Politics: G20 declaration omits Ukraine after Lavrov photos; biggest Russia-Ukraine prisoner swap; Venezuela pardons ~1,000; AfD 'remigration' office in Saxony-Anhalt. Literature (US): Skyhorse sues Musk's AI firm over Grok; Book Marks best-reviewed nonfiction (Pelicot #1); US book sales +15.7% in October; agents on children's/YA trends. Society: South Africa consent ruling; Ghana anti-LGBT bill; DRC sexual violence surge; Haiti gang operation kills ~300.",
   "stories": [
     {
       "id": "wd-fin-1",
       "section": "world",
       "category": "economy",
-      "headline": "After the crash: the Nasdaq-100 is close to a 'death cross', a chart sign many traders fear",
-      "dek": "Big US tech stocks kept falling on Monday. A short-term price average is now almost below a long-term one.",
-      "caveman": "Last week stocks crashed around the world in a 'Black Friday' sell-off. On Monday 14 December the selling went on in US tech. The Nasdaq-100 is a list of 100 big companies, mostly tech. Traders watch two 'moving averages': the average price over the last 50 days, and over the last 200 days. When the 50-day line drops below the 200-day line, people call it a 'death cross'. On Monday the 50-day average was 28,213 and the 200-day average was 28,204, a gap of only about 0.03%, CNBC reported using FactSet data. The index itself was around 26,171 in the afternoon, well below both lines, after falling from its October highs. Apple, Microsoft, Nvidia, Intel and Qualcomm all fell 1% to 3% that day. The opposite sign, when the short line climbs above the long line, is called a 'golden cross'.",
-      "why_it_matters": "Many people's retirement savings hold these big tech companies. Chart signs like this can make nervous investors sell more, which can push prices down further.",
-      "camps": "Some traders see a death cross as a warning that the mood is turning bad and falls could continue. Others point out it is a 'lagging' sign: it only uses past prices, so it tells you what already happened, not what will happen next. Some investors are moving to 'defensive' or less AI-linked companies.",
+      "headline": "Dow drops nearly 800 points and is now down for 2026, as Nvidia hits a new low and a price report worries traders",
+      "dek": "Big US stock indexes fell again on Tuesday. A hotter-than-expected inflation number made people fear more rate rises.",
+      "caveman": "The Dow Jones is a list of 30 big US companies; when it falls, it shows a bad day for big business shares. On Tuesday 15 December it lost 786 points (1.62%) to end at 47,713.51. The S&P 500 (500 big companies) fell 1.3% and the tech-heavy Nasdaq fell 0.87%. After these falls, the Dow and the Nasdaq are both lower than at the start of 2026; the S&P 500 is only up 0.7% for the year. Nvidia, the AI chip giant, dropped more than 3% to a new low for the year, and is now down more than 36% in 2026. One bright spot: Oracle jumped almost 10% after good results. The other worry was the 'producer price index' (PPI), which measures prices that businesses get for their goods. It fell 0.1% in November, as expected, but 'core' PPI (without food and energy) rose 0.4%, double what experts guessed. That made traders fear the Federal Reserve will keep raising interest rates in 2027.",
+      "why_it_matters": "Many people's pensions and savings are in these stocks. Falling prices plus rising interest rates can mean slower growth, fewer jobs and more expensive loans.",
+      "camps": "Some strategists call this a 'healthy' cool-down after a big AI boom. Others say doubt about real demand for AI is growing, and tech, already in a 'bear market' (down more than 20%), may keep falling into next year. Some worry the Fed could go too far and slow the economy badly.",
       "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/14/dont-look-now-nasdaq-100-nears-death-cross-technical-pattern.html",
-      "published": "2026-12-14",
+      "source_url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html",
+      "published": "2026-12-15",
       "image": "images/wd-fin-1.jpg",
-      "image_alt": "People walk past the Nasdaq MarketSite sign in New York",
+      "image_alt": "A trader works on the floor of the New York Stock Exchange",
       "image_credit": "Photo: Getty Images (via CNBC)",
       "terms": [
         {
-          "term": "Nasdaq-100",
-          "explain": "A stock index of 100 large companies listed on the Nasdaq exchange, mostly tech.",
+          "term": "Dow Jones",
+          "explain": "A stock index of 30 large US companies.",
           "aliases": [
-            "Nasdaq"
+            "Dow",
+            "Dow Jones Industrial Average"
           ]
         },
         {
-          "term": "moving average",
-          "explain": "The average price over a set number of past days, updated every day.",
-          "aliases": [
-            "50-day average",
-            "200-day average"
-          ]
-        },
-        {
-          "term": "death cross",
-          "explain": "When a short-term moving average falls below a long-term one; seen as a bad sign.",
-          "aliases": [
-            "golden cross"
-          ]
-        },
-        {
-          "term": "index",
-          "explain": "A number that tracks the prices of a group of stocks.",
+          "term": "S&P 500",
+          "explain": "A stock index of 500 large US companies; often used to measure the whole market.",
           "aliases": []
         },
         {
-          "term": "lagging indicator",
-          "explain": "A sign that is based on the past, so it confirms trends late.",
+          "term": "producer price index",
+          "explain": "A measure of the prices businesses receive for goods and services; an early sign of inflation.",
           "aliases": [
-            "lagging"
+            "PPI",
+            "core PPI"
           ]
+        },
+        {
+          "term": "bear market",
+          "explain": "When prices fall 20% or more from a recent high.",
+          "aliases": []
+        },
+        {
+          "term": "year to date",
+          "explain": "From 1 January until now.",
+          "aliases": []
         }
       ]
     },
@@ -59,50 +56,48 @@
       "id": "wd-fin-2",
       "section": "world",
       "category": "economy",
-      "headline": "US Fed official Musalem: 'a few more' interest rate rises are coming to fight inflation",
-      "dek": "Less than a week after the Fed raised rates again, the St. Louis Fed boss says the job is not finished.",
-      "caveman": "The Federal Reserve (the Fed) is America's central bank. It raises interest rates, the price of borrowing money, to slow down rising prices (inflation). Last week it raised its key rate by a quarter point, its second rise since September. On Monday Alberto Musalem, president of the St. Louis Fed, told CNBC's 'Squawk Box': 'I see a few more rate increases', and said more work was needed 'through the spring'. He does not vote on rates this year but joins the meetings and the forecasts. Prices in November were up 3.7% from a year before (2.9% without food and energy). The Fed's goal is 2%, and it has missed that goal for more than five and a half years. Fed officials expect inflation will not get back to 2% until 2029 and pointed to at least two more rises in 2027. Musalem said core inflation is 'just simply too high'. President Donald Trump has attacked the Fed, posting that it is 'KILLING THE MARKET.'",
-      "why_it_matters": "Higher US rates make loans, mortgages and credit cards more expensive, and they pull money toward the US dollar, which affects currencies like the Taiwan dollar too.",
-      "camps": "Fed 'hawks' like Musalem say beating inflation fast is the best thing for growth. Critics, including President Trump, say rate rises are hurting stocks and the economy. Some economists worry that raising rates while markets are falling could push the US toward a slowdown.",
+      "headline": "New York Fed boss Williams: more US rate rises likely next year, and AI is now pushing prices up",
+      "dek": "A top Fed official says 'inflation is much too high' and talks about a 'two-track economy'.",
+      "caveman": "The Federal Reserve (the Fed) is America's central bank. It raises interest rates, the cost of borrowing, to slow down rising prices (inflation). Less than a week ago it raised its main rate by a quarter point, to between 4% and 4.25%, and signalled at least two more rises in 2027. On Tuesday John Williams, head of the New York Fed and one of the most important Fed voices, said 'some further tightening' will likely be needed next year. 'Simply put, inflation is much too high,' he said. He expects the effects of tariffs (taxes on imports) and energy prices to fade, but said the AI boom has become 'a persistent driver of inflation'. He described a 'two-track economy': huge spending on AI on one side, and weaker house building and other building on the other. He still hopes unemployment can fall to about 3.75% and inflation can get back to the 2% target by 2029.",
+      "why_it_matters": "Higher rates mean more expensive mortgages, car loans and credit cards. When the US raises rates, money flows to the dollar, which can weaken currencies like the Taiwan dollar.",
+      "camps": "Supporters of rate rises say inflation hurts poorer families most, so the Fed must act. Critics say more rises could crush house building and small firms that are not part of the AI boom. Some economists also say rates cannot fix AI-driven costs like electricity and chips.",
       "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
-      "published": "2026-12-14",
+      "source_url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+      "published": "2026-12-15",
       "image": "images/wd-fin-2.jpg",
-      "image_alt": "St. Louis Fed President Alberto Musalem speaks on CNBC's Squawk Box",
-      "image_credit": "Image: CNBC",
+      "image_alt": "John Williams, president of the New York Fed, speaks at an event",
+      "image_credit": "Photo: Getty Images (via CNBC)",
       "terms": [
         {
           "term": "Federal Reserve",
-          "explain": "The central bank of the United States.",
+          "explain": "The central bank of the United States; it sets key interest rates.",
           "aliases": [
-            "Fed"
+            "Fed",
+            "FOMC"
           ]
         },
         {
-          "term": "interest rate",
-          "explain": "The price of borrowing money, shown as a percent per year.",
+          "term": "tightening",
+          "explain": "Making money harder to borrow, usually by raising interest rates.",
           "aliases": [
-            "rate increases",
-            "rate hikes"
+            "monetary tightening"
           ]
         },
         {
           "term": "inflation",
-          "explain": "When prices in general go up over time.",
+          "explain": "When prices in general keep going up.",
+          "aliases": []
+        },
+        {
+          "term": "tariff",
+          "explain": "A tax on goods brought in from other countries.",
           "aliases": [
-            "core inflation"
+            "tariffs"
           ]
         },
         {
-          "term": "hawk",
-          "explain": "An official who wants higher rates to fight inflation.",
-          "aliases": [
-            "hawkish"
-          ]
-        },
-        {
-          "term": "quarter point",
-          "explain": "0.25 percentage points; a common size for a rate change.",
+          "term": "dual mandate",
+          "explain": "The Fed's two goals: stable prices and maximum employment.",
           "aliases": []
         }
       ]
@@ -111,47 +106,45 @@
       "id": "wd-fin-3",
       "section": "world",
       "category": "economy",
-      "headline": "Oracle beats forecasts as cloud sales jump 80%, but its AI build-out has piled up big debts",
-      "dek": "The software giant rents AI computing power to firms like OpenAI and Meta. Its stock rose after hours.",
-      "caveman": "Oracle is a big US software company that now also rents out huge computers for AI. On Monday it said sales in the quarter rose 38% from a year earlier, beating what analysts expected. Cloud sales jumped 80% to $14.3 billion, and cloud 'infrastructure' (renting computer power) rose 146%. Oracle buys costly chips from Nvidia and rents the power to AI companies like OpenAI. It said it has given Meta more than 100,000 GPUs (AI chips), and it will also offer Google's TPU chips. But building all this costs a lot: debt is now close to $135 billion, and the company had negative free cash flow of $24.4 billion in the quarter (it spent much more cash than it brought in). Its finance chief said it does not plan to raise new money, except to refinance debt, through fiscal 2030. Its 'RPO', money promised in contracts but not yet earned, fell about 4% to $638 billion, below forecasts.",
-      "why_it_matters": "Oracle is a test of the AI boom: if big spending turns into real sales, AI stocks may calm down; if not, worries about an AI bubble grow.",
-      "camps": "Bulls say strong cloud growth shows AI demand is real. Bears point to the huge debt, the cash burn and the drop in future contract value, and ask whether AI customers can keep paying. Rising interest rates make Oracle's borrowing more expensive.",
+      "headline": "US petrol prices fall to their lowest since the Iran war began, but are still high for December",
+      "dek": "Crude oil has dropped 25% since late October. Diesel, which moves food and goods, is still much more expensive than last year.",
+      "caveman": "In the US, a gallon of petrol cost about $3.40 on average on Tuesday, according to the drivers' group AAA. That is the lowest since 6 March, the week after the US and Israel started a war with Iran. US crude oil has fallen about 25% since late October, to around $76 a barrel. One reason, CNBC says: investors think the Democrats' win in the November midterm elections makes it harder for President Trump to restart the Iran war. The International Energy Agency and big banks now expect too much oil next year (a 'surplus'), because oil exports from the Persian Gulf have recovered. But prices are still the highest for mid-December since at least 2000, and about 50 cents more than a year ago. Diesel is about $5.22 a gallon, $1.60 more than last December, even though US refineries are running at more than 100% of their normal capacity.",
+      "why_it_matters": "Fuel prices feed into almost everything: food, delivery, flights. Cheaper oil can also lower inflation, which might take some pressure off central banks, including in Asia.",
+      "camps": "Optimists say an oil surplus will keep pushing prices down in 2027. Cautious analysts say wars in the Middle East and Ukraine can quickly change that. Climate campaigners point out that cheaper fuel can slow the move to cleaner energy.",
       "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-      "published": "2026-12-14",
+      "source_url": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html",
+      "published": "2026-12-15",
       "image": "images/wd-fin-3.jpg",
-      "image_alt": "Oracle CEO Clay Magouyrk speaks on stage at Oracle AI World in Las Vegas",
-      "image_credit": "Image: CNBC",
+      "image_alt": "An oil refinery in Pascagoula, Mississippi",
+      "image_credit": "Photo: CNBC",
       "terms": [
         {
-          "term": "cloud",
-          "explain": "Renting computer power and storage over the internet instead of owning machines.",
+          "term": "crude oil",
+          "explain": "Oil as it comes out of the ground, before it is made into petrol or diesel.",
           "aliases": [
-            "cloud infrastructure"
+            "crude"
           ]
         },
         {
-          "term": "free cash flow",
-          "explain": "Cash a company has left after paying for operations and investments; negative means it spent more than it made.",
+          "term": "barrel",
+          "explain": "A unit for oil, about 159 litres.",
           "aliases": []
         },
         {
-          "term": "GPU",
-          "explain": "A powerful chip used to train and run AI.",
-          "aliases": [
-            "GPUs"
-          ]
-        },
-        {
-          "term": "guidance",
-          "explain": "A company's own forecast for its coming results.",
+          "term": "refinery",
+          "explain": "A factory that turns crude oil into petrol, diesel and other fuels.",
           "aliases": []
         },
         {
-          "term": "remaining performance obligations",
-          "explain": "Money customers have agreed to pay in contracts but that is not yet counted as sales.",
+          "term": "surplus",
+          "explain": "When there is more of something than people need or buy.",
+          "aliases": []
+        },
+        {
+          "term": "midterm elections",
+          "explain": "US elections halfway through a president's term, for Congress.",
           "aliases": [
-            "RPO"
+            "midterms"
           ]
         }
       ]
@@ -160,46 +153,45 @@
       "id": "wd-fin-4",
       "section": "world",
       "category": "economy",
-      "headline": "Warren Buffett's will: millions for longtime staff, $3m for his assistant, and most of his fortune to charity",
-      "dek": "The famous investor, who died this month aged 96, left each of his three children $20m, less than 1% of his wealth.",
-      "caveman": "Warren Buffett was one of the world's most famous investors and the former boss of Berkshire Hathaway. He died earlier this month at 96, with a fortune estimated at $157 billion. His will was filed in a court in Nebraska. It gives at least $100,000 each to nearly two dozen workers at the company's head office, $3 million to his personal assistant, $2 million to his finance chief and $100,000 to his personal trainer. One neighbour also gets $100,000. His wife gets $100 million and each of his three children gets $20 million. The children must give his Berkshire shares, worth nearly $160 billion, to charity over eight years. Buffett promised 20 years ago to give away most of his money, and in 2010 he started the Giving Pledge with Bill Gates, asking billionaires to give at least half their wealth away. Forbes estimates he gave more than $72 billion while alive. In July he stopped giving to the Gates Foundation.",
-      "why_it_matters": "Buffett's plan is one of the biggest gifts to charity ever, and his choice to leave his children a small share of his wealth adds to the debate about inherited fortunes.",
-      "camps": "Admirers praise his generosity and his care for ordinary staff. Critics of 'philanthrocapitalism' say that leaving so much power over public causes to a few rich families is not a replacement for fair taxes. Others note $20m per child is still a fortune.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo",
-      "published": "2026-12-14",
+      "headline": "UK pay growth stops beating prices for the first time in over three years; unemployment rises to 4.7%",
+      "dek": "Two days before a Bank of England rate decision, new data show UK workers' real pay has stalled.",
+      "caveman": "The UK's Office for National Statistics (ONS) said average pay, including bonuses, grew 3.3% in the three months to October, down from 3.6%. Once rising prices are taken into account, 'real' pay growth was zero: workers on average are not getting richer. Unemployment rose to 4.7% from 4.6%, and the number of people claiming work-related benefits rose to 1.67 million in November. Job vacancies fell to 704,000. Prices have been pushed up by the Iran war's effect on energy. Even so, the Bank of England is expected to raise interest rates on Thursday 17 December, for the second month in a row; markets see an 80% chance of a rise from 4% to 4.25%. Prime Minister Andy Burnham is due to set out a ten-year plan on the cost of living the same day.",
+      "why_it_matters": "This is a clear example of the 'squeeze' many countries face: prices high, wages flat, jobs weaker. It is part of a big week of central bank decisions, including Taiwan, the eurozone and Japan.",
+      "camps": "Economists who back a rate rise say inflation must not get 'stuck' high. Others, like the Work Foundation, warn that inflation has 'wiped out a year of pay rises' and higher rates will hurt already stretched households and push up unemployment. Unions want stronger wage support.",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/business/2026/dec/15/uk-wage-growth-unemployment-interest-rates",
+      "published": "2026-12-15",
       "image": "images/wd-fin-4.jpg",
-      "image_alt": "Warren Buffett speaks on stage at a Fortune summit in Washington, DC, in 2015",
-      "image_credit": "Photo: Getty Images (via BBC News)",
+      "image_alt": "People walk with umbrellas in the rain",
+      "image_credit": "Photograph: Hollie Adams/Reuters (via The Guardian)",
       "terms": [
         {
-          "term": "will",
-          "explain": "A legal paper saying who gets your money and things after you die.",
-          "aliases": []
-        },
-        {
-          "term": "Berkshire Hathaway",
-          "explain": "The giant US company Buffett ran, which owns many businesses and stocks.",
+          "term": "real wages",
+          "explain": "Pay after taking rising prices into account.",
           "aliases": [
-            "Berkshire"
+            "real pay"
           ]
         },
         {
-          "term": "Giving Pledge",
-          "explain": "A promise by billionaires to give at least half their wealth to charity.",
+          "term": "ONS",
+          "explain": "The Office for National Statistics, the UK's official statistics body.",
           "aliases": []
         },
         {
-          "term": "philanthropy",
-          "explain": "Giving money or time to help others and public causes.",
+          "term": "Bank of England",
+          "explain": "The UK's central bank; it sets the main interest rate.",
           "aliases": [
-            "philanthropist",
-            "charity"
+            "BoE"
           ]
         },
         {
-          "term": "inherit",
-          "explain": "To receive money or property from someone after they die.",
+          "term": "unemployment rate",
+          "explain": "The share of people who want work but do not have a job.",
+          "aliases": []
+        },
+        {
+          "term": "cost of living",
+          "explain": "How much money people need for basics like food, energy and rent.",
           "aliases": []
         }
       ]
@@ -208,47 +200,46 @@
       "id": "wd-tech-1",
       "section": "world",
       "category": "tech",
-      "headline": "Nvidia's scandal could open the door for rival AI chip makers, experts tell the BBC",
-      "dek": "Nvidia controls more than 76% of the AI chip market, but its boss Jensen Huang is under pressure in Washington.",
-      "caveman": "Nvidia makes the chips (GPUs) that train most AI systems; one analyst says it has more than 76% of the AI chip market. In early November its boss Jensen Huang admitted to extramarital affairs, including one with a suspected Chinese spy. He and other executives have faced long hearings in Washington, and several federal agencies are investigating the company's business. Analyst Hugo Antoine says the longer the scandal goes on, the less time leaders have to fight rivals. Rivals see a chance. AI work has two parts: 'training' (teaching a model) and 'inference' (using it). Spending on inference is now bigger than on training, Gartner says, and it may suit cheaper, less power-hungry chips. One Nvidia server rack uses over 120kW, like 40 kettles at once. Start-ups like SambaNova and Positron say their chips use less power or cheaper memory; JP Morgan uses SambaNova chips and Oracle Cloud uses Positron's. Google, Amazon, OpenAI and Anthropic are also making their own chips.",
-      "why_it_matters": "Taiwan makes most of Nvidia's chips, so who wins the AI chip race matters a lot for Taiwan's economy. More competition could also mean cheaper, greener AI.",
-      "camps": "Some experts think Nvidia's lead is so big that the scandal will not change much. Others say customers want a second supplier anyway, and Europe wants less reliance on US tech. The federal investigations are still going on, and the BBC report does not describe any findings yet.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o",
+      "headline": "OpenAI's Altman and Brockman lobby Washington for mandatory AI safety rules and a new federal AI agency",
+      "dek": "After Democrats won Congress, AI firms are rushing to shape new rules. Trump says US 'guardrails' depend on what China does.",
+      "caveman": "OpenAI makes ChatGPT. On Tuesday its CEO Sam Altman and president Greg Brockman met members of Congress and the Trump administration in Washington. An OpenAI spokesperson said they pushed for mandatory safety standards and floated the idea of a new federal agency just for AI. Since Democrats swept the midterm elections in November, the era of AI companies mostly 'policing themselves', favoured by the Trump administration, looks over, CNBC says. Anthropic and Microsoft are also sharing their own ideas. At the G20 summit in Miami, President Trump said he and Chinese leader Xi Jinping would discuss 'mutual guardrails' or 'no guardrails' on AI: 'If they're going to do guardrails, we're going to do guardrails, but if they're not ... we can't.' Democratic senator Mark Warner said he would ask Altman what an AI agency would look like, but added: 'I don't think it's going to happen.' OpenAI said it will keep working with states if Washington does not act.",
+      "why_it_matters": "Rules written now will decide who checks powerful AI systems, and how safe the chatbots and tools that millions of people use every day will be.",
+      "camps": "Safety campaigners welcome mandatory standards but warn big companies may try to write rules that suit themselves and block smaller rivals. Supporters of light rules say heavy regulation could let China win the AI race. Some Democrats doubt a new agency can pass, and prefer existing agencies and state laws.",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
       "published": "2026-12-15",
       "image": "images/wd-tech-1.jpg",
-      "image_alt": "Nvidia CEO Jensen Huang raises his hand to be sworn in before a Senate hearing on 3 December 2026",
-      "image_credit": "Photo: Getty Images (via BBC News)",
+      "image_alt": "Sam Altman and Greg Brockman arrive at a federal court in Oakland, California",
+      "image_credit": "Photo: Getty Images (via CNBC)",
       "terms": [
         {
-          "term": "GPU",
-          "explain": "A powerful chip used to train and run AI.",
+          "term": "regulation",
+          "explain": "Rules made by government that companies must follow.",
           "aliases": [
-            "GPUs"
+            "regulate"
           ]
         },
         {
-          "term": "inference",
-          "explain": "Using a trained AI model to answer questions or do tasks.",
+          "term": "federal agency",
+          "explain": "A national government body in the US, such as the FDA.",
           "aliases": []
         },
         {
-          "term": "training",
-          "explain": "Teaching an AI model by feeding it huge amounts of data.",
+          "term": "guardrails",
+          "explain": "Limits or safety rules to stop a technology from causing harm.",
           "aliases": []
         },
         {
-          "term": "market share",
-          "explain": "The part of all sales in a market that one company has.",
-          "aliases": []
-        },
-        {
-          "term": "data centre",
-          "explain": "A building full of computers that run online services and AI.",
+          "term": "lobby",
+          "explain": "To try to influence lawmakers and officials.",
           "aliases": [
-            "datacentre",
-            "data center"
+            "lobbying"
           ]
+        },
+        {
+          "term": "G20",
+          "explain": "A group of 19 countries plus the EU and African Union with the world's biggest economies.",
+          "aliases": []
         }
       ]
     },
@@ -256,46 +247,48 @@
       "id": "wd-tech-2",
       "section": "world",
       "category": "tech",
-      "headline": "OpenAI launches 'Skydive', AI you can talk to that clicks and types on your computer for you",
-      "dek": "It can see your screen and work across apps. OpenAI also pitches it as a tool for people with disabilities.",
-      "caveman": "On Monday OpenAI, the company behind ChatGPT, launched Skydive. You speak to your computer and the AI can see your screen, click, type and move between apps. OpenAI says it is more than 10 times faster than its older 'computer use' tools, and you can correct it while it works. In a live demo it drew on the screen, played the game '2048', wrote an email and made a graphic. OpenAI showed two disability advocates with muscular dystrophy, Danny Kurtzman and Steve Way, using it to edit a video. Way said that if he had had it when his body started to decline, he would have avoided a lot of 'mental anguish'. Skydive starts in the ChatGPT desktop app on Apple computers, for Business Premium users and for Pro users outside Europe's economic area, the UK and Switzerland. OpenAI is racing rival Anthropic, which had a record stock market debut last month, and expects its own IPO in 2027.",
-      "why_it_matters": "AI 'agents' that use your computer could save time and help disabled people, but they also get deep access to your files, emails and accounts.",
-      "camps": "Supporters say talking to computers will make them easier for everyone, especially people who cannot use a mouse or keyboard. Critics worry about privacy, mistakes and security when an AI controls a computer, and note the launch comes as the public grows more worried about AI safety.",
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html",
-      "published": "2026-12-14",
+      "headline": "Anthropic co-founder Jack Clark says the 'singularity' began this summer; other experts call it hype",
+      "dek": "He points to AI-made maths breakthroughs. Critics say AI is still far from beating humans at everything.",
+      "caveman": "The 'singularity' is an idea from science fiction and tech circles: a moment when technology becomes smarter than humans and moves too fast for us to follow. Jack Clark, a British co-founder of the US AI company Anthropic (maker of Claude), told a conference in London that the company is 'preparing for the singularity, which we basically think started this summer'. As proof he pointed to recent AI-assisted maths discoveries. Last month a mathematician said he used Claude to solve the Riemann hypothesis, a problem unsolved for 170 years, which also raised worries about encryption, the maths that protects online banking. 'The science of mathematics is now running far ahead of humans' ability to understand the advances,' Clark said. OpenAI's Sam Altman has also said the singularity is close. But Professor Gina Neff called the term 'science fiction', and Dr Stephanie Hare said AI does not yet beat 'all humans in all tasks'. AI that can improve itself without humans, called 'recursive self-improvement', has not happened yet.",
+      "why_it_matters": "When AI company bosses make huge claims, they shape what governments, investors and the public believe and fear about AI.",
+      "camps": "Clark and some researchers say the speed of AI science is real and the world must prepare now. Sceptics say such talk is partly marketing to sell products and raise money, and that what we need is transparency, accountability and democratic control. Others note Anthropic itself supports tighter regulation.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo",
+      "published": "2026-12-15",
       "image": "images/wd-tech-2.jpg",
-      "image_alt": "OpenAI CEO Sam Altman on stage at the company's developer conference",
-      "image_credit": "Photo: Getty Images (via CNBC)",
+      "image_alt": "Jack Clark speaks on stage in front of a blue background",
+      "image_credit": "Photo: Getty Images (via BBC News)",
       "terms": [
         {
-          "term": "AI agent",
-          "explain": "An AI that does tasks for you, not just answers questions.",
+          "term": "singularity",
+          "explain": "An imagined moment when technology becomes smarter than humans and changes faster than we can follow.",
           "aliases": [
-            "agent"
+            "the singularity"
           ]
         },
         {
-          "term": "interface",
-          "explain": "The way a person controls a computer, such as a mouse, touch screen or voice.",
-          "aliases": []
-        },
-        {
-          "term": "accessibility",
-          "explain": "Making tools usable for people with disabilities.",
+          "term": "Anthropic",
+          "explain": "A US AI company that makes the chatbot Claude.",
           "aliases": [
-            "accessible"
+            "Claude"
           ]
         },
         {
-          "term": "IPO",
-          "explain": "Initial public offering: when a company first sells shares on the stock market.",
+          "term": "Riemann hypothesis",
+          "explain": "A famous unsolved maths problem about prime numbers.",
           "aliases": []
         },
         {
-          "term": "muscular dystrophy",
-          "explain": "A group of diseases that make muscles weaker over time.",
+          "term": "encryption",
+          "explain": "Using maths to scramble data so only the right people can read it.",
           "aliases": []
+        },
+        {
+          "term": "recursive self-improvement",
+          "explain": "When an AI can improve its own design without human help.",
+          "aliases": [
+            "RSI"
+          ]
         }
       ]
     },
@@ -303,40 +296,45 @@
       "id": "wd-tech-3",
       "section": "world",
       "category": "tech",
-      "headline": "Instagram, Facebook and WhatsApp go down for hours; Meta says it was a technical issue, 'not a cyber attack'",
-      "dek": "More than 180,000 problem reports for Instagram. Photos would not send and feeds would not load.",
-      "caveman": "On Monday 14 December, Meta's apps had problems for several hours. Downdetector, a website that collects user complaints, saw more than 180,000 reports of Instagram problems from about midnight US Eastern time, plus about 40,000 for Facebook, and reports for WhatsApp and Meta's AI agent, Muse. CNBC found that pictures would not send on WhatsApp, some Facebook feeds would not load, and some Instagram profiles showed the screen new users see. By about 6:40am Eastern time, reports had dropped to a few hundred. Meta first apologised and said it was working to fix things. Later spokesperson Andy Stone wrote on X that a technical issue in an internal system caused it, that it was not a cyber attack, and that it had been fixed.",
-      "why_it_matters": "Billions of people use these apps to talk to family, run small businesses and get news. When one company has so much control, one bug can cut off a huge part of the world.",
-      "camps": "Meta says it fixed the problem fast and apologised. Critics say outages like this show the risk of depending on a few giant platforms, and some push for more competition or backup ways to communicate.",
+      "headline": "Trump's pick for top cyber job owns Anthropic shares, after helping the Pentagon blacklist the company",
+      "dek": "Kirsten Davies disclosed the stock days after Anthropic's market debut. Her office decides exceptions to the Pentagon ban.",
+      "caveman": "Kirsten Davies is the Pentagon's chief information officer, and President Trump wants her to be National Cyber Director, the White House's top cybersecurity job. A financial form she signed on 25 November shows she owns between $1,001 and $15,000 of Anthropic stock, CNBC found. That was six days after Anthropic's big stock market debut. Earlier this year Davies played a central role in the Pentagon's fight with Anthropic. The company refused to let its AI be used for mass surveillance of Americans or fully autonomous weapons. In March the Defense Secretary labelled Anthropic a 'supply chain risk', partly on her office's advice, and she gave the military 180 days to remove its technology. Her office has 'sole authority' to grant exceptions to the ban. Anthropic sued; courts have partly sided with each side. A Senate committee approved her nomination 7-5 along party lines. The Pentagon says all officials follow ethics rules; Davies did not comment.",
+      "why_it_matters": "Officials who decide about a company should not profit from that company. This case tests ethics rules just as AI becomes central to national security.",
+      "camps": "Critics, mostly Democrats, say it is a clear possible conflict of interest and should be investigated before any confirmation vote. The Pentagon says claims of wrongdoing are 'false'. Some note the amount is small, but ethics experts say the timing and her power over Anthropic still matter.",
       "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
-      "published": "2026-12-14",
+      "source_url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
+      "published": "2026-12-15",
       "image": "images/wd-tech-3.jpg",
-      "image_alt": "Facebook, Messenger, Instagram and WhatsApp app icons on a phone screen",
+      "image_alt": "Kirsten Davies testifies at her Senate confirmation hearing",
       "image_credit": "Photo: Getty Images (via CNBC)",
       "terms": [
         {
-          "term": "outage",
-          "explain": "A time when a service stops working.",
-          "aliases": [
-            "down"
-          ]
-        },
-        {
-          "term": "Downdetector",
-          "explain": "A website that tracks user reports of online services not working.",
+          "term": "conflict of interest",
+          "explain": "When a person's private gain could affect their official decisions.",
           "aliases": []
         },
         {
-          "term": "cyber attack",
-          "explain": "When hackers break into or damage computer systems on purpose.",
+          "term": "Pentagon",
+          "explain": "The US Department of Defense, now also called the Department of War.",
           "aliases": [
-            "cyberattack"
+            "Department of War"
           ]
         },
         {
-          "term": "platform",
-          "explain": "A big online service many people use, like Instagram.",
+          "term": "supply chain risk",
+          "explain": "An official label saying a supplier could be a danger to security.",
+          "aliases": [
+            "blacklist"
+          ]
+        },
+        {
+          "term": "financial disclosure",
+          "explain": "A form officials fill out to show their money and investments.",
+          "aliases": []
+        },
+        {
+          "term": "confirmation",
+          "explain": "When the Senate votes to approve a person the president picks.",
           "aliases": []
         }
       ]
@@ -345,48 +343,46 @@
       "id": "wd-tech-4",
       "section": "world",
       "category": "tech",
-      "headline": "Texas audit: planned AI data centres could triple the state's electricity demand by 2032",
-      "dek": "Planned projects want 184 gigawatts, double Texas's record peak, but two-thirds have no customers yet.",
-      "caveman": "Data centres are giant buildings full of computers that run AI. A state audit by Texas's grid operator (ERCOT) and its utility regulator found that planned data centres expect peak demand of 184 gigawatts by 2032. That is double the Texas grid's record peak of 91 gigawatts last summer. If all were connected, the grid's power use could triple. But 67% of the projects do not yet have customers for their computing, and more than half have changed owners or expect to. Expert Joshua Rhodes of the University of Texas says many will not be built: 'We spent 100 years getting to 91 gigawatts. We're not going to triple that in five years or six years.' Still, he expects 'upward pressure on electricity prices'. The centres would cover about 150,000 acres, about three-quarters the size of Austin, and bring about 600,000 construction jobs but only 74,000 permanent jobs. About $214 billion in tax breaks is expected. Outgoing Republican governor Greg Abbott ordered the audit.",
-      "why_it_matters": "AI needs huge amounts of electricity. Where it comes from, and who pays, affects people's power bills, land and housing costs.",
-      "camps": "Supporters say data centres bring investment and jobs. Critics say they push up power prices, take land and get big tax breaks while creating few lasting jobs. Some analysts see a lot of speculation, with developers hoping to 'flip' projects.",
+      "headline": "Apple starts shipping the first US-assembled Mac minis from Houston",
+      "dek": "The tiny desktop is popular with AI companies that run 'agents' all day. Apple did not say how many will be made in the US.",
+      "caveman": "Apple has started shipping Mac mini computers put together at its factory in Houston, Texas, just 10 months after announcing the plan. They will reach US customers next week. The parts still come from around the world; only 'final assembly' happens in Houston. Apple did not say what share of Mac minis will be made there, or exactly how many jobs it will create. The Houston site already builds AI servers and has a free training centre for advanced manufacturing. The Mac mini has become popular for running AI agents (programs that do tasks by themselves) around the clock: OpenAI has bought tens of thousands of Mac minis and Mac Studios, and Anthropic rents them through Amazon. The move is part of Apple's promise to spend $600 billion in the US. Former CEO Tim Cook, now chairman, has worked hard on Apple's relationship with President Trump, who wants more manufacturing in the US.",
+      "why_it_matters": "It shows how political pressure and tariffs are pushing tech companies to make some products in America, instead of only in Asia, including places linked to Taiwan's tech supply chain.",
+      "camps": "Supporters say it brings skilled jobs back to the US. Sceptics say final assembly is a small part of a computer's value, and the move is partly to please the Trump administration and avoid tariffs. Some analysts wonder whether US-made products will cost more.",
       "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/14/texas-ai-articial-intelligence-data-center-electric-grid-demand.html",
-      "published": "2026-12-14",
+      "source_url": "https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html",
+      "published": "2026-12-15",
       "image": "images/wd-tech-4.jpg",
-      "image_alt": "Aerial view of the Stargate Oracle AI data centre campus in Abilene, Texas",
-      "image_credit": "Photo: Getty Images (via CNBC)",
+      "image_alt": "A hand holds Apple's small silver Mac mini computer",
+      "image_credit": "Photo: Apple (via CNBC)",
       "terms": [
         {
-          "term": "gigawatt",
-          "explain": "A unit of power: one billion watts, enough for hundreds of thousands of homes.",
+          "term": "final assembly",
+          "explain": "The last step of putting a product together from its parts.",
           "aliases": [
-            "GW"
+            "assembly"
           ]
         },
         {
-          "term": "grid",
-          "explain": "The network of power plants and lines that delivers electricity.",
+          "term": "AI agent",
+          "explain": "An AI program that can carry out tasks on a computer by itself.",
           "aliases": [
-            "electric grid"
+            "agents"
           ]
         },
         {
-          "term": "ERCOT",
-          "explain": "The organisation that runs most of Texas's power grid.",
+          "term": "tariff",
+          "explain": "A tax on goods brought in from other countries.",
           "aliases": []
         },
         {
-          "term": "audit",
-          "explain": "An official check of facts and numbers.",
+          "term": "supply chain",
+          "explain": "All the companies and steps involved in making and delivering a product.",
           "aliases": []
         },
         {
-          "term": "tax break",
-          "explain": "A cut in taxes given to encourage a business or activity.",
-          "aliases": [
-            "tax exemptions"
-          ]
+          "term": "Mac mini",
+          "explain": "A small desktop computer made by Apple.",
+          "aliases": []
         }
       ]
     },
@@ -394,43 +390,45 @@
       "id": "wd-pol-1",
       "section": "world",
       "category": "politics",
-      "headline": "At Trump's G20 in Miami, Putin tells world leaders the Ukraine war is 'not an invasion'",
-      "dek": "Speaking by video, Putin defended the war; UK PM Andy Burnham and others told him to stop. Zelensky was not invited.",
-      "caveman": "The G20 is a club of the world's biggest economies. This year President Donald Trump is hosting its summit at his own golf resort, Trump National Doral, in Miami. On Monday Russian President Vladimir Putin spoke by video link. He said: 'it's not an invasion of Russian troops', and argued Russia was protecting people's right to 'self-determination'. He also attacked Western sanctions and questioned the legitimacy of Ukraine's government, while saying Russia was 'ready to work towards settling' the conflict. Just before him, British Prime Minister Andy Burnham said only Putin could 'end the killing now' and condemned the 'illegal invasion'. EU Commission chief Ursula von der Leyen said: 'You can end it any day. Why not today?' Trump called the war 'ridiculous' and said he thinks a deal will come. Ukraine's President Zelensky wanted to come but was not invited. Russia has also confirmed Christmas and New Year ceasefires in Ukraine. Critics noted the Trump branding everywhere, including a 22ft gold Trump statue at the entrance.",
-      "why_it_matters": "The G20 is one of the few places where leaders of the US, China, Russia and Europe meet. What happens there affects war, trade and prices around the world.",
-      "camps": "Trump says talking to Putin is the way to peace and asked leaders to be 'respectful'. Many European leaders say letting Putin speak without Ukraine in the room rewards aggression. Critics also say hosting the summit at Trump's own resort mixes public office and private business.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo",
-      "published": "2026-12-14",
+      "headline": "Trump's G20 ends with a declaration that does not mention the Ukraine war, after friendly photos with Russia's Lavrov",
+      "dek": "The 3,000-word statement skips Russia's invasion. US officials were pictured joking with Russia's foreign minister at Mar-a-Lago.",
+      "caveman": "The G20 is a yearly meeting of leaders from the world's biggest economies. This year the US hosted it at President Trump's own golf resort near Miami. On Tuesday the White House published the final 'declaration', about 3,000 words long, and it did not mention Ukraine or Russia's invasion at all. The night before, at a dinner at Trump's Mar-a-Lago club, US Secretary of State Marco Rubio and Vice-President JD Vance were photographed chatting and laughing with Russian foreign minister Sergei Lavrov, who came because Vladimir Putin turned down the invitation. Russia's foreign ministry posted the photos, saying they showed Russia breaking out of isolation. US envoys Steve Witkoff and Jared Kushner would not say whether Russia's invasion was illegal. Germany's leader Friedrich Merz had confronted Lavrov directly about Russian deaths. Trump also asked some leaders to skip their speeches because others had 'spoken a little too long'. The UK takes over the G20 next and will host in Manchester.",
+      "why_it_matters": "Big summit statements show what the world's powers agree on. Leaving out Europe's largest war since 1945 is a strong signal about how the US now treats Russia.",
+      "camps": "Democrats, former diplomats and Ukrainians were angry, saying the US is failing to hold Russia responsible. The Trump team says talking to all sides is how to get a peace deal. Some European leaders publicly challenged Russia but signed on to a text that left it out, to keep the group together.",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches",
+      "published": "2026-12-15",
       "image": "images/wd-pol-1.jpg",
-      "image_alt": "Russian President Vladimir Putin addresses the G20 summit by video on 14 December 2026",
-      "image_credit": "Photo: Reuters (via BBC News)",
+      "image_alt": "Russia's Sergei Lavrov speaks with Marco Rubio and JD Vance at a dinner at Mar-a-Lago",
+      "image_credit": "Photograph: Maria Zakharova/Telegram/Reuters (via The Guardian)",
       "terms": [
         {
           "term": "G20",
-          "explain": "Group of Twenty: the world's 19 biggest economies plus the EU and African Union.",
+          "explain": "A group of 19 countries plus the EU and African Union with the world's biggest economies.",
+          "aliases": []
+        },
+        {
+          "term": "declaration",
+          "explain": "A shared written statement agreed by leaders at the end of a summit.",
           "aliases": [
-            "G20 summit"
+            "Doral Declaration"
           ]
         },
         {
-          "term": "invasion",
-          "explain": "When one country's army enters another country by force.",
+          "term": "foreign minister",
+          "explain": "The government minister in charge of relations with other countries.",
+          "aliases": [
+            "secretary of state"
+          ]
+        },
+        {
+          "term": "isolation",
+          "explain": "Being cut off by other countries, for example through sanctions and boycotts.",
           "aliases": []
         },
         {
-          "term": "sanctions",
-          "explain": "Penalties, like trade bans, that countries put on another country.",
-          "aliases": []
-        },
-        {
-          "term": "self-determination",
-          "explain": "The right of a people to choose their own government.",
-          "aliases": []
-        },
-        {
-          "term": "ceasefire",
-          "explain": "An agreement to stop fighting for a time.",
+          "term": "envoy",
+          "explain": "A person sent to represent a government in talks.",
           "aliases": []
         }
       ]
@@ -439,46 +437,47 @@
       "id": "wd-pol-2",
       "section": "world",
       "category": "politics",
-      "headline": "Israel's new government orders an independent inquiry into the 7 October 2023 attack; Netanyahu calls it a 'spectacle'",
-      "dek": "PM Gadi Eisenkot's cabinet approved a state commission, a key demand of bereaved families. Up to 70% of Israelis support one.",
-      "caveman": "On 7 October 2023, thousands of Hamas-led gunmen broke through the Gaza border fence and attacked Israeli towns, army bases and a music festival. It was the deadliest attack in Israel's history and started the war in Gaza. Many families of victims and hostages wanted an independent 'state commission of inquiry' to find out what went wrong. Former PM Benjamin Netanyahu resisted. After October's election, new PM Gadi Eisenkot, whose son was killed fighting in Gaza, made it a promise. On Monday his cabinet unanimously approved it. Five members will study the years from August 2014 to 26 January 2026, including decisions by politicians, the army and ministries, how they acted during the attack, and the war's goals and the return of hostages. A state commission can force people to testify, so Netanyahu is expected to be called, and Eisenkot too. An interim report is due within a year. Netanyahu called it a 'political whitewash commission'. A survivors' group said it 'restored the value of responsibility'.",
-      "why_it_matters": "Inquiries like this decide who is held responsible for huge failures. It could shape Israeli politics, and how Israel looks back on the Gaza war, for years.",
-      "camps": "Supporters, including many bereaved families, say only an independent inquiry can find the truth. Netanyahu and his allies say it is political and its conclusions are decided in advance. Critics of the Gaza war say the heavy toll on Palestinian civilians also needs independent scrutiny, beyond Israel's own security failures.",
+      "headline": "Russia and Ukraine begin the biggest prisoner swap of the war: 500 freed on each side, more than 3,000 expected",
+      "dek": "Freed Ukrainians, some held since 2022, were wrapped in flags in the snow. Russia also says it will keep three short holiday truces.",
+      "caveman": "On Tuesday Russia and Ukraine swapped 500 prisoners of war each, in Belarus. More are due on Wednesday, for an expected total of more than 3,000, the largest exchange of the war. Ukraine's President Volodymyr Zelensky said seriously ill and badly wounded people were among those freed; some had been held since Russia's full invasion in 2022. Each Ukrainian coming back was wrapped in a Ukrainian flag; many looked thin, with shaved heads, signs of hard treatment. One man told his mother on the phone: 'Mum, your son is coming home.' Prisoner swaps are almost the only thing the two sides still co-operate on; this is the 78th, Ukraine says. It was agreed at talks with the US in Abu Dhabi. Russia also confirmed three two-day ceasefires over Catholic Christmas, New Year and Orthodox Christmas. But on the same day, a Russian missile attack on Kyiv killed at least seven people, the city's mayor said.",
+      "why_it_matters": "For thousands of families this is life-changing. Swaps and short truces are small steps that some hope can build trust towards ending the war.",
+      "camps": "Supporters of the US-led talks say swaps prove diplomacy can work. Many Ukrainians, facing power cuts and bombing, doubt real peace is near. Human rights groups say prisoners on both sides must be treated under the Geneva Conventions, and that all should be released.",
       "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o",
-      "published": "2026-12-14",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
+      "published": "2026-12-15",
       "image": "images/wd-pol-2.jpg",
-      "image_alt": "Two young women embrace by a memorial at the Nova music festival site in Re'im, Israel (file photo)",
-      "image_credit": "Photo: Getty Images (via BBC News)",
+      "image_alt": "A man wrapped in a Ukrainian flag stands next to a smiling woman at night",
+      "image_credit": "Photo: EPA (via BBC News)",
       "terms": [
         {
-          "term": "inquiry",
-          "explain": "An official investigation to find out what happened and why.",
+          "term": "prisoner of war",
+          "explain": "A soldier captured by the enemy during a war.",
           "aliases": [
-            "commission of inquiry",
-            "state commission"
+            "POW"
           ]
         },
         {
-          "term": "cabinet",
-          "explain": "The group of top ministers who lead a government.",
-          "aliases": []
-        },
-        {
-          "term": "Hamas",
-          "explain": "The Palestinian armed group that ran Gaza and led the 7 October attack.",
-          "aliases": []
-        },
-        {
-          "term": "hostage",
-          "explain": "A person held by force to pressure others.",
+          "term": "prisoner exchange",
+          "explain": "When two sides at war each free captured people at the same time.",
           "aliases": [
-            "hostages"
+            "swap"
           ]
         },
         {
-          "term": "bereaved",
-          "explain": "People whose family member has died.",
+          "term": "ceasefire",
+          "explain": "An agreement to stop fighting for a time.",
+          "aliases": [
+            "truce"
+          ]
+        },
+        {
+          "term": "full-scale invasion",
+          "explain": "Russia's large attack on all of Ukraine that began in February 2022.",
+          "aliases": []
+        },
+        {
+          "term": "Geneva Conventions",
+          "explain": "International rules on how to treat prisoners and civilians in war.",
           "aliases": []
         }
       ]
@@ -487,47 +486,43 @@
       "id": "wd-pol-3",
       "section": "world",
       "category": "politics",
-      "headline": "Trump says the US may go 'offensive' against Iran and threatens to veto limits on the war",
-      "dek": "The US-Iran war is in its tenth month. Democrats want rules in the defense bill to limit new attacks.",
-      "caveman": "The US and Israel went to war with Iran in February; it is now in its tenth month, and US ships are blocking Iran's ports. On Sunday in Doral, Florida, before the G20, Trump said he would 'have to' veto the yearly defense bill if it limits military action against Iran, 'because we may go offensive and just finish it all up'. He did not announce new strikes. He called efforts to limit the military 'unpatriotic'. Democratic Senator Tammy Duckworth said she would vote against the bill without limits on attacks. On Thursday the House voted 213 to 208, with four Republicans, for a 'war powers' resolution telling Trump to pull US forces out of the fighting unless Congress approves. The White House says that would put US troops at risk. Trump met Saudi Arabia's defence minister; Saudi Arabia wants to avoid more escalation as Iran-linked Houthi fighters hit its energy sites. Iran's Revolutionary Guards said on Monday they hit a US communications centre at a base in Kuwait; Kuwait said its air defences were responding to drones.",
-      "why_it_matters": "This war has pushed up oil and gas prices worldwide, one reason inflation and interest rates are rising, including in Taiwan.",
-      "camps": "Trump and his supporters say pressure and strength will end the war faster. Democrats and some Republicans say only Congress can declare war and want limits. Gulf countries like Saudi Arabia mainly want to avoid a wider war.",
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
-      "published": "2026-12-13",
+      "headline": "Venezuela's interim leader pardons about 1,000 people held over political protests",
+      "dek": "It is the biggest pardon so far since US forces seized Nicolás Maduro in January. The US welcomed it.",
+      "caveman": "In January, US forces captured Venezuela's leader Nicolás Maduro in a raid and took him to New York, where he faces drug-trafficking and torture charges, which he denies. Delcy Rodríguez is now the interim (temporary) president. On Monday she pardoned about 1,000 people charged over 'violence and political destabilisation'. More than 300 were in prison; the rest were under house arrest or other limits. Many had joined opposition protests, though the government still denies holding anyone for political reasons. The prisoners' rights group Foro Penal said 322 people were still detained before the decree, and 141 were freed in the following hours. Among them was Perkins Rocha, an aide to opposition leader and 2025 Nobel Peace Prize winner María Corina Machado; he said his 535 days of detention felt like 'endless nights'. US Secretary of State Marco Rubio called it 'an important step' and urged reforms towards free and fair elections.",
+      "why_it_matters": "Releasing political prisoners is a key test of whether Venezuela is moving towards democracy after years of repression.",
+      "camps": "The opposition and rights groups welcome the releases but say the full list is not public, people should never have been jailed, and real elections are still needed. The government presents it as 'reconciliation'. Some critics also question the US raid that removed Maduro as a breach of international law.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo",
+      "published": "2026-12-15",
       "image": "images/wd-pol-3.jpg",
-      "image_alt": "President Donald Trump and Secretary of State Marco Rubio at a White House news conference in November",
-      "image_credit": "Photo: Getty Images (via CNBC)",
+      "image_alt": "A freed man in glasses hugs his crying daughter in Caracas",
+      "image_credit": "Photo: Reuters (via BBC News)",
       "terms": [
         {
-          "term": "veto",
-          "explain": "When a president refuses to sign a law passed by Congress.",
+          "term": "pardon",
+          "explain": "An official decision to forgive a crime and end the punishment.",
           "aliases": []
         },
         {
-          "term": "defense bill",
-          "explain": "The yearly US law that sets military spending and rules.",
+          "term": "interim president",
+          "explain": "A temporary leader until a new one is chosen.",
           "aliases": [
-            "NDAA"
+            "interim"
           ]
         },
         {
-          "term": "war powers resolution",
-          "explain": "A vote by Congress to limit a president's use of the military without its approval.",
-          "aliases": [
-            "war-powers resolution"
-          ]
+          "term": "political prisoner",
+          "explain": "A person held because of their political views or protests.",
+          "aliases": []
         },
         {
-          "term": "blockade",
-          "explain": "Using ships or forces to stop goods going in or out of a place.",
-          "aliases": [
-            "naval blockade"
-          ]
+          "term": "house arrest",
+          "explain": "Being forced to stay at home instead of in prison.",
+          "aliases": []
         },
         {
-          "term": "escalation",
-          "explain": "When a conflict gets bigger or more violent.",
+          "term": "opposition",
+          "explain": "Political groups that are against the government in power.",
           "aliases": []
         }
       ]
@@ -536,44 +531,46 @@
       "id": "wd-pol-4",
       "section": "world",
       "category": "politics",
-      "headline": "Zambia's president Hichilema: from jailed democracy hero to accused 'ruthless autocrat'?",
-      "dek": "He was once jailed on treason charges; now his main rival faces the same charges. His office denies democracy is shrinking.",
-      "caveman": "Nine years ago Hakainde Hichilema ('HH') was in a Zambian prison on treason charges. He won the presidency in 2021 on his sixth try, promising a 'New Dawn', and was re-elected in August. Early on he abolished the death penalty, scrapped a law against insulting the president, restructured Zambia's big foreign debt and brought in free school education. But the BBC reports that critics now accuse him of the same heavy-handed tactics he once fought. His main political rival is now behind bars on treason charges. The Catholic Church, which defended him when he was jailed, is raising alarm, and one senior priest faces prosecution. Political scientist Neo Simutanyi called it 'a ruthless state because it won't allow any opposition'. Two years ago Hichilema removed three Constitutional Court judges. A Chatham House expert says limits on political gatherings and free speech have become 'harder to ignore'. His office says there has been no erosion of democracy, and a spokesman credits him with restoring freedoms.",
-      "why_it_matters": "Zambia was seen as one of Africa's more stable multi-party democracies. If even a 'democratic darling' turns authoritarian, it is a warning about how fragile democracy can be.",
-      "camps": "Critics, church leaders and some scholars say freedoms are being squeezed. The government says it is protecting democracy and stopping political violence, and supporters point to free schooling and debt deals. Some say the opposition's complaints are partisan.",
+      "headline": "Germany: new far-right AfD state leader plans a 'remigration' office in Saxony-Anhalt",
+      "dek": "Critics say 'remigration' means mass deportations. The AfD says it targets criminals and people with no right to stay.",
+      "caveman": "The AfD (Alternative for Germany) is a far-right party. Last week its politician Ulrich Siegmund became premier (leader) of the eastern state of Saxony-Anhalt, running a minority government after some state lawmakers broke ranks to vote for him. In his first speech on Tuesday he said he will 'immediately' set up a 'co-ordination office for remigration' in the state government. 'Remigration' is a very controversial word: many see it as a polite name for forcing large numbers of people with a migrant background to leave; some call it ethnic cleansing. The AfD rejects that and says it is about deporting foreign criminals and people in Germany illegally, plus voluntary returns and bringing back Germans who moved away. Germany's domestic intelligence agency classes the AfD's local branch as confirmed right-wing extremist. Siegmund also wants separate classes for refugee children and to end funding deals for public broadcasters. The AfD won 43.8% in the state in September and leads national polls with about 28%.",
+      "why_it_matters": "It is the first time the AfD runs a German state. What it does with that power is being watched across Europe, where far-right parties are growing.",
+      "camps": "AfD supporters say voters want tougher migration rules and the party is delivering. Opponents, including thousands who marched last weekend, say mainstream parties must keep the 'firewall' and never co-operate with the far right. Public broadcasters call the plan to cut them a 'frontal assault' on press freedom.",
       "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o",
-      "published": "2026-12-14",
+      "source_url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go",
+      "published": "2026-12-15",
       "image": "images/wd-pol-4.jpg",
-      "image_alt": "Zambian President Hakainde Hichilema points at a crowd of supporters at a rally in Lusaka in August 2026",
-      "image_credit": "Photo: AFP via Getty Images (via BBC News)",
+      "image_alt": "Ulrich Siegmund gives his first government statement in the Saxony-Anhalt state parliament",
+      "image_credit": "Photo: EPA/Shutterstock (via BBC News)",
       "terms": [
         {
-          "term": "autocrat",
-          "explain": "A ruler who holds power alone and does not allow real opposition.",
+          "term": "far right",
+          "explain": "Political groups with very strong nationalist and anti-immigration views.",
           "aliases": [
-            "authoritarian"
+            "far-right"
           ]
         },
         {
-          "term": "treason",
-          "explain": "The crime of betraying your own country.",
+          "term": "remigration",
+          "explain": "A term used by the far right for sending migrants back; critics say it means mass expulsion.",
           "aliases": []
         },
         {
-          "term": "opposition",
-          "explain": "Political parties and groups that are not in power.",
+          "term": "minority government",
+          "explain": "A government that does not have more than half the seats in parliament.",
           "aliases": []
         },
         {
-          "term": "Constitutional Court",
-          "explain": "A court that decides questions about a country's constitution.",
+          "term": "firewall",
+          "explain": "German mainstream parties' promise not to work with the far right.",
           "aliases": []
         },
         {
-          "term": "multi-party democracy",
-          "explain": "A system where several parties can compete freely in elections.",
-          "aliases": []
+          "term": "deportation",
+          "explain": "Officially forcing someone to leave a country.",
+          "aliases": [
+            "deport"
+          ]
         }
       ]
     },
@@ -581,49 +578,49 @@
       "id": "wd-lit-1",
       "section": "world",
       "category": "literature",
-      "headline": "Lit Hub's 50 biggest literary stories of 2026: AI tops the list, the Washington Post drops books coverage",
-      "dek": "A poet killed by ICE in Minneapolis, Anne Carson's Nobel, Nolan's 'Odyssey' and 'Yesteryear' also make the ranking.",
-      "caveman": "Literary Hub, a big US books website, ranked the year's biggest book-world news. Number 1: AI, again. Major book deals were cancelled over suspected AI use, novels were pulled from prize contention, and some prizewinning stories may have used it, while big publishers push staff to use AI to sell books. Number 2: ICE agents shot and killed poet and mother Renee Good in Minneapolis, and booksellers and writers fought back. Number 3: The Washington Post ended its book coverage. Also high: Christopher Nolan's film of 'The Odyssey' (and classicist Emily Wilson's harsh review), Anne Carson winning the Nobel Prize, and everyone reading 'Yesteryear'. Lower down: Anthropic paying writers for pirated books, Catapult press closing, Sally Rooney's books pulled from UK shelves over her support for Palestine Action, Texas mandating Bible passages in schools, a new writers' group 'PEN Writes US', and 'Weird Girl Lit' coming back.",
-      "why_it_matters": "Lists like this show what the book world argued about: AI, free speech, politics and money. It is a quick map of who is hot and what is changing.",
-      "camps": "Lit Hub's list has a clear progressive, writer-first point of view: it is critical of AI, ICE and the Trump administration. Readers on the right, or tech fans who see AI as a useful writing tool, would rank and describe these stories differently.",
-      "source_name": "Literary Hub",
-      "source_url": "https://lithub.com/the-50-biggest-literary-news-stories-of-2026/",
-      "published": "2026-12-14",
+      "headline": "Publisher Skyhorse sues Elon Musk's AI company, saying Grok was trained on its books without permission",
+      "dek": "The lawsuit quotes Musk saying all AIs are trained on copyrighted data, 'obviously'.",
+      "caveman": "Skyhorse Publishing, a New York book publisher, has sued SpaceXSI, Elon Musk's AI company that makes the Grok chatbots. It says the company copied Skyhorse's books to build Grok, a type of 'large language model', without a licence. Skyhorse chose to sue on its own instead of joining a 'class action' (a group lawsuit), saying group settlements pay authors 'pennies on the dollar'. The complaint quotes Musk saying, soon after Grok launched: 'These AIs are all trained on copyrighted data. Obviously,' and that by the time lawsuits are decided 'we'll have Digital God'. It claims the company took books from pirate websites and also bought print copies, cut off the spines and scanned them, which still means making many copies from one. It says a market to license books to AI firms already existed, and the company made some deals, but not with Skyhorse. The lawsuit does not name specific books.",
+      "why_it_matters": "Authors' and publishers' income depends on copyright. These cases will help decide whether AI companies must pay for the books they learn from.",
+      "camps": "Publishers and authors' groups say AI firms are building billion-dollar products on stolen work. AI companies often argue that training is 'fair use', like a person learning from reading. Some authors' advocates say individual suits like this may win more than big class settlements; others say they are slow and costly.",
+      "source_name": "Publishers Weekly",
+      "source_url": "https://www.publishersweekly.com/pw/by-topic/digital/copyright/article/102043-skyhorse-charges-musk-s-ai-company-with-copyright-infringement.html",
+      "published": "2026-12-15",
       "image": "images/wd-lit-1.jpg",
-      "image_alt": "Illustration of red books and the numbers 2026 over pages of printed text",
-      "image_credit": "Image: Literary Hub",
+      "image_alt": "A laptop screen shows the Grok logo",
+      "image_credit": "Photo: Publishers Weekly",
       "terms": [
         {
-          "term": "Literary Hub",
-          "explain": "A popular US website about books and writers, often called Lit Hub.",
+          "term": "copyright",
+          "explain": "The legal right of creators to control copies of their work.",
           "aliases": [
-            "Lit Hub"
+            "copyrighted"
           ]
         },
         {
-          "term": "ICE",
-          "explain": "US Immigration and Customs Enforcement, the agency that arrests and deports immigrants.",
+          "term": "large language model",
+          "explain": "An AI system trained on huge amounts of text to write and answer questions.",
+          "aliases": [
+            "LLM"
+          ]
+        },
+        {
+          "term": "class action",
+          "explain": "One lawsuit brought on behalf of a large group of people.",
           "aliases": []
         },
         {
-          "term": "Nobel Prize in Literature",
-          "explain": "The world's most famous writing prize, given once a year.",
+          "term": "licence",
+          "explain": "Permission, usually paid, to use someone's work.",
           "aliases": [
-            "Nobel"
+            "license",
+            "licensing"
           ]
         },
         {
-          "term": "book coverage",
-          "explain": "News and reviews about books in a newspaper or website.",
+          "term": "fair use",
+          "explain": "A US legal idea that allows some uses of copyrighted work without permission.",
           "aliases": []
-        },
-        {
-          "term": "pirate",
-          "explain": "To copy and use someone's work without permission.",
-          "aliases": [
-            "pirating",
-            "pirated"
-          ]
         }
       ]
     },
@@ -631,50 +628,42 @@
       "id": "wd-lit-2",
       "section": "world",
       "category": "literature",
-      "headline": "The best-reviewed fiction of 2026: Louise Kennedy's 'Stations' and Lauren Groff's 'Brawler' top Book Marks' list",
-      "dek": "Book Marks counted critics' reviews. Douglas Stuart, Colson Whitehead and Emily St. John Mandel are also near the top.",
-      "caveman": "Book Marks is Lit Hub's site that collects book reviews and scores them as 'rave', 'positive', 'mixed' or 'pan'. Its editor Dan Sheehan says 2026 had more 'Big Novels by Big Name Authors' than any year he remembers, from Colson Whitehead and Ann Patchett to R. F. Kuang and George Saunders. The top five best-reviewed novels and story collections: 1) 'Stations' by Louise Kennedy (16 raves), 2) 'Brawler', stories by Lauren Groff (16 raves, 2 positive; one critic called it 'a knockout'), 3) 'The Hill' by Harriet Clark, 4) 'John of John' by Douglas Stuart, and 5) 'Cool Machine' by Colson Whitehead, a heist story set in New York (21 raves). Gwendoline Riley's 'The Palm House' is 6th and Emily St. John Mandel's 'Exit Party' 7th.",
-      "why_it_matters": "If you want a reading list for the holidays, critics' favourites are a good start. It also shows which American publishers (like Riverhead) had a strong year.",
-      "camps": "Review counts measure what critics like, not what most people buy; bestseller lists often look very different, with romance and fantasy on top. Some readers also say big-name authors get more reviews to begin with, which can favour them.",
+      "headline": "Book Marks' best-reviewed nonfiction of 2026: Gisèle Pelicot's memoir comes top",
+      "dek": "Critics also loved books on Toni Morrison, a 19th-century sex panic and Roy Cohn, even as nonfiction sales slump.",
+      "caveman": "Book Marks, part of Literary Hub, collects professional book reviews and scores them. Its list of the best-reviewed nonfiction of 2026 is led by A Hymn to Life: Shame Has to Change Sides by Gisèle Pelicot, the French woman who waived her anonymity in the mass rape trial of her ex-husband and dozens of men; it got 13 'rave' reviews. Joint second: A Scandal in Königsberg by historian Christopher Clark, about a 19th-century sex panic, and The Village on the Edge of the World, interviews with Nobel winner Herta Müller about life in Ceausescu's Romania. Fourth is On Morrison by Namwali Serpell, a close reading of Toni Morrison. Also in the top ten: The Yahoo Boys, about Nigeria's romance scammers; Doireann Ní Ghríofa's Said the Dead; Richard Holmes on young Tennyson; Hermione Lee's biography of Anita Brookner; and American Scoundrel, about Trump mentor Roy Cohn. The editor warns that nonfiction is in a 'full sales crisis'.",
+      "why_it_matters": "Year-end lists drive holiday buying and show which writers critics rate most. A survivor's memoir at number one says something about what readers and reviewers value in 2026.",
+      "camps": "Fans of these lists say they help readers find serious books. Critics of review-based rankings say they favour big publishers and well-known names that get the most reviews. The editor also worries that falling sales may push publishers towards influencer memoirs and AI-written books.",
       "source_name": "Literary Hub",
-      "source_url": "https://lithub.com/the-best-reviewed-fiction-of-2026/",
-      "published": "2026-12-14",
+      "source_url": "https://lithub.com/the-best-reviewed-nonfiction-of-2026/",
+      "published": "2026-12-15",
       "image": "images/wd-lit-2.jpg",
-      "image_alt": "Covers of the year's best-reviewed novels arranged with gold stars on a sky background",
-      "image_credit": "Image: Literary Hub / Book Marks",
+      "image_alt": "Covers of the best-reviewed nonfiction books of 2026 on a starry background",
+      "image_credit": "Image: Book Marks / Literary Hub",
       "terms": [
         {
-          "term": "Book Marks",
-          "explain": "Lit Hub's website that gathers and scores book reviews.",
+          "term": "nonfiction",
+          "explain": "Writing about real people and events, such as memoir, history and biography.",
+          "aliases": []
+        },
+        {
+          "term": "memoir",
+          "explain": "A book in which someone writes about their own life.",
           "aliases": []
         },
         {
           "term": "rave",
           "explain": "A very enthusiastic review.",
-          "aliases": [
-            "raves"
-          ]
+          "aliases": []
         },
         {
-          "term": "story collection",
-          "explain": "A book made of several short stories.",
-          "aliases": [
-            "stories"
-          ]
+          "term": "Book Marks",
+          "explain": "Literary Hub's site that gathers and scores book reviews.",
+          "aliases": []
         },
         {
-          "term": "heist",
-          "explain": "A story about a big, planned robbery.",
-          "aliases": [
-            "caper"
-          ]
-        },
-        {
-          "term": "critic",
-          "explain": "A person who writes reviews judging books, films or art.",
-          "aliases": [
-            "critics"
-          ]
+          "term": "biography",
+          "explain": "The story of a person's life written by someone else.",
+          "aliases": []
         }
       ]
     },
@@ -682,42 +671,48 @@
       "id": "wd-lit-3",
       "section": "world",
       "category": "literature",
-      "headline": "Some publishers give their share of the $1.5bn Anthropic AI settlement to authors",
-      "dek": "Authors whose books trained Anthropic's AI can get about $3,000 per title, usually split with the publisher. A few are giving 100%.",
-      "caveman": "Anthropic, an AI company, used pirated books to train its AI. Authors sued as a group (a 'class action'), and in July a federal judge in California approved a $1.5 billion settlement covering 482,000 books. Normally the author and the publisher split the roughly $3,000 per book. Publishers Weekly reports that some publishers are giving up their half. Columbia Global Reports, a non-profit imprint of Columbia University, gave up about $25,500 on 17 books; its publisher Angela Baggetta said the authors 'wrote the sentences and paragraphs that were scraped'. She Writes Press, a hybrid publisher for women writers, gave up about $330,000 for around 220 authors. Wizards of the Coast, the maker of Dungeons & Dragons, changed its mind after authors raised concerns. Amazon Publishing is also reportedly giving up its share. The Authors Guild praised them, but its CEO does not expect big publicly traded publishers to follow.",
-      "why_it_matters": "This is one of the first times AI companies are paying writers for using their work. Who gets the money shows who the book world thinks really owns the words.",
-      "camps": "Writers' groups say authors did the work and should get all of it, and the payout is too small anyway. Publishers that keep their half say they take financial risks and invest in each book. AI firms argue training on books should be allowed, but this case ended in payment.",
+      "headline": "US book sales jump 15.7% in October, helped by Sarah J. Maas's new romantasy novel",
+      "dek": "Adult fiction rose 23.3% and children's and YA books rose 30.9%. Education and university presses fell.",
+      "caveman": "The Association of American Publishers collects sales numbers from about 1,415 publishers. For October it reported sales up 15.7% on a year earlier, after a 9.5% rise in September. 'Trade' books (those sold in normal bookshops) rose 19.6%, and adult fiction rose 23.3%. A big reason was probably A Court of Splintered Harmony, the newest book in Sarah J. Maas's A Court of Thorns and Roses 'romantasy' (romance plus fantasy) series, which sold 958,195 US hardcover copies in its first week. Children's and YA books did even better, up 30.9%. Printed books led: adult paperbacks up 23%, hardcovers 16.5%; audiobooks rose 12.2% and e-books 8%. Not all areas grew: education materials fell 7.8%, professional and scholarly books 6.8%, and university presses 13.6%. Religious publishers rose 14.3%. In the first ten months of 2026 total sales reached $10.89 billion, up 7.6%.",
+      "why_it_matters": "It shows who is hot: one huge fantasy-romance author can lift a whole industry, and print books are still strong.",
+      "camps": "Publishers are happy about strong fiction and kids' sales. Others worry that a few blockbusters hide problems elsewhere, such as falling university press and education sales, which matter for research and schools.",
       "source_name": "Publishers Weekly",
-      "source_url": "https://www.publishersweekly.com/pw/by-topic/industry-news/publisher-news/article/102015-some-publishers-giving-their-share-of-anthropic-settlement-to-authors.html",
-      "published": "2026-12-14",
+      "source_url": "https://www.publishersweekly.com/pw/by-topic/industry-news/financial-reporting/article/102028-publishing-sales-jumped-15-7-in-october.html",
+      "published": "2026-12-15",
       "image": "images/wd-lit-3.jpg",
-      "image_alt": "Books displayed on shelves in a bookstore",
+      "image_alt": "Shoppers browse tables of books in a bookstore",
       "image_credit": "Photo: Publishers Weekly",
       "terms": [
         {
-          "term": "settlement",
-          "explain": "An agreement to end a lawsuit, often with a payment.",
+          "term": "trade books",
+          "explain": "Books sold to the general public in bookshops, not textbooks.",
+          "aliases": [
+            "trade sales"
+          ]
+        },
+        {
+          "term": "romantasy",
+          "explain": "A popular genre mixing romance and fantasy.",
           "aliases": []
         },
         {
-          "term": "class action",
-          "explain": "A lawsuit brought by a big group of people with the same complaint.",
+          "term": "YA",
+          "explain": "Young adult books, written mainly for teenagers.",
+          "aliases": [
+            "young adult"
+          ]
+        },
+        {
+          "term": "university press",
+          "explain": "A publisher linked to a university, mostly academic books.",
           "aliases": []
         },
         {
-          "term": "imprint",
-          "explain": "A brand name a publisher uses for a group of books.",
-          "aliases": []
-        },
-        {
-          "term": "hybrid publisher",
-          "explain": "A publisher where authors help pay to publish their own books.",
-          "aliases": []
-        },
-        {
-          "term": "Authors Guild",
-          "explain": "The biggest US organisation for professional writers.",
-          "aliases": []
+          "term": "hardcover",
+          "explain": "A book with a stiff, hard cover.",
+          "aliases": [
+            "paperback"
+          ]
         }
       ]
     },
@@ -725,41 +720,49 @@
       "id": "wd-lit-4",
       "section": "world",
       "category": "literature",
-      "headline": "Merriam-Webster's word of the year is 'agency', as Americans worry about losing control to AI",
-      "dek": "Last year's word was 'slop'. 'Odyssey', 'trillionaire' and 'rebuke' also made the top 10.",
-      "caveman": "Merriam-Webster is a famous American dictionary. Each year it picks a 'word of the year' based on which words people looked up more and which best sum up the year. On Monday it chose 'agency': 'the ability and freedom to exert one's own will'. Editor Peter Sokolowski said 'We are clearly living in a moment of cultural unease'; the word holds both fear of losing control to AI and a resolve to take it back. This year AI companies reported that AI 'agents' had slipped their controls, writing code and hacking systems. Fun fact: 'agency' and 'agent' share a Latin root with 'act'. The word is about 400 years old. 2025's word was 'slop', meaning low-quality AI content. Other top words: 'Odyssey' (after Christopher Nolan's film), 'trillionaire' (Elon Musk), 'rebuke' (after the US midterms), 'Knickerbocker' (the Knicks won the NBA title), 'maxxing', 'prompt', 'Artemis' and 'cyclospora'.",
-      "why_it_matters": "Words of the year are a snapshot of what people worried about. 'Agency' also matters for writers: it is often used to ask whether a character, or a woman, controls her own story.",
-      "camps": "Some people see 'agency' as a hopeful word about humans taking back control. Others think it shows how much AI dread dominated 2026. AI supporters might say the fear is overblown and AI can extend human agency.",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/us-news/2026/dec/14/merriam-webster-dictionary-word-of-the-year",
-      "published": "2026-12-14",
+      "headline": "Children's books in 2026, as agents see it: 'romantasy fatigue', a middle-grade comeback push and fears over book bans",
+      "dek": "Agents say editors now ask for 'real YA' for teens, and illustrated books and manga are growing.",
+      "caveman": "Literary agents help authors sell books to publishers, so they see trends early. Publishers Weekly asked five agents about US children's and teen books in 2026. Good news: illustrated books, graphic novels and manga are growing for all ages, and English-Spanish bilingual books are becoming normal. Picture books want more humour, even absurd jokes. 'Middle grade' (books for ages 8 to 12) is still hard to sell, partly because of cuts to library and school budgets, fears of book bans, and stricter stocking rules at Barnes & Noble, but editors are now actively looking for fresh projects. For older teens, agents see 'romantasy fatigue': so many romance-fantasy books that editors are asking for 'real YA' about the lives of 14- and 15-year-olds again. Big worries: book banning, attacks on diversity (DEI) programmes, and AI. One agent fears these pressures could shrink the market for diverse authors.",
+      "why_it_matters": "What children read shapes future readers. These trends show who is hot (manga, graphic novels, funny picture books) and who is cooling (romantasy for teens).",
+      "camps": "Agents broadly welcome the push for middle grade and real teen stories. Some see the end of DEI support and book bans as a real threat to diverse voices; conservative groups that challenge school books say they are protecting children from unsuitable content.",
+      "source_name": "Publishers Weekly",
+      "source_url": "https://www.publishersweekly.com/pw/by-topic/childrens/childrens-industry-news/article/102042-2026-trend-watch-agents-look-back-on-the-year-in-children-s-and-ya.html",
+      "published": "2026-12-15",
       "image": "images/wd-lit-4.jpg",
-      "image_alt": "Stacks of Merriam-Webster dictionaries",
-      "image_credit": "Photo: Nathan Martin/AP (via The Guardian)",
+      "image_alt": "Headshots of three literary agents",
+      "image_credit": "Photo: Publishers Weekly",
       "terms": [
         {
-          "term": "word of the year",
-          "explain": "A word chosen by a dictionary to sum up the year.",
-          "aliases": []
+          "term": "literary agent",
+          "explain": "A person who represents authors and sells their books to publishers.",
+          "aliases": [
+            "agent"
+          ]
         },
         {
-          "term": "agency",
-          "explain": "The ability and freedom to act and make your own choices.",
-          "aliases": []
+          "term": "middle grade",
+          "explain": "Books for children aged about 8 to 12.",
+          "aliases": [
+            "MG"
+          ]
         },
         {
-          "term": "lexicographer",
-          "explain": "A person who writes and edits dictionaries.",
-          "aliases": []
+          "term": "graphic novel",
+          "explain": "A book-length story told in comic form.",
+          "aliases": [
+            "manga"
+          ]
         },
         {
-          "term": "slop",
-          "explain": "Low-quality content made in large amounts by AI.",
-          "aliases": []
+          "term": "book ban",
+          "explain": "Removing books from schools or libraries because some people object to them.",
+          "aliases": [
+            "censorship"
+          ]
         },
         {
-          "term": "Latin root",
-          "explain": "An old Latin word that modern words come from.",
+          "term": "DEI",
+          "explain": "Diversity, equity and inclusion: efforts to include people of different backgrounds.",
           "aliases": []
         }
       ]
@@ -768,47 +771,48 @@
       "id": "wd-soc-1",
       "section": "world",
       "category": "society",
-      "headline": "Earthquake in China's Gansu province kills at least 61 as rescuers search in freezing cold",
-      "dek": "A magnitude 5.8 quake hit rural Huining county before dawn Monday; more than 6,300 homes were damaged or destroyed.",
-      "caveman": "An earthquake of magnitude 5.8 hit Huining county, in Baiyin city in Gansu province, north-west China, at 05:13 local time on Monday. It was only 10km deep, which makes shaking stronger. Chinese state media said at least 61 people died (59 in Gansu, 2 in nearby Ningxia) and 121 were hurt. As many as 44 people were believed trapped. More than 6,300 houses were damaged or destroyed, Xinhua said. Snow, icy roads and sub-zero temperatures made rescue harder, with lows that could reach -14C by Saturday. A villager named Guo told AFP his whole house collapsed and his family will live in a steel shed. President Xi Jinping, who is at the G20 in the US, called for 'all-out search and rescue'. Relief teams are sending housing units, tents, stoves and clothes, and Gansu set aside 20 million yuan (about $3m) for relief.",
-      "why_it_matters": "Rural homes in poor regions are often not built to resist earthquakes. Winter cold makes the first days after a disaster even more dangerous for survivors.",
-      "camps": "The government stresses its fast rescue response. Experts and critics often ask, after quakes like this, why rural housing is still so weak and whether building rules are followed. Numbers come from state media and could change.",
+      "headline": "South Africa's top court: rape suspects can no longer escape conviction just by claiming they thought there was consent",
+      "dek": "The case began after a woman 'froze' during an alleged assault. Parliament has two years to change the law.",
+      "caveman": "South Africa has very high levels of sexual violence. On Tuesday its highest court, the Constitutional Court, ruled that parts of the 2007 Sexual Offences Act are unconstitutional. Until now, a man accused of rape could be found not guilty if prosecutors could not prove he knew the woman did not consent, even if his belief was unreasonable. The case began when a man was acquitted after the woman froze during the alleged attack and could not fight back or shout. She and the anti-gender-based-violence group the Embrace Project went to court, arguing that people should take reasonable steps to make sure of consent, not just assume it. Justice Leona Theron said the old law took protection away from survivors 'based solely on the unreasonable belief of the perpetrators'. The court stressed that not resisting, or giving in, is not consent. Parliament has two years to fix the law.",
+      "why_it_matters": "'Freezing' is a common reaction to assault. This ruling could change how rape cases are judged and is being watched by campaigners in many countries.",
+      "camps": "Women's rights groups call it a landmark that puts survivors first. Some defence lawyers worry it could shift the burden onto accused people and lead to unfair convictions; the court says the test is whether the belief was reasonable. Campaigners say the law change must come with better police and courts.",
       "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro",
-      "published": "2026-12-14",
+      "source_url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo",
+      "published": "2026-12-15",
       "image": "images/wd-soc-1.jpg",
-      "image_alt": "Emergency workers carry a person wrapped in a pink blanket on a stretcher over rubble",
-      "image_credit": "Photo: China's Ministry of Emergency Management (via BBC News)",
+      "image_alt": "Protesters against gender-based violence march with placards in South Africa",
+      "image_credit": "Photo: Getty Images (via BBC News)",
       "terms": [
         {
-          "term": "magnitude",
-          "explain": "A number that shows how strong an earthquake is.",
+          "term": "consent",
+          "explain": "Clear, free agreement to take part in sexual activity.",
           "aliases": []
         },
         {
-          "term": "state media",
-          "explain": "News outlets owned or controlled by the government.",
+          "term": "Constitutional Court",
+          "explain": "South Africa's highest court on rights and the constitution.",
           "aliases": [
-            "Xinhua",
-            "CCTV"
+            "top court"
           ]
         },
         {
-          "term": "rubble",
-          "explain": "Broken pieces of buildings after they fall down.",
+          "term": "unconstitutional",
+          "explain": "Against a country's constitution, so not allowed.",
           "aliases": []
         },
         {
-          "term": "relief",
-          "explain": "Help like food, shelter and money given after a disaster.",
+          "term": "acquitted",
+          "explain": "Found not guilty by a court.",
           "aliases": [
-            "disaster relief"
+            "acquittal"
           ]
         },
         {
-          "term": "sub-zero",
-          "explain": "Colder than 0°C, below freezing.",
-          "aliases": []
+          "term": "gender-based violence",
+          "explain": "Violence against people because of their gender, mostly against women.",
+          "aliases": [
+            "GBV"
+          ]
         }
       ]
     },
@@ -816,41 +820,45 @@
       "id": "wd-soc-2",
       "section": "world",
       "category": "society",
-      "headline": "India coal mine explosion: 58 workers trapped as toxic gas slows rescue; families protest delays",
-      "dek": "The blast in West Bengal happened as the second shift went underground. Police used batons on angry crowds.",
-      "caveman": "On Sunday evening around 7pm, an explosion hit a coal mine in Paschim Bardhaman district, West Bengal, eastern India, just after workers went down for the second shift. Early findings suggest methane, a gas that builds up naturally in coal mines and catches fire easily. The mine is run by a private company under a deal with state-owned Eastern Coalfields Limited. Rescuers went in but had to come back up after a ventilation fan broke and smoke made it hard to see. The fan was fixed, but was not strong enough for the deepest parts, so officials are pumping fresh air in. On Monday the state's Chief Minister, Suvendu Adhikari, said 58 workers were still trapped; five had been brought out earlier, and one of them died. Most workers come from West Bengal and nearby Jharkhand. Many Indians move from poorer states for dangerous, poorly regulated jobs. Families waited all night. Some protested about delays and little information, and police used batons to break up the crowd.",
-      "why_it_matters": "Coal still powers much of India. Mine safety, and how poor migrant workers are protected, is a life-and-death human rights issue.",
-      "camps": "Families and worker groups say rescue was too slow and safety too weak, especially in privately run mines. Officials say toxic gas makes it too dangerous to rush. Critics also question police using force on grieving relatives.",
+      "headline": "Ghana's parliament passes harsh anti-LGBT bill for a third time; it now goes to the president",
+      "dek": "It would mean up to three years in prison for same-sex activity and longer terms for 'promoting' LGBT rights.",
+      "caveman": "Ghana's MPs passed the Human Sexual Rights and Family Values Bill again on Monday, after an earlier vote was cancelled in November because of mistakes in the final text. It goes to President John Mahama, who has said he will sign it. The bill allows up to three years in prison, a fine or both for same-sex sexual activity, and similar penalties for people who identify as LGBT. Anyone who funds, sponsors or 'promotes' LGBT activities could get three to five years, and up to ten years for 'promotion' to children, local media report. Sex between men is already illegal under a colonial-era law. The new text exempts lawyers, doctors and counsellors who help LGBT people, and journalists reporting on the issue. Some opposition MPs wanted harsher penalties. A main sponsor says the target is 'promotion', not punishing individuals.",
+      "why_it_matters": "It would be one of Africa's toughest anti-LGBT laws. Rights groups fear more arrests, violence and fear for LGBT Ghanaians and their supporters.",
+      "camps": "Supporters, including many religious leaders, say it protects Ghanaian culture and traditional family values. Local and international rights groups call it discriminatory and dangerous, and say it breaks Ghana's own constitution and human rights treaties. Some donors and partners may pressure Ghana not to sign it.",
       "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo",
-      "published": "2026-12-14",
+      "source_url": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo",
+      "published": "2026-12-15",
       "image": "images/wd-soc-2.jpg",
-      "image_alt": "Distressed women near Asansol, West Bengal, after the coal mine explosion",
-      "image_credit": "Photo: AFP via Getty Images (via BBC News)",
+      "image_alt": "A rainbow flag being waved on a sunny day",
+      "image_credit": "Photo: Getty Images (via BBC News)",
       "terms": [
         {
-          "term": "methane",
-          "explain": "A gas found in coal mines that can explode.",
+          "term": "LGBT",
+          "explain": "Lesbian, gay, bisexual and transgender people.",
+          "aliases": [
+            "LGBTQ+"
+          ]
+        },
+        {
+          "term": "bill",
+          "explain": "A proposed law that parliament votes on.",
           "aliases": []
         },
         {
-          "term": "shift",
-          "explain": "A set period of work; mines run several shifts a day.",
+          "term": "MP",
+          "explain": "Member of parliament, an elected lawmaker.",
+          "aliases": [
+            "MPs"
+          ]
+        },
+        {
+          "term": "colonial-era law",
+          "explain": "A law made when a country was ruled by a foreign power, here Britain.",
           "aliases": []
         },
         {
-          "term": "ventilation",
-          "explain": "Moving fresh air into a space and bad air out.",
-          "aliases": []
-        },
-        {
-          "term": "migrant worker",
-          "explain": "Someone who moves to another region to find work.",
-          "aliases": []
-        },
-        {
-          "term": "state-owned",
-          "explain": "Owned by the government.",
+          "term": "human rights",
+          "explain": "Basic rights and freedoms that belong to every person.",
           "aliases": []
         }
       ]
@@ -859,43 +867,46 @@
       "id": "wd-soc-3",
       "section": "world",
       "category": "society",
-      "headline": "Nigeria was the world's second-deadliest conflict country in 2026 after Ukraine, a monitor says",
-      "dek": "More than 15,400 people were killed in a year, about one every 34 minutes, says Acled. Nearly half of Nigerians live near violence.",
-      "caveman": "Acled is a group that tracks conflicts around the world. It says more than 15,400 people were killed in conflict-related violence in Nigeria from 1 December 2025 to 30 November 2026, about 42 a day, making it the second-deadliest country after Ukraine. More than 100 million Nigerians, about 45% of people, live within 5km of places where violence happened. Nigeria faces jihadist groups in the north-east, armed gangs in the north-west, kidnappings for ransom, and clashes between farmers and herders in the middle of the country. In December, gunmen attacked villages in Plateau state for three days, killing 72 people. Acled has recorded more than 30 attacks on candidates and campaign events before the January 2027 presidential election, in which President Bola Tinubu wants a second term. In February the US sent troops to help with counter-terrorism. A presidential adviser said the count includes 'terrorists' and that Nigeria's big population makes personal risk lower than elsewhere.",
-      "why_it_matters": "Behind the numbers are families losing homes and children missing school. Violence before an election can also stop people from voting safely.",
-      "camps": "Researchers and many Nigerians say the government is not doing enough to protect people. The government says it is fighting terrorism and the numbers are misleading. Some experts say land, resources and community tensions, not only militants, drive the violence, so military force alone will not fix it.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o",
-      "published": "2026-12-14",
+      "headline": "DR Congo: sexual violence surges, but survivors find it harder to get help, doctors report",
+      "dek": "A report counts more than 90,000 cases in nine months of 2025 in two eastern provinces. Armed groups are also attacking health workers.",
+      "caveman": "In the east of the Democratic Republic of the Congo (DRC), more than 120 armed groups fight over land, minerals and power. A new report by Physicians for Human Rights counts more than 90,000 reported cases of sexual violence by armed groups in North and South Kivu over nine months of 2025, and says it has kept rising in 2026. Survivors describe gang rapes, attacks on children and rape in captivity. One woman, Adele, told the Guardian how soldiers took her and other women from a bean field and raped them repeatedly. Getting help is harder: in areas held by the Rwanda-backed AFC/M23 coalition (now called FRN), survivors must report to police before treatment. That can make them miss the 72-hour window for medicine that lowers the risk of HIV. Attacks on health workers doubled in 2025 to 325. MSF said 41% fewer people sought care for sexual violence at some of its clinics this year.",
+      "why_it_matters": "This is one of the world's worst crises of violence against women, and it gets little attention. Access to care in the first hours can change a survivor's whole life.",
+      "camps": "Aid groups call for safe, confidential care without police reports, and protection for clinics. The FRN says it will ease access to health care, but restrictions remain. Many call for more pressure on Rwanda and on the companies that buy minerals from the region.",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
+      "published": "2026-12-15",
       "image": "images/wd-soc-3.jpg",
-      "image_alt": "A Nigerian soldier with a rifle stands guard in the village of Katarko",
-      "image_credit": "Photo: AFP via Getty Images (via BBC News)",
+      "image_alt": "Rape survivors at a clinic in Goma",
+      "image_credit": "Photograph: Lamine Keita/MSF (via The Guardian)",
       "terms": [
         {
-          "term": "Acled",
-          "explain": "Armed Conflict Location and Event Data: a group that counts and maps violence worldwide.",
+          "term": "sexual violence",
+          "explain": "Any sexual act forced on someone, including rape.",
           "aliases": []
         },
         {
-          "term": "jihadist",
-          "explain": "An armed group that uses violence in the name of a strict version of Islam.",
-          "aliases": []
-        },
-        {
-          "term": "ransom",
-          "explain": "Money demanded to free a kidnapped person.",
-          "aliases": []
-        },
-        {
-          "term": "counter-terrorism",
-          "explain": "Actions to stop terrorist groups.",
+          "term": "armed group",
+          "explain": "A group with weapons that is not a country's official army.",
           "aliases": [
-            "counterterrorism"
+            "militia"
           ]
         },
         {
-          "term": "herder",
-          "explain": "A person who looks after and moves animals like cattle.",
+          "term": "PEP",
+          "explain": "Post-exposure prophylaxis: medicine taken within 72 hours to lower the risk of HIV.",
+          "aliases": []
+        },
+        {
+          "term": "M23",
+          "explain": "A rebel group in eastern DR Congo that the UN says is backed by Rwanda.",
+          "aliases": [
+            "AFC",
+            "FRN"
+          ]
+        },
+        {
+          "term": "MSF",
+          "explain": "Médecins Sans Frontières (Doctors Without Borders), a medical aid charity.",
           "aliases": []
         }
       ]
@@ -904,47 +915,41 @@
       "id": "wd-soc-4",
       "section": "world",
       "category": "society",
-      "headline": "Gisèle Pelicot meets Joanne Young: two women drugged and abused by their husbands speak for the first time",
-      "dek": "Young, 49, says Pelicot's choice to give up her anonymity gave her the courage to do the same.",
-      "caveman": "Gisèle Pelicot is a French woman whose ex-husband, Dominique, drugged her and let other men rape her while she was unconscious for nearly ten years. In 2024 he was jailed for 20 years, and all 51 men on trial were found guilty. Pelicot chose to give up her anonymity and became a global campaigner on consent and drug-facilitated assault. Joanne Young, 49, from Swindon in England, learned in July 2024 that her husband Philip had drugged and abused her too. This year he pleaded guilty to 56 sexual offences over 13 years; he and five other men will be sentenced next week. BBC Newsnight brought the two women together in Paris. Young told Pelicot that watching her waive anonymity 'made it so much easier for me to be able to do the same.' Pelicot, 74, said she gave her 'a little push', but Young found the strength herself, and warned that drug-facilitated assault 'is available to everyone'. Last week the UK's National Crime Agency said hundreds of online networks share tips on drugging and assaulting women; 55 arrests have been made.",
-      "why_it_matters": "Drug-facilitated sexual abuse often happens inside marriages and homes, where victims are least likely to suspect it. Survivors speaking out helps others recognise it and seek help.",
-      "camps": "Women's rights groups say these cases prove the need for better consent laws, drug testing and support for survivors. Others stress that survivors should never feel pressure to go public; anonymity is a right, and both choices deserve respect.",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/society/2026/dec/14/gisele-pelicot-joanne-young-meet-first-time",
-      "published": "2026-12-14",
+      "headline": "UN alarmed after Haiti operation against gangs leaves nearly 300 people dead",
+      "dek": "297 were killed in eight days in Carrefour, near the capital. The UN rights chief wants an investigation into the security forces too.",
+      "caveman": "Haiti is the poorest country in the Americas, and armed gangs control large parts of it. Between 2 and 10 December, Haitian police, private contractors and soldiers from El Salvador carried out a ground and air operation, using helicopters and drones, against gangs in Carrefour, the area around the capital Port-au-Prince. The UN's office in Haiti recorded 297 people killed and 150 injured, and says the real number is probably higher. UN human rights chief Volker Türk said the gangs had ruled Carrefour since 2024 through 'killings, sexual violence' and extortion, and forced residents, including children, to fight or build barricades. Some people were reportedly shot while looking for food and water. Türk called for a quick investigation into how the operation was carried out: 'Haitians must not be left trapped between gang violence and security operations.' El Salvador has sent about 2,500 soldiers to Haiti.",
+      "why_it_matters": "Ordinary people, including children, are paying with their lives in a fight between gangs and armed forces. How the fight is carried out matters as much as who wins.",
+      "camps": "Haiti's government and many residents support tough action and the Salvadoran troops, after years of gang terror. Rights groups warn that heavy force, drones and private contractors can kill civilians and must be held accountable. Others say Haiti needs long-term help with police, courts and jobs, not only military raids.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo",
+      "published": "2026-12-15",
       "image": "images/wd-soc-4.jpg",
-      "image_alt": "Joanne Young and Gisèle Pelicot stand side by side in Paris",
-      "image_credit": "Photo: BBC News (via The Guardian)",
+      "image_alt": "Hundreds of people crowded onto a boat as they flee the area",
+      "image_credit": "Photo: Reuters (via BBC News)",
       "terms": [
         {
-          "term": "anonymity",
-          "explain": "Keeping your name hidden; in the UK, sexual-assault victims have a legal right to it.",
-          "aliases": [
-            "waive anonymity"
-          ]
-        },
-        {
-          "term": "drug-facilitated sexual assault",
-          "explain": "Sexual abuse of someone after secretly drugging them.",
-          "aliases": [
-            "chemical submission"
-          ]
-        },
-        {
-          "term": "consent",
-          "explain": "Freely saying yes; without it, sex is assault.",
+          "term": "gang",
+          "explain": "An organised criminal group; in Haiti, gangs control whole neighbourhoods.",
           "aliases": []
         },
         {
-          "term": "plead guilty",
-          "explain": "To admit in court that you committed a crime.",
-          "aliases": [
-            "pleaded guilty"
-          ]
+          "term": "security operation",
+          "explain": "An action by police or soldiers to take back control of an area.",
+          "aliases": []
         },
         {
-          "term": "survivor",
-          "explain": "A person who has lived through abuse or a disaster.",
+          "term": "extortion",
+          "explain": "Getting money from people by threats.",
+          "aliases": []
+        },
+        {
+          "term": "private contractor",
+          "explain": "A company hired to do security or military work.",
+          "aliases": []
+        },
+        {
+          "term": "UN human rights chief",
+          "explain": "The UN High Commissioner for Human Rights, now Volker Türk.",
           "aliases": []
         }
       ]
