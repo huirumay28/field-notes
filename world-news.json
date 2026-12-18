@@ -1,54 +1,50 @@
 {
   "paper_name": "Field Notes",
-  "fetched_at": "2026-12-17T08:00:00+08:00",
-  "notes": "Thursday 17 Dec 2026 world issue (Taipei ~08:00). Window: Wed 16 Dec (US/Europe/Middle East/Africa). Bank of England and ECB decide today (17th), after this edition. Economy: US stocks rebound on chip shares, S&P 500 holds 2026 gain; UK inflation steady at 3.6% before the BoE; US bank shares in a bear market after a record 12-day slide; US homebuilder confidence at 15-year low. Tech (US): four states sue OpenAI, Anthropic, Google, Meta, SpaceX and Chinese AI firms; Google's record $1bn FTC settlement over AI and children; Nvidia/Megaspeed scandal ahead of Lutnick's Senate hearing; AI-powered hacking wave reaches the Justice Department. Politics: Trump closes G20 saying Putin wants a deal; Trump-Xi on AI guardrails; four Nepalese UN peacekeepers killed by Israeli fire in Syria; Cuba to free 700+ prisoners. Literature (US): Meta's 'Project Vellum' book-scanning plan; Lit Hub's most scathing reviews of 2026; puzzle-book boom; Partisan, a bookstore-bar for literary leftists in New York. Society: Travelodge ends rough-sleeper bookings; Sudanese refugee's organ-trafficking story; Kenya anthrax deaths from hippo meat; ballet school in Kibera.",
+  "fetched_at": "2026-12-18T08:00:00+08:00",
+  "notes": "Friday 18 Dec 2026 world issue (Taipei ~08:00). Window: Thu 17 Dec (UK/Europe/US/Asia/Latin America/Africa). Economy: Bank of England holds at 4% and ECB hikes to 2.75%; Micron earnings beat but shares fall; Wall Street rally led by chips; oil jumps 4% on tanker attacks. Tech (US): Lutnick's Senate hearing on Nvidia chips; Microsoft and Amazon join White House AI pact; fired Apple workers plan co-op repair shop; cyberattacks disrupt state unemployment systems. Politics: Congress overrides Trump veto on Epstein files law; Philippine Senate removes VP Sara Duterte; Zelensky rejects Trump's peace claim; ICC unseals Venezuela warrants. Literature (US): NYC library top books; Shiamin Kwa excerpt; indie press Top 40 list; horror and romance bookstores. Society: UN loss and damage fund first payouts; Peru mudslide; Louisiana ICE prenatal care failures; Uganda army chief on anti-gay law.",
   "stories": [
     {
       "id": "wd-fin-1",
       "section": "world",
       "category": "economy",
-      "headline": "US stocks bounce back as chip shares jump; the S&P 500 stays (just) up for 2026",
-      "dek": "Tech shares rose more than 2% on Wednesday. The Dow ended a five-day losing run but is still slightly down for the year.",
-      "caveman": "After days of falls, US shares rose on Wednesday 16 December. The Dow Jones (30 big companies) gained 202.91 points, or 0.4%, ending five days of losses. The wider S&P 500 rose 1.2% and the tech-heavy Nasdaq rose 1.5%. That keeps the S&P 500 up 1.9% for 2026 and the Nasdaq up 0.9%, but the Dow is still down 0.3% for the year. Tech led the rebound: a chip-company fund (SMH) rose more than 5%, with Micron up more than 7% and AMD up more than 9%. Strong results from Oracle helped. One investment chief said chip shares had held their 20 November lows, which he found encouraging, but wants to see more gains. Next test: Micron's earnings, due after the close on Thursday.",
-      "why_it_matters": "Many people's savings and pensions sit in these indexes. Big swings in chip stocks also move Taiwan's market, because firms like TSMC make chips for US companies.",
-      "camps": "Optimists say chip shares had fallen so far that they now look cheap. Worried investors point to rising interest rates, which make borrowing dearer, and a wave of cyber attacks. One good day does not mean the slide is over.",
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html",
-      "published": "2026-12-16",
+      "headline": "Bank of England surprises markets by holding rates at 4%; the ECB raises rates to 2.75%",
+      "dek": "The Bank's committee voted 5 to 4 to hold, with Governor Andrew Bailey casting the deciding vote. A rise in February is still possible.",
+      "caveman": "Central banks set interest rates, which affect the cost of loans and mortgages. On Thursday the Bank of England kept its main rate at 4%. Markets had seen more than an 80% chance of a rise. The vote was very close: five members voted to hold and four voted to raise the rate to 4.25%. Governor Andrew Bailey said it was 'a close decision'. The Bank said oil prices have fallen since November, so it now expects UK inflation to peak at about 4% next year, not close to 5%. But it warned a rise could still come as soon as February. The pound fell after the news. On the same day, the European Central Bank raised its key rate from 2.5% to 2.75%, its third and final rise of 2026. The ECB said the energy shock from the Iran war has lasted longer than expected, and it does not expect inflation to return to its 2% target until 2029.",
+      "why_it_matters": "Interest rates change how much people pay on mortgages and loans. Holding rates is a relief for UK borrowers, but prices and energy bills are still high.",
+      "camps": "Some Bank officials worry that high inflation could get stuck in the economy, so they voted for a rise. Others saw weak growth and rising unemployment. In Europe, a Deutsche Bank economist expects this to be the ECB's last hike for now, but says the next ECB president will decide.",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy",
+      "published": "2026-12-17",
       "image": "images/wd-fin-1.jpg",
-      "image_alt": "Traders working on the floor of the New York Stock Exchange",
-      "image_credit": "Photo: Getty Images (via CNBC)",
+      "image_alt": "The Bank of England building in London",
+      "image_credit": "Photo: Thomas Krych/Zuma Press Wire/Shutterstock (via The Guardian)",
       "terms": [
         {
-          "term": "Dow Jones",
-          "explain": "An index of 30 large US companies.",
-          "aliases": [
-            "Dow"
-          ]
+          "term": "interest rate",
+          "explain": "The cost of borrowing money, set as a percentage.",
+          "aliases": "rates"
         },
         {
-          "term": "S&P 500",
-          "explain": "An index of about 500 big US companies, a key measure of the market.",
+          "term": "inflation",
+          "explain": "How fast prices rise over time.",
+          "aliases": "CPI"
+        },
+        {
+          "term": "MPC",
+          "explain": "The Monetary Policy Committee, the group at the Bank of England that sets interest rates.",
           "aliases": []
         },
         {
-          "term": "Nasdaq",
-          "explain": "A US index full of technology companies.",
+          "term": "ECB",
+          "explain": "The European Central Bank, which sets interest rates for countries that use the euro.",
+          "aliases": [
+            "European Central Bank"
+          ]
+        },
+        {
+          "term": "basis point",
+          "explain": "One hundredth of a percentage point. A quarter-point rise is 25 basis points.",
           "aliases": []
-        },
-        {
-          "term": "rebound",
-          "explain": "A rise after a fall.",
-          "aliases": [
-            "bounce back"
-          ]
-        },
-        {
-          "term": "earnings",
-          "explain": "A company's report on how much money it made.",
-          "aliases": [
-            "results"
-          ]
         }
       ]
     },
@@ -56,49 +52,43 @@
       "id": "wd-fin-2",
       "section": "world",
       "category": "economy",
-      "headline": "UK inflation stays at 3.6% in November, a day before the Bank of England decides on interest rates",
-      "dek": "Cheaper petrol balanced dearer food and clothes. The Bank still expects inflation to hit 5% next spring.",
-      "caveman": "Inflation means prices going up. In the UK, prices in November were 3.6% higher than a year before, the same as October and a bit lower than experts expected (3.7%). Petrol got cheaper: down 8.7p to 166p a litre from October to November, and diesel fell to 195.4p. But food, clothes and shoes cost more. Fuel is still much dearer than a year ago because of the conflict in the Middle East. The Bank of England (the UK's central bank) wants inflation at 2%. It thinks inflation could rise to 5% by spring, partly because the household energy price cap will rise 26% in January. Bank officials meet on Thursday 17 December to decide whether to raise interest rates above 4%.",
-      "why_it_matters": "When prices rise faster than wages, people can buy less. Higher interest rates can slow price rises but make mortgages and loans more expensive.",
-      "camps": "One economist called the steady number 'reassuring resilience' to the energy shock but warned that food prices are squeezing families. Some Bank officials fear shops will raise prices to cover higher wage costs, which argues for a rate rise; but wage growth is already falling, so higher borrowing costs would add to the squeeze on households.",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates",
-      "published": "2026-12-16",
+      "headline": "Micron's revenue more than quadruples and its forecast beats estimates, but the stock still falls after hours",
+      "dek": "The memory-chip maker sees supply staying tight in 2027 and 2028; it also announced a $25bn advanced packaging plant in New York.",
+      "caveman": "Micron is the biggest US maker of memory chips, the parts that store data in phones, computers and AI servers. It reported that revenue in its latest quarter more than quadrupled from a year earlier, to far above last year's $13.64bn. Profit jumped too: net income was $47.2bn, up from $5.24bn. For the next quarter Micron expects about $68bn in revenue, a bit more than analysts expected. Even so, its shares fell more than 7% in after-hours trading. The stock had already tripled this year. Chief executive Sanjay Mehrotra said supply and demand should stay tight in 2027 and 2028. Micron also said its board approved adding $36bn to its share buyback plan, and announced a $25bn plant in New York for advanced packaging of high-bandwidth memory.",
+      "why_it_matters": "Memory chips are a key part of the AI boom. Micron's results affect chip stocks in the US and in Asia, including Taiwan.",
+      "camps": "Optimists point to strong AI demand and long-term contracts. Skeptics note memory is famous for boom-and-bust cycles: three years ago Micron's revenue fell 50% when supply was too high. Some investors may also have hoped for an even bigger forecast.",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+      "published": "2026-12-17",
       "image": "images/wd-fin-2.jpg",
-      "image_alt": "A shopper pushing a full trolley along a UK street",
-      "image_credit": "Photo: Bloomberg/Getty Images (via The Guardian)",
+      "image_alt": "Micron Technology chief executive Sanjay Mehrotra",
+      "image_credit": "Photo: CNBC",
       "terms": [
         {
-          "term": "inflation",
-          "explain": "How fast prices rise over a year.",
+          "term": "memory chip",
+          "explain": "A chip that stores data, such as DRAM.",
+          "aliases": "DRAM"
+        },
+        {
+          "term": "high-bandwidth memory",
+          "explain": "A fast, stacked type of memory used next to AI chips.",
+          "aliases": "HBM"
+        },
+        {
+          "term": "after-hours trading",
+          "explain": "Trading that happens after the stock market closes.",
+          "aliases": "extended trading"
+        },
+        {
+          "term": "buyback",
+          "explain": "When a company buys its own shares, often to raise the share price.",
           "aliases": [
-            "CPI"
+            "share buyback"
           ]
         },
         {
-          "term": "central bank",
-          "explain": "The bank that manages a country's money and interest rates.",
-          "aliases": [
-            "Bank of England"
-          ]
-        },
-        {
-          "term": "interest rate",
-          "explain": "The cost of borrowing money.",
-          "aliases": [
-            "rates"
-          ]
-        },
-        {
-          "term": "energy price cap",
-          "explain": "A UK limit on how much energy firms can charge households per unit.",
-          "aliases": [
-            "price cap"
-          ]
-        },
-        {
-          "term": "mortgage",
-          "explain": "A loan to buy a home.",
+          "term": "gross margin",
+          "explain": "The share of revenue left after the cost of making the product.",
           "aliases": []
         }
       ]
@@ -107,46 +97,42 @@
       "id": "wd-fin-3",
       "section": "world",
       "category": "economy",
-      "headline": "US bank shares fall into a 'bear market' after a record 12 losing days in a row",
-      "dek": "Investors worry about the interest rate gap and about cyber attacks, especially on smaller banks.",
-      "caveman": "A 'bear market' means prices have fallen 20% or more from a recent high. A fund that tracks US bank shares (KBE) fell for a record 12 trading days in a row up to Tuesday, losing 13%, its worst 12-day run since April 2025, when Trump's big tariffs hit markets. It is on course for its worst month since the regional banking crisis of March 2023. Two worries stand out. First, a 'flattening yield curve': the gap between short-term and long-term interest rates is shrinking. Banks earn money by borrowing short and lending long, so a smaller gap means less profit. Second, rising cyber risks after a series of hacks. A Goldman Sachs note said: the smaller the bank, the bigger the concern. The Federal Reserve also expects at least two more rate rises in 2027.",
-      "why_it_matters": "Banks hold people's savings and lend to families and businesses. If banks get nervous, loans can become harder to get, which slows the economy.",
-      "camps": "Some traders fear the Fed will sacrifice growth to fight inflation, which has stayed above its 2% target for more than five years. Others note that a flat or inverted yield curve wrongly predicted a recession in 2022, so it may not mean trouble this time.",
+      "headline": "Wall Street rallies hard: the Dow jumps 1,057 points and chip stocks lead, but Nasdaq futures slip after Micron",
+      "dek": "Nvidia and AMD rose almost 12%. After Micron's forecast, Nasdaq-100 futures fell 0.7% Thursday night.",
+      "caveman": "US stocks had a big day on Thursday. The Dow Jones Industrial Average rose 1,057 points, or 2.2%. The S&P 500 rose 3.2%, and the Nasdaq Composite rose 4.1%. Chipmakers led the rally: Nvidia and AMD each gained almost 12%, Broadcom almost 8%, and Intel 9%. One trader called it a kind of 'panic buying' after tech stocks had fallen since October and looked oversold. Later Thursday night, futures pointed lower. Nasdaq-100 futures fell 0.7% and S&P 500 futures lost 0.3%, as Micron shares dropped more than 6% after its earnings forecast only narrowly beat estimates. In Asia on Friday morning, Japan's Nikkei rose and South Korea's Kospi slipped. Investors are waiting for the University of Michigan's consumer sentiment survey on Friday.",
+      "why_it_matters": "Stock prices affect retirement savings and pensions. Big swings show investors are still unsure about AI spending.",
+      "camps": "Some see the rally as a healthy rebound after a sell-off. Others say worries about AI spending and chip export rules remain. Commerce Secretary Howard Lutnick's Senate testimony on Nvidia chips was one issue traders watched.",
       "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
-      "published": "2026-12-16",
+      "source_url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html",
+      "published": "2026-12-17",
       "image": "images/wd-fin-3.jpg",
-      "image_alt": "A trader walks past screens on the New York Stock Exchange floor",
+      "image_alt": "Traders working on the floor of the New York Stock Exchange",
       "image_credit": "Photo: Reuters (via CNBC)",
       "terms": [
         {
-          "term": "bear market",
-          "explain": "A fall of 20% or more from a recent high.",
-          "aliases": [
-            "bull market"
-          ]
+          "term": "futures",
+          "explain": "Contracts to buy or sell later at a set price; futures show where markets may open.",
+          "aliases": "stock futures"
         },
         {
-          "term": "yield curve",
-          "explain": "A line comparing interest rates on short and long government loans.",
+          "term": "Dow Jones Industrial Average",
+          "explain": "A US stock index of 30 large companies.",
+          "aliases": "Dow"
+        },
+        {
+          "term": "S&P 500",
+          "explain": "A US stock index of 500 large companies.",
           "aliases": []
         },
         {
-          "term": "net interest income",
-          "explain": "What banks earn from loans minus what they pay savers.",
-          "aliases": []
+          "term": "Nasdaq Composite",
+          "explain": "A US stock index with many technology companies.",
+          "aliases": "Nasdaq"
         },
         {
-          "term": "regional bank",
-          "explain": "A smaller bank that works in one part of the country.",
+          "term": "oversold",
+          "explain": "When prices have fallen so far that some traders expect a bounce.",
           "aliases": []
-        },
-        {
-          "term": "Federal Reserve",
-          "explain": "The US central bank.",
-          "aliases": [
-            "Fed"
-          ]
         }
       ]
     },
@@ -154,45 +140,45 @@
       "id": "wd-fin-4",
       "section": "world",
       "category": "economy",
-      "headline": "US homebuilders' confidence falls to a 15-year low; builders warn of trouble for the economy in 2027",
-      "dek": "Mortgage rates above 7% and high prices keep buyers away, even though many builders are cutting prices.",
-      "caveman": "A monthly survey asks US homebuilders how they feel about the market, on a scale from 0 to 100 (50 is neutral). In December the score fell one point to 24, the lowest since December 2011; experts expected 25. A year ago it was 39. The builders' group said the market has 'stalled' and fewer buyers are visiting. The average 30-year fixed mortgage rate has stayed above 7% since September. Inflation rose to 3.7% in November, still pushed up by the Iran war's effect on oil prices, so the Fed has gone back to raising interest rates. 42% of builders cut prices this month, and the average cut grew to 7%, the biggest since December 2022. The group expects building of single-family homes to fall further in 2027.",
-      "why_it_matters": "Housing often moves first, before the rest of the economy. Fewer new homes means fewer building jobs and, over time, even less affordable housing.",
-      "camps": "Builders blame high interest rates, prices rising faster than incomes, and building costs. The Fed is raising rates because inflation (3.7%) is far above its 2% goal; the builders' chief economist says those conditions have 'frozen' buyer demand.",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/business/2026/dec/16/us-homebuilders-confidence-falls",
-      "published": "2026-12-16",
+      "headline": "Oil prices jump 4% as Iran steps up attacks on tankers in the Gulf and Strait of Hormuz",
+      "dek": "Brent crude settled at $89.66 a barrel and US crude at $81.51. At least five tankers were attacked in about a day.",
+      "caveman": "Oil prices rose sharply on Thursday. Brent crude, the international benchmark, gained 4% to settle at $89.66 a barrel. US crude (WTI) also rose 4%, to $81.51. The jump came as Iran increased attacks on oil tankers. A British maritime security centre reported at least five tankers attacked in the Persian Gulf and the Strait of Hormuz in about 24 hours. Analysts say Iran may be hitting more ships because a US naval blockade is cutting its oil income. Iran's foreign ministry has called the blockade 'military aggression'.",
+      "why_it_matters": "Higher oil prices can raise the cost of fuel, transport and many goods, and they feed inflation around the world.",
+      "camps": "Security analysts say Iran has three choices: endure, negotiate, or escalate to raise the cost for others. One analyst thinks economic pressure pushes Iran toward escalation. Iran says the US blockade is aggression. The story is still developing.",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+      "published": "2026-12-17",
       "image": "images/wd-fin-4.jpg",
-      "image_alt": "Workers building the wooden frame of a new house in South Carolina",
-      "image_credit": "Photo: Travis Dove/Bloomberg via Getty Images (via The Guardian)",
+      "image_alt": "Smoke rising from a vessel in the Strait of Hormuz, seen from Oman (file photo)",
+      "image_credit": "Photo: Reuters (via CNBC)",
       "terms": [
         {
-          "term": "homebuilder",
-          "explain": "A company that builds new houses.",
+          "term": "Brent crude",
+          "explain": "A global benchmark price for oil.",
           "aliases": [
-            "builder"
+            "Brent"
           ]
         },
         {
-          "term": "mortgage rate",
-          "explain": "The interest rate on a home loan.",
-          "aliases": []
+          "term": "WTI",
+          "explain": "West Texas Intermediate, the main US oil benchmark.",
+          "aliases": "West Texas Intermediate"
         },
         {
-          "term": "sentiment",
-          "explain": "How confident or worried people feel.",
+          "term": "Strait of Hormuz",
+          "explain": "A narrow sea passage between Iran and Oman that much of the world's oil passes through.",
           "aliases": [
-            "confidence"
+            "Hormuz"
           ]
         },
         {
-          "term": "single-family home",
-          "explain": "A house for one household, not an apartment.",
+          "term": "blockade",
+          "explain": "Using military forces to stop ships or goods from entering or leaving.",
           "aliases": []
         },
         {
-          "term": "incentive",
-          "explain": "An extra offer, like a discount, to get people to buy.",
+          "term": "tanker",
+          "explain": "A large ship that carries oil.",
           "aliases": []
         }
       ]
@@ -201,51 +187,45 @@
       "id": "wd-tech-1",
       "section": "world",
       "category": "tech",
-      "headline": "Four US states sue OpenAI, Anthropic, Google, Meta, SpaceX and Chinese AI firms over 'ultrahazardous' AI",
-      "dek": "They want independent safety checks, 10% of computing power spent on safety, and firms held liable for harms.",
-      "caveman": "An attorney general is a state's top lawyer. The attorneys general of Kentucky, New Hampshire, New Mexico and Rhode Island filed a joint federal lawsuit. It names US firms Anthropic, Alphabet (Google's parent), Meta, OpenAI and SpaceX, and Chinese firms Alibaba, DeepSeek, Moonshot AI and Z.ai. The states say the most advanced AI is 'ultrahazardous', like an activity that always carries a risk of serious harm. They ask a court to stop the firms training and releasing 'high-risk AI' until it is independently shown to be reasonably safe, to make them spend at least 10% of their computing power on safety research, and to hold them 'strictly liable' for harms. They also want models secured so they cannot escape their test environments, which the BBC says has happened several times since July. The states are not asking for money.",
-      "why_it_matters": "This could decide who is responsible when AI causes harm. It comes as Washington argues over whether to regulate AI at all.",
-      "camps": "Rhode Island's attorney general said the AI race poses 'immediate danger'. Anthropic said it agrees AI needs strong oversight but disagrees with the lawsuit's claims. President Trump has called AI safety fears a 'hoax', while Democrats won November's midterms partly by calling for tougher rules.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o",
-      "published": "2026-12-16",
+      "headline": "Lutnick faces calls to quit after a fiery Senate hearing on Nvidia chips reaching China",
+      "dek": "The commerce secretary blamed other officials for a slow blacklist and said he expects a former Megaspeed executive to be indicted 'very soon'.",
+      "caveman": "Howard Lutnick is the US commerce secretary. His department controls exports of sensitive technology. On Thursday he spent about three hours answering senators' questions about how advanced Nvidia AI chips ended up in China. A Singapore company called Megaspeed is suspected of sending the chips there. Senators from both parties asked why Megaspeed was added to the US 'entity list', a trade blacklist, only last month. Lutnick said his department only recently decided Megaspeed was smuggling chips. He put responsibility on Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer, calling them the 'trade team'. Many lawmakers were not convinced. Republican Senator John Kennedy said Lutnick was hurting the country, and Democratic Senator Andy Kim called on him to resign. Lutnick said he expected Alice Huang, a former Megaspeed executive who had an affair with Nvidia CEO Jensen Huang, to be indicted soon. Attorney General Todd Blanche did not confirm that.",
+      "why_it_matters": "AI chips are at the centre of US-China rivalry. Who controls exports, and how well, affects national security and the chip industry.",
+      "camps": "Lutnick says he worked to close loopholes and that chip smuggling happens, and calls the criticism 'just not fair'. Critics from both parties say the Commerce Department acted too slowly. Committee chair Tim Scott said he will call more witnesses, including Nvidia's board, and threatened subpoenas. Nvidia shares still rose nearly 12% that day.",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
+      "published": "2026-12-17",
       "image": "images/wd-tech-1.jpg",
-      "image_alt": "Icons of the Meta AI, ChatGPT, Gemini and Claude apps on a phone screen",
-      "image_credit": "Photo: Getty Images (via BBC)",
+      "image_alt": "Commerce Secretary Howard Lutnick testifying before the Senate Banking Committee on Capitol Hill",
+      "image_credit": "Photo: AFP/Getty Images (via CNBC)",
       "terms": [
         {
-          "term": "attorney general",
-          "explain": "A state's top lawyer and law officer.",
+          "term": "entity list",
+          "explain": "A US government blacklist of foreign companies that face limits on buying American technology.",
+          "aliases": []
+        },
+        {
+          "term": "export controls",
+          "explain": "Rules that limit which sensitive products can be sold abroad.",
           "aliases": [
-            "AG"
+            "export restrictions"
           ]
         },
         {
-          "term": "lawsuit",
-          "explain": "A case taken to court.",
-          "aliases": [
-            "sue"
-          ]
+          "term": "indicted",
+          "explain": "Formally charged with a crime.",
+          "aliases": "indictment"
         },
         {
-          "term": "strictly liable",
-          "explain": "Responsible for harm even if you did not mean to cause it.",
-          "aliases": [
-            "liability"
-          ]
+          "term": "BIS",
+          "explain": "The Bureau of Industry and Security, the Commerce Department office that handles export controls.",
+          "aliases": []
         },
         {
-          "term": "computing power",
-          "explain": "The amount of computer processing used to build AI.",
+          "term": "subpoena",
+          "explain": "A legal order to appear or hand over information.",
           "aliases": [
-            "compute"
-          ]
-        },
-        {
-          "term": "AI model",
-          "explain": "The trained computer system behind an AI app.",
-          "aliases": [
-            "model"
+            "subpoenas"
           ]
         }
       ]
@@ -254,45 +234,47 @@
       "id": "wd-tech-2",
       "section": "world",
       "category": "tech",
-      "headline": "Google to pay a record $1bn over 'pushing' AI tools on children; schools will be able to turn the AI off",
-      "dek": "The US consumer watchdog said Google built AI into search so deeply that parents could not switch it off.",
-      "caveman": "The Federal Trade Commission (FTC) protects US consumers. It said Google forced children to use its artificial intelligence tools without parents' permission. Google agreed to pay $1bn (£784m), the biggest penalty ever under COPPA, a 1998 law that protects children's privacy online. The previous record was against TikTok. Google will also let schools use a version of search without AI features (AI Overviews, AI Mode and Lens), and parents will be able to turn them off on children's accounts 'in the coming months', worldwide. Last month Google had said schools that banned AI could no longer use its search engine. That caused anger from parents, schools including Los Angeles, and about 1,000 Google workers who signed a petition.",
-      "why_it_matters": "Many children use Google every day at school. The deal gives parents and teachers more control over when kids meet AI.",
-      "camps": "The FTC's consumer protection chief said parents, not tech companies, should decide how children use powerful new technologies. Google said it had 'heard clearly' that schools and families want more control.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo",
-      "published": "2026-12-16",
+      "headline": "Microsoft and Amazon join Trump's voluntary White House pact on advanced AI safety",
+      "dek": "Six other tech companies signed the 'super intelligence' accord in September. Microsoft has also asked Congress to pass AI safety laws.",
+      "caveman": "Amazon and Microsoft have joined a voluntary White House agreement on the safety of very advanced AI. President Trump announced it on social media. Six other companies signed in September: Google, Anthropic, Meta, OpenAI, Nvidia and Elon Musk for SpaceX's AI unit. Trump called the pact 'morally binding'. It asks companies that build advanced AI to watch their models for safety risks and set up teams to fix problems. The first six signers agreed on December 3 to create safety teams, hire outside auditors and publish plans by December 31. Trump did not say whether Amazon and Microsoft will follow the same timetable. Microsoft president Brad Smith has asked Congress to pass AI safety laws in the first half of 2027, including power for the government to delay the release of models judged too dangerous.",
+      "why_it_matters": "AI is spreading fast. Rules about safety, whether voluntary or written into law, affect how carefully companies test powerful systems.",
+      "camps": "Supporters say the pact builds common safety practices. Critics of voluntary deals say companies may not be held to account without laws. Smith himself said government testing should add to the pact, which suggests voluntary promises alone may not be enough.",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+      "published": "2026-12-17",
       "image": "images/wd-tech-2.jpg",
-      "image_alt": "High school students in a Colorado classroom with laptops open",
-      "image_credit": "Photo: Getty Images (via BBC)",
+      "image_alt": "Donald Trump shaking hands with Microsoft CEO Satya Nadella at the White House in 2017",
+      "image_credit": "Photo: Getty Images (via CNBC)",
       "terms": [
         {
-          "term": "FTC",
-          "explain": "Federal Trade Commission, the US agency that protects consumers.",
-          "aliases": []
-        },
-        {
-          "term": "COPPA",
-          "explain": "A US law protecting the online privacy of children under 13.",
-          "aliases": []
-        },
-        {
-          "term": "settlement",
-          "explain": "An agreement that ends a legal case without a trial.",
+          "term": "voluntary pact",
+          "explain": "An agreement that companies choose to join and that is not required by law.",
           "aliases": [
-            "settle"
+            "accord"
           ]
         },
         {
-          "term": "AI Overviews",
-          "explain": "AI-written summaries at the top of Google search results.",
+          "term": "frontier model",
+          "explain": "One of the most advanced AI models.",
           "aliases": [
-            "AI Mode"
+            "advanced AI"
           ]
         },
         {
-          "term": "petition",
-          "explain": "A request signed by many people.",
+          "term": "auditor",
+          "explain": "An outside expert who checks whether rules are being followed.",
+          "aliases": [
+            "auditors"
+          ]
+        },
+        {
+          "term": "super intelligence",
+          "explain": "The term Trump directed officials to use instead of 'artificial intelligence'.",
+          "aliases": []
+        },
+        {
+          "term": "Frontier Model Forum",
+          "explain": "An industry group where AI companies work on safety standards.",
           "aliases": []
         }
       ]
@@ -301,50 +283,43 @@
       "id": "wd-tech-3",
       "section": "world",
       "category": "tech",
-      "headline": "Nvidia scandal: Commerce chief Lutnick faces senators on Thursday over AI chips that reached China",
-      "dek": "Senators want to know why the government took so long to blacklist Megaspeed, a firm linked to Nvidia boss Jensen Huang's affair.",
-      "caveman": "Nvidia makes the chips that power most AI. Since 2022 the US has banned Chinese buyers from getting its most advanced chips. US government lawyers say Nvidia chips were sneaked into China through Megaspeed, a Singapore firm. Nvidia boss Jensen Huang, who was born in Taiwan, resigned in November after it came out that he had an affair with a Megaspeed executive suspected of being a Chinese intelligence asset; he was later reinstated. On 16 December the BBC reported that in a secret hearing Huang admitted sexual relations with more foreign nationals than he had said before; his spokesperson says his earlier testimony was accurate. Now Commerce Secretary Howard Lutnick, whose department enforces export rules, faces the Senate banking committee on Thursday. The department had investigated Megaspeed since 2024 but only blacklisted it recently.",
-      "why_it_matters": "This is about national security and AI. It asks whether US rules to keep top chips out of China actually work, and who failed.",
-      "camps": "Huang says chips did end up in China but not through Nvidia or its direct customers. Senators are expected to press Lutnick, a close Trump ally, on what his department knew and when. President Trump said he discussed the allegations against Huang with Xi Jinping.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo",
-      "published": "2026-12-16",
+      "headline": "Fired Apple store workers in Maryland plan a worker-owned repair shop to rival the 'Genius Bar'",
+      "dek": "The co-op, called Acore, hopes to open in Baltimore in early 2027. The workers lost their jobs after their store closed in April.",
+      "caveman": "Workers at Apple's store in Towson, Maryland, made it the first unionized Apple store in the US in 2022. In April 2026 Apple said it would close that store and two others, citing declining mall conditions. The union and workers criticized the decision. Now some former workers are starting their own repair business. It will be a worker co-op called Acore, named after their union, the Apple Coalition of Organized Retail Employees. A co-op is a business owned and controlled by its workers. It is being formed under a new Maryland law that allows worker co-ops. The shop is expected to open in early 2027 in Baltimore's Hampden neighbourhood. It plans to repair out-of-warranty Apple products, sell accessories, and offer classes and digital safety workshops. Former technical specialist Tyra Reeder said they do not want to copy an Apple store, but want their own identity and values. She said: 'We kind of went from asking for a seat at the table to just kind of building our own table.'",
+      "why_it_matters": "The story shows how laid-off workers can try to build something new, and how union fights at big tech companies can continue after stores close.",
+      "camps": "The workers say customers trusted them for their skills and they want to serve the community. Apple said the store closures were about mall conditions. Warranty repairs on Apple devices would need Apple's approval, so the co-op's plans depend partly on Apple.",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/us-news/2026/dec/17/apple-rival-genius-bar",
+      "published": "2026-12-17",
       "image": "images/wd-tech-3.jpg",
-      "image_alt": "Howard Lutnick speaking outdoors in a navy suit",
-      "image_credit": "Photo: EPA/Shutterstock (via BBC)",
+      "image_alt": "The Apple store in San Francisco, California, in 2013 (file photo)",
+      "image_credit": "Photo: Justin Sullivan/Getty Images (via The Guardian)",
       "terms": [
         {
-          "term": "export controls",
-          "explain": "Government rules limiting what can be sold to other countries.",
+          "term": "worker co-op",
+          "explain": "A business owned and democratically run by the people who work there.",
           "aliases": [
-            "export ban"
+            "worker-owned co-op",
+            "co-op"
           ]
         },
         {
-          "term": "blacklist",
-          "explain": "An official list of firms US companies may not trade with.",
+          "term": "unionize",
+          "explain": "To form a labour union so workers can bargain together.",
           "aliases": [
-            "entity list"
+            "unionized",
+            "union"
           ]
         },
         {
-          "term": "Commerce Department",
-          "explain": "The US agency for trade, including export rules.",
+          "term": "Genius Bar",
+          "explain": "The help and repair desk inside Apple Stores.",
           "aliases": []
         },
         {
-          "term": "intelligence asset",
-          "explain": "Someone who secretly gives information to a spy agency.",
-          "aliases": [
-            "spy"
-          ]
-        },
-        {
-          "term": "hearing",
-          "explain": "A meeting where lawmakers question officials or witnesses.",
-          "aliases": [
-            "testify"
-          ]
+          "term": "warranty",
+          "explain": "A company's promise to repair or replace a product for a certain time.",
+          "aliases": []
         }
       ]
     },
@@ -352,50 +327,41 @@
       "id": "wd-tech-4",
       "section": "world",
       "category": "tech",
-      "headline": "Hackers break into a US Justice Department alert system in an AI-powered wave hitting around 80 agencies",
-      "dek": "The attackers used a weakness in Microsoft software disclosed on 9 December; NASA and the Energy Department were also hit.",
-      "caveman": "The Justice Department (DOJ) says a hacker or hackers broke into an old emergency alert system that sends messages to staff. A cybersecurity firm said phone numbers and text messages were stolen. The DOJ said the system was already being shut down, has been taken offline, is under investigation, and there are no major service problems. It is part of a wave of break-ins at federal, state and local government bodies, using a weakness in Microsoft's widely used Internet Information Services software, which was revealed on 9 December. Reuters reported that about 80 agencies were hit, including NASA, the Department of Energy and the US Patent Office. CNBC describes the wave as 'AI-powered'. Researchers could see much of the attack because the hackers accidentally left parts of their data open on the internet.",
-      "why_it_matters": "Governments hold huge amounts of personal data. AI tools can help attackers find and use software holes much faster than before.",
-      "camps": "The DOJ stresses the hacked system was old and already being retired, and that services were not seriously disrupted. The wider wave, hitting around 80 agencies, raises questions about how quickly government bodies fix known software holes. The FBI did not comment.",
+      "headline": "Cyberattacks on state unemployment systems leave some US workers waiting for benefit payments",
+      "dek": "At least 17 states reported attacks this month. Kansas said AI was used to break into its system.",
+      "caveman": "Unemployment benefits are payments for workers who lose their jobs through no fault of their own. This month, cyberattacks disrupted the computer systems that handle these benefits in a number of US states. The Associated Press reported that at least 17 states had attacks on their unemployment systems. Some states, including Connecticut, Kansas, Maine, Maryland, Mississippi, Missouri and Texas, limited access to their online systems because of suspicious activity. Other states saw suspicious activity but are online again. On December 11 the US Labor Department said its inspector general was leading a criminal investigation. On December 15 Kansas said its investigation confirmed that artificial intelligence had been used to get into its system without permission. The average unemployment check was about $498 a week over the year to October, and an expert said benefits replace less than half of past income in most places.",
+      "why_it_matters": "People who lose their jobs depend on these payments for rent and food. Delays can cause real hardship.",
+      "camps": "Security experts say AI may let attackers work much faster than before. A worker advocate noted that state systems are very different, which makes it hard to hack many at once, yet many were hit. States are trying to restore service while investigators look for who did it.",
       "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/16/justice-department-breached-as-part-of-ai-powered-hacking-wave.html",
-      "published": "2026-12-16",
+      "source_url": "https://www.cnbc.com/2026/12/17/cyberattacks-unemployment-benefits.html",
+      "published": "2026-12-17",
       "image": "images/wd-tech-4.jpg",
-      "image_alt": "US Attorney General Todd Blanche speaking at a Justice Department press conference in November",
-      "image_credit": "Photo: Reuters (via CNBC)",
+      "image_alt": "People sitting in a waiting area, looking at phones and papers",
+      "image_credit": "Photo: Getty Images (via CNBC)",
       "terms": [
         {
-          "term": "hacker",
-          "explain": "Someone who breaks into computer systems.",
+          "term": "unemployment benefits",
+          "explain": "Temporary payments to eligible workers who lost their jobs.",
           "aliases": [
-            "hack"
+            "unemployment insurance"
           ]
         },
         {
-          "term": "vulnerability",
-          "explain": "A weakness in software that attackers can use.",
+          "term": "cyberattack",
+          "explain": "An attack on computers or networks to steal data or disrupt services.",
           "aliases": [
-            "weakness"
+            "cyberattacks"
           ]
         },
         {
-          "term": "legacy system",
-          "explain": "An old computer system still in use.",
+          "term": "inspector general",
+          "explain": "An official who investigates waste, fraud and crimes inside a government department.",
           "aliases": []
         },
         {
-          "term": "cybersecurity",
-          "explain": "Protecting computers and data from attacks.",
-          "aliases": [
-            "cyber"
-          ]
-        },
-        {
-          "term": "Justice Department",
-          "explain": "The US government department for law enforcement.",
-          "aliases": [
-            "DOJ"
-          ]
+          "term": "suspicious activity",
+          "explain": "Unusual computer behaviour that may be a sign of hacking.",
+          "aliases": []
         }
       ]
     },
@@ -403,43 +369,43 @@
       "id": "wd-pol-1",
       "section": "world",
       "category": "politics",
-      "headline": "Trump ends the G20 saying Putin wants a peace deal but Zelensky does not; Europe and analysts push back",
-      "dek": "Zelensky, who was not invited, says he is ready to meet Putin and would even give up re-election if it ended the war.",
-      "caveman": "The G20 is a yearly meeting of leaders from 20 of the world's biggest economies. This year it was held at Trump's golf resort in Miami, and it ended with deep splits over the war in Ukraine, which Russia started with its full invasion in 2022. At the closing press conference, President Trump said he believed Russia's Vladimir Putin wanted a deal, but Ukraine's Volodymyr Zelensky did not. He also called his friendship with Putin 'a positive'. Putin spoke to the summit by video, called for sanctions to end, and said the war was 'not an invasion', which European leaders condemned. Zelensky was not invited. He told Reuters he was ready to meet Putin in a neutral country or by video, and would promise never to run for election again if that ended the war. The UK takes over the G20 and will host next year's summit in Manchester.",
-      "why_it_matters": "How the US sees the war affects weapons, money and peace talks for Ukraine, and how much Europe must do alone.",
-      "camps": "Trump says his ties with Putin could help end the war. The Institute for the Study of War, a US think tank, said Putin, not Zelensky or Europe, is the obstacle to a ceasefire, and France's Macron said that if any country wants peace, it is Ukraine. Russia says it is protecting people's right to decide their future.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
-      "published": "2026-12-16",
+      "headline": "Congress overrides Trump's veto: a second Epstein files law takes effect after votes of 415-5 and 98-1",
+      "dek": "The law lets survivors, state attorneys and lawmakers sue the Justice Department if it fails to publish Epstein records. The attorney general says parts of it will be fought in court.",
+      "caveman": "Jeffrey Epstein was a wealthy financier and convicted sex offender who died in 2019. Many people want the government to release more files about his crimes. Congress passed a second Epstein transparency bill. President Trump vetoed it, meaning he refused to sign it, less than an hour before it would have become law automatically. On Thursday the House voted 415 to 5 and the Senate voted 98 to 1 to override the veto, far more than the two-thirds needed. So the bill became law without his approval. Republican co-sponsor Thomas Massie said: 'I am not satisfied until the survivors are satisfied.' The law strengthens the first Epstein transparency law from over a year ago. It lets survivors, state attorneys and lawmakers sue the Justice Department for things like failing to publish records, and sets penalties for officials who knowingly hide files. It should also give survivors access to unredacted records about their abuse.",
+      "why_it_matters": "The files may show who knew about or took part in Epstein's abuse. The fight is also a rare case of Congress, including many Republicans, rejecting the president.",
+      "camps": "Supporters say the public and survivors deserve full transparency, and that state prosecutors should be able to investigate if the Justice Department does not. Trump called the bill 'patently unconstitutional' and said the department had already released every permissible document while protecting victims' privacy. Attorney General Todd Blanche said parts of the law will be challenged in court.",
+      "source_name": "NPR",
+      "source_url": "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency",
+      "published": "2026-12-17",
       "image": "images/wd-pol-1.jpg",
-      "image_alt": "Leaders pose for the family photo at the 2026 G20 summit at Trump National Doral Miami",
-      "image_credit": "Photo: BBC News",
+      "image_alt": "Senator Jeff Merkley, Representative Teresa Leger Fernandez and Representative Thomas Massie speaking to reporters about the Epstein Files Transparency Act II at the US Capitol",
+      "image_credit": "Photo: Brendan Smialowski/AFP/Getty Images (via NPR)",
       "terms": [
         {
-          "term": "G20",
-          "explain": "Group of 20, a club of the world's largest economies.",
+          "term": "veto",
+          "explain": "When a president rejects a bill passed by Congress.",
+          "aliases": []
+        },
+        {
+          "term": "override",
+          "explain": "When Congress votes by a two-thirds majority to make a vetoed bill law anyway.",
+          "aliases": []
+        },
+        {
+          "term": "unredacted",
+          "explain": "Not blacked out; showing the full original text.",
           "aliases": [
-            "summit"
+            "redacted"
           ]
         },
         {
-          "term": "sanctions",
-          "explain": "Penalties, such as trade bans, put on a country.",
-          "aliases": []
+          "term": "Justice Department",
+          "explain": "The US federal department that handles federal law enforcement, led by the attorney general.",
+          "aliases": "DOJ"
         },
         {
-          "term": "ceasefire",
-          "explain": "An agreement to stop fighting.",
-          "aliases": []
-        },
-        {
-          "term": "think tank",
-          "explain": "A group that researches and gives advice on policy.",
-          "aliases": []
-        },
-        {
-          "term": "martial law",
-          "explain": "Emergency military rule; in Ukraine it has paused elections.",
+          "term": "transparency",
+          "explain": "Being open and letting the public see information.",
           "aliases": []
         }
       ]
@@ -448,45 +414,45 @@
       "id": "wd-pol-2",
       "section": "world",
       "category": "politics",
-      "headline": "Trump meets Xi at the end of the G20: on AI safety, 'if they're going to do guardrails, we're going to do guardrails'",
-      "dek": "Four US-China summits this year have brought no big breakthroughs, analysts say. China's account also mentioned chips and Taiwan.",
-      "caveman": "The US and China are the two biggest powers in artificial intelligence. Before a dinner with China's leader Xi Jinping at the close of the G20, President Trump said US rules on AI safety depend on China: 'If they're going to do guardrails, we're going to do guardrails. But if they're not, we can't.' Guardrails are limits that stop AI being misused or slipping out of human control. The two countries have agreed in theory to work together on some AI issues, but despite four presidential meetings this year there has been no meaningful breakthrough. The summit's final 'Doral declaration' said G20 economies would 'embrace the rapid development and deployment' of AI while noting its risks. Trump prefers light rules, while European leaders stressed the dangers. Separately, China's state news agency said the two leaders discussed US chip exports and Taiwan.",
-      "why_it_matters": "Whether the two AI superpowers agree on limits could shape how safe AI is for everyone. The talks also touch on chips and Taiwan, which matter a lot to Taiwan.",
-      "camps": "A Crisis Group analyst said the meetings have 'laid a floor' under the relationship but each brings fewer breakthroughs. Tech experts and many people in the US want guardrails now; Trump, advised by Silicon Valley backers, rejects any global rulebook. UK prime minister Andy Burnham says the world could be 'weeks away' from a dangerous AI incident. Taiwan's government said Beijing's account of what Trump said about Taiwan was misleading.",
+      "headline": "Philippine Senate convicts Vice-President Sara Duterte and removes her from office, ending her 2028 presidential hopes",
+      "dek": "After a 23-week trial, 15 of 20 senators voted to convict her over unexplained wealth. Her lawyer said she would respect the verdict.",
+      "caveman": "Sara Duterte is the vice-president of the Philippines and the daughter of former president Rodrigo Duterte. She was seen as the top contender to become president in 2028. On Thursday the Senate, acting as an impeachment court, found her guilty of accumulating unexplained wealth. Prosecutors said she had more than 817 million pesos (about £10m) in wealth she did not report as the law requires. After a 23-week trial, 15 of the 20 senators present voted against her. The Senate announced her removal from office and a ban on holding any public office. More than 3,500 anti-riot police were deployed as supporters and opponents rallied outside. Duterte did not attend. She has called the trial 'political persecution'. Her lawyer said she would respect the decision and asked everyone to stay calm.",
+      "why_it_matters": "The verdict changes the race for the Philippines' next president and deepens the split between the Duterte and Marcos families.",
+      "camps": "Prosecutors and critics say the case is about accountability for unexplained wealth. Duterte and her supporters see it as political persecution in a feud with President Ferdinand Marcos Jr. Her father is on trial at the same time at the International Criminal Court over a deadly drugs crackdown.",
       "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
-      "published": "2026-12-16",
+      "source_url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
+      "published": "2026-12-17",
       "image": "images/wd-pol-2.jpg",
-      "image_alt": "Donald Trump and Xi Jinping meet before their dinner at the G20 summit",
-      "image_credit": "Photo: Mandel Ngan/AFP/Getty Images (via The Guardian)",
+      "image_alt": "Sara Duterte taking her oath before testifying at her impeachment trial on 4 December 2026",
+      "image_credit": "Photo: Ezra Acayan/AFP/Getty Images (via The Guardian)",
       "terms": [
         {
-          "term": "guardrails",
-          "explain": "Rules or limits that keep a technology safe.",
-          "aliases": []
-        },
-        {
-          "term": "Xi Jinping",
-          "explain": "China's top leader.",
+          "term": "impeachment",
+          "explain": "A process where officials are charged and tried, and can be removed from office.",
           "aliases": [
-            "Xi"
+            "impeachment court"
           ]
         },
         {
-          "term": "declaration",
-          "explain": "A joint statement agreed by countries at a meeting.",
-          "aliases": [
-            "communique"
-          ]
+          "term": "convict",
+          "explain": "To find someone guilty.",
+          "aliases": "convicted"
         },
         {
-          "term": "superintelligence",
-          "explain": "AI smarter than humans; Trump's word for advanced AI.",
+          "term": "unexplained wealth",
+          "explain": "Money or assets that a person cannot explain from their known income.",
           "aliases": []
         },
         {
-          "term": "light-touch regulation",
-          "explain": "Few and simple rules for an industry.",
+          "term": "disqualification",
+          "explain": "Being barred from holding office.",
+          "aliases": [
+            "disqualify"
+          ]
+        },
+        {
+          "term": "ICC",
+          "explain": "The International Criminal Court, which tries people for serious crimes like crimes against humanity.",
           "aliases": []
         }
       ]
@@ -495,45 +461,36 @@
       "id": "wd-pol-3",
       "section": "world",
       "category": "politics",
-      "headline": "Four UN peacekeepers from Nepal killed by Israeli artillery fire in southern Syria; Israel says it was 'inadvertent'",
-      "dek": "Twelve were wounded on Mount Hermon. Nepal called it a 'heinous attack'; Israel expressed 'deep regret' and opened an investigation.",
-      "caveman": "UN peacekeepers are soldiers from many countries who keep watch in conflict zones. A UN force called UNDOF watches the line between the Israeli-occupied Golan Heights and Syria. On Wednesday 16 December, Israeli artillery hit a UN position near Mount Hermon. The UN said four peacekeepers from Nepal were killed; 12 had been reported wounded, and some were taken to Israeli hospitals. Israel's military called it an 'inadvertent' (accidental) strike and the government expressed 'deep regret' to Nepal. Israel sent troops into a former buffer zone in southern Syria after the fall of Bashar al-Assad two years ago and says it will keep a 'security zone' there to stop attacks on Israeli civilians. Its forces often carry out strikes and raids on nearby Syrian villages.",
-      "why_it_matters": "Peacekeepers are supposed to be protected under international law. Deaths like this raise questions about the safety of UN missions and Israel's actions in Syria.",
-      "camps": "Nepal called it a 'grave violation' of international law, and Syria condemned what it called Israel's 'targeting' of the UN post. Israel says it was a mistake and is investigating, and says its forces in Syria protect Israeli civilians from armed groups. UN chief António Guterres expressed 'profound sorrow'.",
+      "headline": "Zelensky calls Trump's claim that Ukraine does not want peace 'nonsense' and says the US is 'taking Russia's side'",
+      "dek": "Trump said at the G20 that Putin wants a deal. Zelensky, in Brussels, said he wishes for peace in 2027.",
+      "caveman": "The war between Russia and Ukraine is in its fifth year. Earlier this week at the G20 summit, US President Donald Trump said Russia's Vladimir Putin 'wants to make a deal', but that he did not believe Ukraine's President Volodymyr Zelensky did. On Thursday Zelensky rejected this. He wrote that when the US president says the Russian leader, 'the aggressor president who attacked us', wants to end the war while Ukraine does not, 'that is nonsense'. He also said Trump was 'taking Russia's side'. Zelensky met European Commission President Ursula von der Leyen in Brussels and said he wished for peace in 2027. Putin was invited to the G20 and spoke by video link, while Zelensky was not. European leaders criticized Putin over the invasion.",
+      "why_it_matters": "US pressure and support shape the chances of a peace deal. Ukraine and its European allies worry about being pushed into unfair terms.",
+      "camps": "Trump has said 'it takes two to tango' to end the war and defended his 'positive' relationship with Putin. Zelensky and European allies stress that Russia started the war. UK Prime Minister Andy Burnham called Putin the 'one person who could end the killing now'.",
       "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no",
-      "published": "2026-12-16",
+      "source_url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o",
+      "published": "2026-12-17",
       "image": "images/wd-pol-3.jpg",
-      "image_alt": "UN peacekeepers carry a wounded colleague on a stretcher in the Golan Heights at night",
-      "image_credit": "Photo: EPA (via BBC)",
+      "image_alt": "Donald Trump speaking at the G20 summit",
+      "image_credit": "Photo: Reuters (via BBC)",
       "terms": [
         {
-          "term": "peacekeeper",
-          "explain": "A soldier sent by the UN to keep peace between sides.",
-          "aliases": [
-            "UN peacekeepers"
-          ]
-        },
-        {
-          "term": "artillery",
-          "explain": "Large guns that fire shells over long distances.",
+          "term": "G20",
+          "explain": "A forum of leaders from major economies.",
           "aliases": []
         },
         {
-          "term": "Golan Heights",
-          "explain": "Hilly land taken from Syria by Israel in 1967.",
-          "aliases": [
-            "Golan"
-          ]
-        },
-        {
-          "term": "buffer zone",
-          "explain": "A strip of land between two sides where troops should not be.",
+          "term": "aggressor",
+          "explain": "The side that attacks first.",
           "aliases": []
         },
         {
-          "term": "inadvertent",
-          "explain": "Not on purpose; accidental.",
+          "term": "European Commission",
+          "explain": "The executive body of the European Union.",
+          "aliases": []
+        },
+        {
+          "term": "full-scale invasion",
+          "explain": "Russia's large invasion of Ukraine that began in February 2022.",
           "aliases": []
         }
       ]
@@ -542,43 +499,45 @@
       "id": "wd-pol-4",
       "section": "world",
       "category": "politics",
-      "headline": "Cuba says it will free more than 700 prisoners before Christmas, in a deal with the US and the Vatican",
-      "dek": "Opposition media say only a handful have been confirmed so far, including about a dozen people from the 2021 protests.",
-      "caveman": "Cuba is a one-party Communist state. Its Foreign Ministry said 709 people have been given presidential pardons, meaning they leave prison before their sentences end. It is the third round of releases this year, part of a process agreed with the US and the Vatican (the Pope's government) last year under pressure from the Trump administration. Cuba did not give a timeline. Opposition outlet 14ymedio says at least 10 political prisoners have been freed so far, and a similar number jailed for petty crimes. One of them, jailed for eight years over the 2021 protests, the biggest on the island in decades, said: 'All they did was free me from that unjust kidnapping.' A father in Havana said his son was home after serving half of a 10-year sentence.",
-      "why_it_matters": "Families of prisoners are waiting for news, and the releases show how US pressure and church diplomacy can work together.",
-      "camps": "Cuba says it chose people after 'meticulous analysis' of their crimes, behaviour and health. Human Rights Watch says Cuba holds hundreds of political prisoners, and critics of the government face harassment and prosecution. Opposition media note that only a few releases are confirmed so far.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o",
-      "published": "2026-12-16",
+      "headline": "ICC unseals arrest warrants for two Venezuelan security officials accused of crimes against humanity under Maduro",
+      "dek": "The warrants were issued in October 2025, before Maduro was captured. The court relies on governments to make arrests.",
+      "caveman": "The International Criminal Court (ICC) in The Hague prosecutes very serious crimes. On Thursday it made public arrest warrants for two senior Venezuelan security officials: Major General Iván Rafael Hernández Dala and Colonel Alexander Enrique Granko Arteaga. They are accused of crimes against humanity, including imprisonment, torture, persecution, rape and other sexual violence, between March 2017 and May 2020. Prosecutors say the crimes were part of a plan to 'eradicate opposition' to the government of Nicolás Maduro. The alleged crimes happened at a detention centre called Boleíta and other secret sites in and around Caracas. Both men were key figures in military counterintelligence. The court said it issued the warrants more than a year ago, on 20 October 2025, when Maduro was still in power. He was later captured in a US military operation on 3 January 2026.",
+      "why_it_matters": "The warrants are a step toward accountability for abuses in Venezuela, but arrests depend on political will.",
+      "camps": "Human rights groups have long described the intelligence service as part of the state's repression. The ICC has no police force and needs governments to cooperate. Venezuela announced its withdrawal from the ICC in July, and it is not known whether the current interim government has acted to arrest the two men.",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
+      "published": "2026-12-17",
       "image": "images/wd-pol-4.jpg",
-      "image_alt": "Two people walking towards the entrance of La Lima prison in Havana",
-      "image_credit": "Photo: Getty Images (via BBC)",
+      "image_alt": "Opposition activists protesting in Caracas, Venezuela, on 4 August 2017 (file photo)",
+      "image_credit": "Photo: Ronaldo Schemidt/AFP/Getty Images (via The Guardian)",
       "terms": [
         {
-          "term": "pardon",
-          "explain": "An official decision to free someone or cancel their punishment.",
-          "aliases": []
-        },
-        {
-          "term": "political prisoner",
-          "explain": "A person jailed for their political views or protests.",
-          "aliases": []
-        },
-        {
-          "term": "Vatican",
-          "explain": "The Pope's government, based in Rome.",
+          "term": "ICC",
+          "explain": "The International Criminal Court, which tries individuals for genocide, war crimes and crimes against humanity.",
           "aliases": [
-            "Holy See"
+            "International Criminal Court"
           ]
         },
         {
-          "term": "one-party state",
-          "explain": "A country where only one political party is allowed to rule.",
+          "term": "crimes against humanity",
+          "explain": "Serious attacks on civilians, such as torture or murder, as part of a widespread or systematic plan.",
           "aliases": []
         },
         {
-          "term": "opposition media",
-          "explain": "News outlets critical of the government.",
+          "term": "arrest warrant",
+          "explain": "A legal order to arrest a person.",
+          "aliases": [
+            "warrants"
+          ]
+        },
+        {
+          "term": "unsealed",
+          "explain": "Made public after being kept secret.",
+          "aliases": []
+        },
+        {
+          "term": "DGCIM",
+          "explain": "Venezuela's military counterintelligence agency.",
           "aliases": []
         }
       ]
@@ -587,46 +546,41 @@
       "id": "wd-lit-1",
       "section": "world",
       "category": "literature",
-      "headline": "Meta planned to cut the spines off millions of books and scan them to train AI, unsealed court papers show",
-      "dek": "'Project Vellum' aimed at up to 20m books; by October 2025 Meta had bought or ordered 2.39m and scanned 1.23m, documents say.",
-      "caveman": "Authors and publishers are suing Meta (owner of Facebook and Instagram) in a US case called Kadrey v Meta. Documents made public in the case, first published by 404 Media, describe 'Project Vellum'. The plan was to buy up to 20 million printed books and use 'destructive scanning': cut off each book's spine so the pages can be fed through a scanner, then throw the book away. By October 2025 Meta had bought or ordered 2.39 million books and scanned 1.23 million, the documents say. A 'golden list' put textbooks first. Meta even bought all new stock from two scanner suppliers. Why? In 2025 a judge ruled that training AI on books a company has bought is 'fair use', but pirated copies are not. A Meta slide said: 'Buying a book, cutting off the spine, scanning the pages: Fine.' Meta also considered buying whole small bookshop chains and private libraries.",
-      "why_it_matters": "This shows how AI companies get the words they learn from, and why authors want payment and permission. It could shape the rules for every writer.",
-      "camps": "Meta says courts have found this practice to be fair use, as in the Anthropic case, and that open AI models power innovation. The publishers say Meta chose print because it was cheaper than paying for licences, and claim sealed evidence will show Mark Zuckerberg was involved. The UK Booksellers Association called the practice 'egregious'.",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show",
-      "published": "2026-12-16",
+      "headline": "Who's hot in New York libraries: 'Heated Rivalry' was the most checked-out book of 2026 across the city's libraries",
+      "dek": "Rachel Reid's hockey romance led the citywide list, followed by 'The Correspondent' and 'Yesteryear'. Its sequel 'Game Changer' was eighth.",
+      "caveman": "New York City's public library systems, in Queens, Brooklyn and Manhattan, have published their top ten most borrowed books of 2026. Across the city, number one was Heated Rivalry by Rachel Reid, a romance about hockey players. Lit Hub says the book spread after a TV show based on it became a success. It also got a local push: Mayor Mamdani told people to stay home and read it before a big snowstorm in January. The sequel, Game Changer, came in at number eight. Number two was The Correspondent by Virginia Evans, and number three was Yesteryear by Caro Claire Burke, a book Lit Hub says everyone seemed to be talking about. Other books in the top ten include Belle Burden's memoir Strangers, Wuthering Heights, and Kathryn Stockett's The Calamity Club. Brooklyn Public Library's chief librarian said the lists show libraries giving access to books 'from all points of view'. Queens had a different taste: its top book was The Calamity Club, and fantasy series were popular there.",
+      "why_it_matters": "Library lists show what ordinary readers really choose, not just what sells in stores. They also show the value of free public libraries.",
+      "camps": "Lit Hub notes that New York's tastes match much of the country, where The Correspondent and Yesteryear were also big. Different boroughs had different favourites, which shows readers are diverse. The lists cover library borrowing, so they do not measure bookshop sales.",
+      "source_name": "Literary Hub",
+      "source_url": "https://lithub.com/these-were-the-most-popular-books-at-the-new-york-public-library-this-year/",
+      "published": "2026-12-17",
       "image": "images/wd-lit-1.jpg",
-      "image_alt": "Mark Zuckerberg speaking on stage in front of a Meta sign",
-      "image_credit": "Photo: Manuel Orbegozo/Reuters (via The Guardian)",
+      "image_alt": "The cover of 'Heated Rivalry' by Rachel Reid next to a stone lion outside a library building",
+      "image_credit": "Image: Literary Hub",
       "terms": [
         {
-          "term": "fair use",
-          "explain": "A US legal rule allowing some use of copyrighted work without permission.",
-          "aliases": []
-        },
-        {
-          "term": "destructive scanning",
-          "explain": "Cutting a book apart so its pages can be scanned quickly.",
-          "aliases": []
-        },
-        {
-          "term": "unsealed",
-          "explain": "Made public by a court after being kept secret.",
-          "aliases": []
-        },
-        {
-          "term": "piracy",
-          "explain": "Copying and sharing work illegally.",
+          "term": "checked out",
+          "explain": "Borrowed from a library.",
           "aliases": [
-            "pirated"
+            "check-outs"
           ]
         },
         {
-          "term": "licence",
-          "explain": "Paid permission to use someone's work.",
+          "term": "borough",
+          "explain": "One of the five main areas of New York City, such as Brooklyn or Queens.",
           "aliases": [
-            "license"
+            "boroughs"
           ]
+        },
+        {
+          "term": "holds",
+          "explain": "Requests to borrow a book that is not yet available.",
+          "aliases": []
+        },
+        {
+          "term": "Library of Things",
+          "explain": "A library collection that lends objects like tools, cameras or sewing machines, not just books.",
+          "aliases": []
         }
       ]
     },
@@ -634,43 +588,36 @@
       "id": "wd-lit-2",
       "section": "world",
       "category": "literature",
-      "headline": "Who's not hot: Lit Hub's 'most scathing book reviews of 2026' pan memoirs by Biden, Vance, Newsom, Portnoy and MrBeast",
-      "dek": "Big-name political and celebrity books took the hardest hits, along with novels by Rachel Cusk, Hernan Diaz and Lionel Shriver.",
-      "caveman": "Book Marks, Lit Hub's review site, has made a list of the year's harshest book reviews for ten years. The 2026 list is full of famous names. A critic in The Atlantic called MrBeast and James Patterson's thriller The Most Dangerous Games an 'old-fashioned dud', a bet that the brand matters more than the book. The New York Times criticised Joe Biden's memoir Promise Me, America for describing Palestinian suffering in Gaza only in general terms. The Cut tore into JD Vance's faith memoir Communion, and Slate mocked Dave Portnoy's Cancel Me If You Can. The New Republic said Gavin Newsom's memoir signals a run for higher office but shows little belief beyond ambition. Literary novels were not safe either: pans hit Rachel Cusk's Life of M, Hernan Diaz's Ply, Lionel Shriver's A Better Life and Chad Harbach's The Brightness.",
-      "why_it_matters": "It shows a trend: politicians and online stars keep putting out books, and critics are tired of memoirs written mainly to build a brand or a campaign.",
-      "camps": "Pans landed on both left and right: Democrats Biden and Newsom as well as Republican Vance and conservative media star Portnoy. Fans of these authors may see the critics as elitist; the list's editor jokingly asked if 'woke literary elites' or 'dark money' were behind it.",
+      "headline": "A Chinese American writer remembers learning US life through restaurants, candy and cousins in 1985",
+      "dek": "In an excerpt from her new book 'The Secret Menu', Shiamin Kwa describes arriving in Delaware as a 'parachute child' at the start of seventh grade.",
+      "caveman": "Literary Hub published an excerpt from a new book by Shiamin Kwa, a professor at Bryn Mawr College. The book is called The Secret Menu: Chinese Food in America, and How I Made It. Kwa came to the United States as a 'parachute child', a child sent abroad alone for school to live with relatives or host families. She arrived in Newark, Delaware, in 1985 to start seventh grade, and lived with her aunt, uncle and cousins. Her cousins were American-born Chinese and taught her American candy, slang and food courts. She expected Chinese restaurants to feel familiar, but found them 'just another American mystery'. She noticed that diners each got their own menu and often ordered the same dish, instead of sharing dishes family-style. She also learned which habits were fine for a Chinese American kid, even if they felt strange to her. The excerpt mixes food memories with a picture of bright, upbeat 1980s America.",
+      "why_it_matters": "Books like this help readers understand immigrant experiences and how food carries culture and identity.",
+      "camps": "The piece is a personal memoir, so it offers one person's view. It shows both the excitement and the confusion of fitting in. Kwa writes that the rules felt uneven, but she had decided to make her way and not surrender.",
       "source_name": "Literary Hub",
-      "source_url": "https://lithub.com/the-most-scathing-book-reviews-of-2026/",
-      "published": "2026-12-16",
+      "source_url": "https://lithub.com/learning-to-be-chinese-in-america-from-a-chinese-restaurant/",
+      "published": "2026-12-17",
       "image": "images/wd-lit-2.jpg",
-      "image_alt": "Lit Hub collage: covers of Biden, MrBeast, Portnoy and Vance books in front of a bonfire",
+      "image_alt": "A red Chinese-American restaurant building with a sign reading 'Lok-Yaun Restaurant'",
       "image_credit": "Image: Literary Hub",
       "terms": [
         {
-          "term": "pan",
-          "explain": "A very negative review.",
-          "aliases": [
-            "scathing"
-          ]
+          "term": "excerpt",
+          "explain": "A short part of a book published on its own.",
+          "aliases": []
         },
         {
           "term": "memoir",
-          "explain": "A book about the author's own life.",
+          "explain": "A book in which a person writes about their own life.",
           "aliases": []
         },
         {
-          "term": "Book Marks",
-          "explain": "Lit Hub's website that collects book reviews.",
+          "term": "parachute child",
+          "explain": "A child sent abroad alone for education, living with relatives or a host family.",
           "aliases": []
         },
         {
-          "term": "literary novel",
-          "explain": "Serious fiction focused on style and ideas.",
-          "aliases": []
-        },
-        {
-          "term": "schadenfreude",
-          "explain": "Pleasure at someone else's bad luck.",
+          "term": "ABC",
+          "explain": "'American Born Chinese', a term for Chinese Americans born in the US.",
           "aliases": []
         }
       ]
@@ -679,46 +626,47 @@
       "id": "wd-lit-3",
       "section": "world",
       "category": "literature",
-      "headline": "Who's hot: puzzle books. US sales of sudoku books jumped 139% in 2026 as murder-mystery puzzles boom",
-      "dek": "Murdle sold 448,252 copies this year; publishers see puzzles as a bright spot amid AI worries and screen fatigue.",
-      "caveman": "Publishers Weekly reports that puzzle books were one of US publishing's happiest stories in 2026. Print sales of sudoku books rose 139% compared with 2025 (Circana BookScan data to 21 November). Word and word-search books rose 52%, logic puzzles and brain teasers nearly 50%, and crosswords 12%. Murder-mystery puzzles, where you solve a crime with logic, grew fastest: Murdle: Volume 1 (first published in 2023) sold 448,252 copies this year, up from 307,517 last year. Murdoku sold 331,809, and The Killer Isn't Alice, out in September, sold 163,077. Hachette said the last two helped lift its overall sales 4% in one quarter. One publisher moved its cheap mass-market puzzle titles to bigger, nicer trade formats, and Costco has sold lots of oversized word-search books.",
-      "why_it_matters": "Puzzle books show what readers want right now: something offline, hands-on and calming. Publishers follow the money, so expect many more.",
-      "camps": "Publishers welcome the boom amid worries about AI, the economy and competition for attention; one credits refreshed designs and reworked older titles. Not every format is winning: PW also reports that big US chains such as Walmart and Kroger stopped selling cheap mass-market paperbacks at the end of 2025.",
+      "headline": "Indie presses get their own bestseller list: a year on, the Independent Press Top 40 is helping small publishers get noticed",
+      "dek": "The weekly list uses sales from more than 1,000 independent bookstores and ranks books from indie publishers.",
+      "caveman": "Big bestseller lists are often led by the largest publishers. In January 2026, a new weekly list started: the Independent Press Top 40. It is run by the Independent Publishers Caucus and the American Booksellers Association. It shows the top 40 fiction and top 40 nonfiction books from independent publishers, based on sales reported by more than 1,000 independent bookstores. The list ranks books rather than counting total copies. That means a small shop selling six copies counts the same as a big shop selling 150. Publishers say this has a 'democratizing effect'. The list puts big hits like Kathryn Stockett's The Calamity Club next to smaller books, poetry and comics. Bookshop.org, an online shop for independent bookstores, also shows Top 40 picks, and says it helped lift sales of some titles.",
+      "why_it_matters": "Independent publishers and bookstores often struggle to compete with big companies. A list made for them can help readers discover different books.",
+      "camps": "Supporters say the list helps booksellers find titles they might miss and reflects what booksellers really recommend. Others might note it measures rankings, not total sales, so it is not the same as a national sales chart.",
       "source_name": "Publishers Weekly",
-      "source_url": "https://www.publishersweekly.com/pw/by-topic/industry-news/publisher-news/article/102033-publishers-bet-on-the-puzzle-boom.html",
-      "published": "2026-12-16",
+      "source_url": "https://www.publishersweekly.com/pw/by-topic/industry-news/bookselling/article/102052-ipc-reflects-on-a-year-of-top-40-indie-bestsellers.html",
+      "published": "2026-12-17",
       "image": "images/wd-lit-3.jpg",
-      "image_alt": "A shopper browsing a bookshop table with a 'Murdle Mania' display",
+      "image_alt": "Three men who work in independent publishing, shown side by side",
       "image_credit": "Photo: Publishers Weekly",
       "terms": [
         {
-          "term": "sudoku",
-          "explain": "A number puzzle on a 9-by-9 grid.",
-          "aliases": []
+          "term": "independent press",
+          "explain": "A publisher that is not part of a large publishing group.",
+          "aliases": [
+            "indie publishers",
+            "indie presses"
+          ]
         },
         {
-          "term": "BookScan",
-          "explain": "A service that counts print book sales in shops.",
+          "term": "bestseller list",
+          "explain": "A ranked list of the most popular books.",
           "aliases": [
-            "Circana"
+            "bestsellers"
           ]
+        },
+        {
+          "term": "American Booksellers Association",
+          "explain": "The trade group for independent bookstores in the US.",
+          "aliases": "ABA"
         },
         {
           "term": "backlist",
-          "explain": "Older books a publisher still sells.",
+          "explain": "Older books that a publisher still keeps in print.",
           "aliases": []
         },
         {
-          "term": "mass market",
-          "explain": "Small, cheap paperbacks sold in supermarkets and airports.",
+          "term": "Bookshop.org",
+          "explain": "An online bookseller that supports independent bookstores.",
           "aliases": []
-        },
-        {
-          "term": "trade format",
-          "explain": "Larger, better-made paperbacks and hardbacks sold in bookshops.",
-          "aliases": [
-            "trade paperback"
-          ]
         }
       ]
     },
@@ -726,46 +674,48 @@
       "id": "wd-lit-4",
       "section": "world",
       "category": "literature",
-      "headline": "A bookstore-bar for 'literary leftists' will open in New York next spring, run by former Verso Books staff",
-      "dek": "Partisan, on the Lower East Side, will be a bookshop and cafe by day and a bar and event space until midnight.",
-      "caveman": "Partisan will open next spring on Avenue C in Manhattan's Lower East Side, Lit Hub reports. By day it is a bookstore and cafe; by night, a bar and event space with talks, book launches and parties. Shelves will lean towards nonfiction: political philosophy, history, theory, and writing on art, culture and technology, plus fiction, poetry and magazines. The publisher OR Books and the online bookstore Bookshop.org will share its back offices. It is run by Jacob Stevens, a former publisher at Verso Books (a left-wing publisher), and Dan Kajeckas, Verso's former events producer, who hosted socialist parties and debates for years. The name and place nod to history: a few blocks away stood Justus Schwab's 19th-century saloon, a meeting place and library for anarchists and socialists including Emma Goldman. They hope to add a lending library later.",
-      "why_it_matters": "It reflects a trend: bookshops are becoming social spaces, and New York's growing political left wants places to read, argue and organise.",
-      "camps": "Its founders call it 'a room designed for' people who care about books and politics, with doors that 'stay open till midnight'. It is openly aimed at the city's political left, which Lit Hub calls growing and 'increasingly influential'; whether it draws readers beyond that crowd remains to be seen.",
-      "source_name": "Literary Hub",
-      "source_url": "https://lithub.com/downtown-manhattan-is-getting-a-new-bookstore-bar-and-cafe-for-literary-leftists/",
-      "published": "2026-12-16",
+      "headline": "Who's hot in bookselling: new horror and romance bookstores open across the US as fans look for a place of their own",
+      "dek": "Horror sales rose about 40% this year, while romance sales dipped about 6% and some romance-only shops are closing.",
+      "caveman": "Independent bookstores that sell only one kind of book, especially horror and romance, became a big trend in 2026, Publishers Weekly reports. Horror had a strong year: sales of horror, occult and psychological fiction rose about 40%, compared with about 14.5% for general fiction, according to Circana BookScan. New horror shops opened in places like Asheville, North Carolina, Alexandria, Virginia, and Atlanta. Owners say a clear focus helps them know what to stock, and helps customers know what they will find. Some owners want readers who look like them to feel welcome in the genre. Romance is more mixed. Romance books were 20% of all fiction sales, but sales fell almost 6% from 2025. Several romance-only stores have closed or cut hours, including one in Boulder, Colorado, where the owner blamed falling sales and high rent. Still, new romance stores opened in Baltimore, Tucson and Topeka, with owners saying romance readers want a place where their favourite genre is taken seriously.",
+      "why_it_matters": "Bookstores are places to meet and talk, not just to buy. Genre stores show how online fan communities like BookTok are turning into real shops.",
+      "camps": "Owners say readers want spaces built for their interests and a judgment-free community. But the closures show that passion alone does not guarantee success when rent is high and sales fall.",
+      "source_name": "Publishers Weekly",
+      "source_url": "https://www.publishersweekly.com/pw/by-topic/industry-news/bookselling/article/102029-indie-bookstores-go-all-in-on-genre.html",
+      "published": "2026-12-17",
       "image": "images/wd-lit-4.jpg",
-      "image_alt": "A colourful painted shutter on a shopfront in New York's Lower East Side",
-      "image_credit": "Photo: Literary Hub",
+      "image_alt": "Inside an independent bookstore, with tall shelves of books, a glass table and a front window",
+      "image_credit": "Photo: Publishers Weekly",
       "terms": [
         {
-          "term": "leftist",
-          "explain": "A person with left-wing politics, such as a socialist.",
+          "term": "genre fiction",
+          "explain": "Books in a specific category, like horror, romance or fantasy.",
+          "aliases": "genre"
+        },
+        {
+          "term": "indie bookstore",
+          "explain": "An independent bookshop, not part of a big chain.",
           "aliases": [
-            "the left"
+            "independent bookstores"
           ]
         },
         {
-          "term": "Verso Books",
-          "explain": "A left-wing publisher based in London and New York.",
+          "term": "third space",
+          "explain": "A place to spend time outside home and work, like a café or bookshop.",
           "aliases": [
-            "Verso"
+            "third spaces"
           ]
         },
         {
-          "term": "Bookshop.org",
-          "explain": "An online bookstore that shares profits with independent shops.",
+          "term": "BookTok",
+          "explain": "The book-loving community on TikTok.",
           "aliases": []
         },
         {
-          "term": "lending library",
-          "explain": "A place where you can borrow books.",
-          "aliases": []
-        },
-        {
-          "term": "anarchist",
-          "explain": "A person who believes society should run without government.",
-          "aliases": []
+          "term": "Circana BookScan",
+          "explain": "A company that tracks book sales in the US.",
+          "aliases": [
+            "BookScan"
+          ]
         }
       ]
     },
@@ -773,43 +723,38 @@
       "id": "wd-soc-1",
       "section": "world",
       "category": "society",
-      "headline": "Travelodge stops taking bookings for rough sleepers, two weeks before the UK's Christmas homelessness deadline",
-      "dek": "Charities call the budget hotel chain 'uncharitable'; it says its hotels are not suitable for people with complex needs.",
-      "caveman": "A rough sleeper is someone who sleeps outside on the street. Councils and charities sometimes book cheap hotel rooms to bring people inside quickly, especially in cold weather. Budget hotel chain Travelodge said it will no longer accept new bookings for people in 'long-term, street-based homelessness', though it will honour current bookings. It said its hotels are not suitable for people who often have complex needs. The timing is awkward: Prime Minister Andy Burnham promised that everyone sleeping rough would be offered a route off the streets by Christmas, and he asked 'wider society' to help, recalling the Covid-era Everyone In scheme. Travelodge did not say how many rough sleepers it is housing now.",
-      "why_it_matters": "Winter is the most dangerous time to sleep outside. Fewer emergency beds can mean more people left on the street.",
-      "camps": "Homeless Link said the move is 'terribly uncharitable' and will make charities' and councils' work harder. Another charity boss called it 'unhelpful' but said it shows the need for more specialist supported housing, since budget hotel staff are not trained for this work, which partly echoes Travelodge's own argument.",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/society/2026/dec/16/travelodge-axes-bookings-rough-sleepers-uk",
-      "published": "2026-12-16",
+      "headline": "Five countries are first to get money from the UN climate 'loss and damage' fund, nearly $84m in total",
+      "dek": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu were chosen from 119 countries that applied. Critics say the fund is slow and too small.",
+      "caveman": "Climate change causes damage that some communities cannot avoid or recover from alone, such as hurricanes, floods and rising seas. This is called 'loss and damage'. A UN fund was set up in 2022 to help poorer countries that suffer most. On Thursday the fund approved almost $84m (£66m) for five countries: Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu. They were picked from 119 countries that applied. Jamaica will get $20m for recovery after Hurricane Melissa last year, and Armenia $6.4m after floods in 2024. The fund said 70% of the money will go to small island nations and least developed countries, and called the approvals a 'historic operational milestone'.",
+      "why_it_matters": "Poorer countries have long asked richer nations, which caused most historic emissions, to help pay for climate damage.",
+      "camps": "The fund says money is now starting to reach front-line communities. But poorer countries and climate campaigners have criticized it for being slow and for not having enough money. It has received more than 181 requests asking for a combined $3bn, but has only about $350m to give.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo",
+      "published": "2026-12-17",
       "image": "images/wd-soc-1.jpg",
-      "image_alt": "An illuminated Travelodge sign on a hotel building at night",
-      "image_credit": "Photo: Peter Dazeley (via The Guardian)",
+      "image_alt": "A flooded area in Jamaica after Hurricane Melissa",
+      "image_credit": "Photo: Reuters (via BBC)",
       "terms": [
         {
-          "term": "rough sleeper",
-          "explain": "A person who sleeps outdoors on the street.",
+          "term": "loss and damage",
+          "explain": "Harm from climate change that cannot be avoided or adapted to.",
+          "aliases": []
+        },
+        {
+          "term": "FRLD",
+          "explain": "The Fund for Responding to Loss and Damage, a UN climate fund.",
           "aliases": [
-            "rough sleeping"
+            "loss and damage fund"
           ]
         },
         {
-          "term": "homelessness",
-          "explain": "Not having a safe, stable home.",
+          "term": "least developed countries",
+          "explain": "The poorest countries, as defined by the UN.",
           "aliases": []
         },
         {
-          "term": "complex needs",
-          "explain": "Several problems at once, such as mental illness and addiction.",
-          "aliases": []
-        },
-        {
-          "term": "supported accommodation",
-          "explain": "Housing with staff who help residents.",
-          "aliases": []
-        },
-        {
-          "term": "council",
-          "explain": "A local government in the UK.",
+          "term": "small island nations",
+          "explain": "Island countries that are very exposed to sea-level rise and storms.",
           "aliases": []
         }
       ]
@@ -818,41 +763,38 @@
       "id": "wd-soc-2",
       "section": "world",
       "category": "society",
-      "headline": "A Sudanese refugee in Egypt tells how poverty pushed her to sell her eggs and part of her liver",
-      "dek": "Brokers in Cairo offer price lists for body parts to desperate refugees from Sudan's civil war, the Guardian reports.",
-      "caveman": "Sudan's civil war began in April 2023 between the army and a group called the Rapid Support Forces (RSF). Fatimah (not her real name) lived near Khartoum's airport; her husband was killed, and she fled to Egypt with her children, paying a smuggler $250. With no money and her children starving, she met a broker in a poor Cairo area with many Sudanese refugees. He had a price list for organs. She sold her egg cells for 15,000 Egyptian pounds (about £200). Weeks later she bled heavily and needed surgery she could not afford, so the broker suggested selling part of her liver. She had the operation in a flat in Aswan, with no aftercare, and says she lives with pain every day. The money soon ran out.",
-      "why_it_matters": "Wars push the poorest people, especially women, into deadly choices. Organ trafficking preys on refugees with no safety net.",
-      "camps": "The story is one woman's account, told to the Guardian, and shows how brokers target refugees. People who cannot pay smugglers may wait three to five months for a visa to enter Egypt. Fatimah says many Sudanese cannot afford rent or food and some are even returning to Sudan despite the danger.",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/global-development/2026/dec/16/i-was-afraid-they-would-take-all-my-body-parts-a-refugees-story-of-surviving-organ-trafficking",
-      "published": "2026-12-16",
+      "headline": "At least 13 people killed and four missing after a mudslide buries homes in Peru's Andes",
+      "dek": "The mudslide hit the Ascension district of Huancavelica after heavy rain. Peru is under a state of emergency linked to a strong El Niño.",
+      "caveman": "At least 13 people died and 10 were injured when a mudslide swept over a group of houses in the Andes mountains of Peru, officials said. Four people are still missing. It happened on Wednesday night in the Ascension district of the Huancavelica region, east of the capital, Lima, after heavy rainfall. Peru's civil defence agency said 23 homes were destroyed and 54 damaged, and 68 people lost their homes. A big search and rescue effort is under way. The regional mayor said the mud and earth buried homes more than three storeys high. One woman who escaped said families had lost everything. Peru is under a state of emergency because of heavy rain and flooding linked to this year's very strong El Niño. Local officials said a water channel fed by a small stream burst because of the rain. President Keiko Fujimori offered condolences and said more than 300 police officers were sent to help the search.",
+      "why_it_matters": "Disasters like this show how extreme weather, made worse by climate change and El Niño, hits poor and rural communities hardest.",
+      "camps": "Officials are focused on rescue and helping survivors. Residents say they have lost everything. The causes include heavy rain and a burst water channel, and questions may follow about prevention and housing safety.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o",
+      "published": "2026-12-17",
       "image": "images/wd-soc-2.jpg",
-      "image_alt": "Fatimah, a Sudanese refugee, in a black niqab",
-      "image_credit": "Photo: Handout (via The Guardian)",
+      "image_alt": "Emergency workers clearing mud and debris after the mudslide in Peru",
+      "image_credit": "Photo: Peru government (via BBC)",
       "terms": [
         {
-          "term": "refugee",
-          "explain": "A person forced to flee their country because of war or danger.",
+          "term": "mudslide",
+          "explain": "A fast flow of mud, water and rocks down a slope, often after heavy rain.",
+          "aliases": [
+            "landslide"
+          ]
+        },
+        {
+          "term": "El Niño",
+          "explain": "A warming of Pacific Ocean water that changes weather patterns around the world.",
           "aliases": []
         },
         {
-          "term": "organ trafficking",
-          "explain": "The illegal buying and selling of human body parts.",
+          "term": "state of emergency",
+          "explain": "A situation where a government takes special powers to deal with a crisis.",
           "aliases": []
         },
         {
-          "term": "broker",
-          "explain": "A middle person who arranges deals for money.",
-          "aliases": []
-        },
-        {
-          "term": "civil war",
-          "explain": "A war between groups inside the same country.",
-          "aliases": []
-        },
-        {
-          "term": "RSF",
-          "explain": "Rapid Support Forces, a Sudanese armed group fighting the army.",
+          "term": "civil defence",
+          "explain": "The agency that prepares for and responds to disasters.",
           "aliases": []
         }
       ]
@@ -861,43 +803,43 @@
       "id": "wd-soc-3",
       "section": "world",
       "category": "society",
-      "headline": "Five dead, including a 12-year-old girl, after villagers in Kenya ate meat from a hippo that died of anthrax",
-      "dek": "More than 150 people have symptoms and 1,456 are considered at risk in Kilifi county.",
-      "caveman": "Anthrax is a dangerous bacterial disease that mainly affects grazing animals such as cattle, sheep and goats. People can catch it by touching infected animals or eating their meat. In Kilifi county on Kenya's coast, residents of several villages ate meat from a hippo found dead near the Sabaki river. Tests later showed it died of anthrax. Five people, including a 12-year-old girl, have died, more than 20 are in hospital, more than 150 have symptoms and 1,456 are considered at risk. Officials asked anyone who ate the meat or touched the body to come forward for checks and treatment, told people not to slaughter goats, sheep or cattle at home, and are considering quarantine and mass vaccination of animals.",
-      "why_it_matters": "Diseases that jump from animals to people can spread fast in villages. Quick testing, treatment and clear warnings save lives.",
-      "camps": "Health officials urge people to avoid meat from animals found dead. The Kenya Wildlife Service asked residents to report sick wild animals so action can be taken early.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro",
-      "published": "2026-12-16",
+      "headline": "US inspectors find a Louisiana immigration detention centre failed to give pregnant women timely prenatal care",
+      "dek": "Some pregnant detainees waited more than two months to see a specialist. One woman with warning signs waited a week.",
+      "caveman": "A detention centre in southern Louisiana did not give pregnant women held there urgent prenatal care on time, according to a report by the Department of Homeland Security's internal watchdog. The centre is run by the private company GEO Group for ICE, the immigration enforcement agency. Inspectors made an unannounced visit in August. They found pregnant detainees were not taken to a specialist for urgent care for more than two months, which breaks ICE's own standards. Newly confirmed pregnancies were not seen within the 30 days required by clinical guidance. In one case, a woman reported fevers, headaches, a fast pulse and less movement of her baby, which can be an emergency, but was not seen by a provider for a week. The facility said delays were caused by understaffing, including an empty nurse practitioner job. It holds the largest number of pregnant detainees in US immigration detention.",
+      "why_it_matters": "Pregnancy needs regular medical care. The findings raise questions about how detained people, including pregnant women, are treated.",
+      "camps": "The watchdog report documents failures against official standards. The facility pointed to staff shortages and said it was not required to have a prenatal specialist on site. In 2021 the Biden administration told ICE to avoid detaining pregnant people except in exceptional cases; a Guardian investigation found more than 800 pregnant women and teenagers were detained under the current administration.",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/us-news/2026/dec/17/louisiana-immigration-jail-ice-pregnant-detainees",
+      "published": "2026-12-17",
       "image": "images/wd-soc-3.jpg",
-      "image_alt": "A hippo in water",
-      "image_credit": "Photo: Universal Images Group via Getty Images (via BBC)",
+      "image_alt": "The South Louisiana ICE Processing Center in Basile, Louisiana, in April 2025",
+      "image_credit": "Photo: Gerald Herbert/AP (via The Guardian)",
       "terms": [
         {
-          "term": "anthrax",
-          "explain": "A deadly bacterial disease spread from animals.",
+          "term": "prenatal care",
+          "explain": "Medical care for a woman during pregnancy.",
           "aliases": []
         },
         {
-          "term": "outbreak",
-          "explain": "A sudden rise in cases of a disease in one place.",
+          "term": "ICE",
+          "explain": "US Immigration and Customs Enforcement, the agency that detains and deports immigrants.",
           "aliases": []
         },
         {
-          "term": "quarantine",
-          "explain": "Keeping people or animals apart to stop disease spreading.",
-          "aliases": []
+          "term": "inspector general",
+          "explain": "An independent watchdog office inside a government department.",
+          "aliases": "OIG"
         },
         {
-          "term": "vaccination",
-          "explain": "Giving a vaccine to protect against disease.",
+          "term": "detainee",
+          "explain": "A person held in custody.",
           "aliases": [
-            "vaccine"
+            "detainees"
           ]
         },
         {
-          "term": "carcass",
-          "explain": "The dead body of an animal.",
+          "term": "GEO Group",
+          "explain": "A private company that runs prisons and detention centres.",
           "aliases": []
         }
       ]
@@ -906,45 +848,43 @@
       "id": "wd-soc-4",
       "section": "world",
       "category": "society",
-      "headline": "Ballet in Nairobi's biggest slum: a free dance school helps Kibera children find confidence and a meal",
-      "dek": "Project Elimu offers ballet, school support and porridge, funded by charities; its founder once auditioned in his underwear.",
-      "caveman": "Kibera is Nairobi's largest informal settlement (slum), with somewhere between 250,000 and over a million people. Crime, teenage pregnancy and a lack of safe places for children are big problems. Project Elimu ('elimu' means education in Kiswahili) teaches ballet alongside schoolwork and gives meals, paid for by charities and donors. Children line up for porridge, and some fill bottles to take home. Lydia Akoth, 14, has danced there for over five years; when her parents could not pay school fees, the school was her refuge. Founder Mike Wamaya grew up in another Nairobi slum and left school to work in a garage. At 17 he saw an audition poster; he had no dance clothes, so he auditioned in his underwear, got in, and later toured Europe. He returned to help Kenya rebuild after the 2007-08 election violence.",
-      "why_it_matters": "Art and safe spaces can keep children in school and away from danger. It is a reminder that education is more than exams.",
-      "camps": "Wamaya says dance teaches persistence, which builds confidence. He also says he faced stereotypes as an African dancer in Europe and wants children to be treated as 'normal' human beings. The school depends on charities and well-wishers, so how many children it can help depends on donations.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo",
-      "published": "2026-12-16",
+      "headline": "Uganda's army chief, the president's son, calls for repeal of the country's harsh anti-gay law, then says 'I hate homosexuals'",
+      "dek": "The 2023 law allows the death penalty for 'aggravated homosexuality'. Activists and supporters of the law reacted with surprise.",
+      "caveman": "Uganda has one of the world's harshest anti-LGBT+ laws. It was signed in 2023 and allows the death penalty for 'aggravated homosexuality'. This week General Muhoozi Kainerugaba, the army chief and son of President Yoweri Museveni, called for the law to be repealed. He wrote on X: 'You cannot legislate what people do in their bedrooms.' But he also wrote 'I hate homosexuals' and made violent threats, which undercut hopes of a real change. He said he would first consult religious leaders. A leading supporter of the law, pastor Martin Ssempa, called the repeal call 'shocking and troubling'. Uganda's constitutional court upheld the law in 2024, and an appeal to the supreme court was postponed.",
+      "why_it_matters": "The law affects the safety and rights of LGBT+ people in Uganda and has drawn international criticism.",
+      "camps": "Rights groups and the UN human rights chief have condemned the law as discriminatory. Supporters say it protects their culture and young people. Kainerugaba's mixed messages make it unclear whether any repeal will happen.",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
+      "published": "2026-12-17",
       "image": "images/wd-soc-4.jpg",
-      "image_alt": "Lydia Akoth dancing on stage with two other girls in white dresses",
-      "image_credit": "Photo: BBC News",
+      "image_alt": "A gay Ugandan man holding a pride flag in Uganda in March",
+      "image_credit": "Photo: AP (via The Guardian)",
       "terms": [
         {
-          "term": "slum",
-          "explain": "A crowded, poor area with weak housing and services.",
-          "aliases": [
-            "informal settlement"
-          ]
+          "term": "Anti-Homosexuality Act",
+          "explain": "Uganda's 2023 law criminalizing same-sex relations, with very harsh punishments.",
+          "aliases": "AHA"
         },
         {
-          "term": "Kiswahili",
-          "explain": "A language widely spoken in East Africa.",
-          "aliases": [
-            "Swahili"
-          ]
-        },
-        {
-          "term": "audition",
-          "explain": "A short performance to try to get a place.",
+          "term": "repeal",
+          "explain": "To officially cancel a law.",
           "aliases": []
         },
         {
-          "term": "refuge",
-          "explain": "A safe place.",
+          "term": "LGBT+",
+          "explain": "Lesbian, gay, bisexual, transgender and other sexual and gender minorities.",
+          "aliases": [
+            "anti-LGBT+"
+          ]
+        },
+        {
+          "term": "constitutional court",
+          "explain": "A court that decides whether laws follow the constitution.",
           "aliases": []
         },
         {
-          "term": "persistence",
-          "explain": "Keeping going even when it is hard.",
+          "term": "supreme court",
+          "explain": "The highest court in a country.",
           "aliases": []
         }
       ]
