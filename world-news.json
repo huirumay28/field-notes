@@ -1,56 +1,51 @@
 {
   "paper_name": "Field Notes",
-  "fetched_at": "2026-12-25T08:00:00+08:00",
-  "notes": "Friday 25 Dec 2026 world issue (Taipei ~08:00). Window: Wed 23 Dec to Thu 24 Dec (US/Europe/Asia/Latin America/Middle East). Economy: US stocks rise on Christmas Eve and Trump says he will sign chip bill; Imperial Brands takeover offer; western oil profits; Canada cash demand after cyber warning. Tech (US): Trump to sign AI chip limits; Dutch court bans Meta smart glasses; Altman calls for AI oversight; ISS Christmas Eve spacewalk. Politics: Ukraine Christmas ceasefire; Pakistan funeral bombing; Pentagon support for ICE flights; Sheikh Hasina return plan. Literature (US): Tarantino Cliff Booth novel; Roxane Gay and The Rumpus AI claims; Moby-Dick first edition found; April 2027 children's print runs. Society: Gaza neonatal ward; Taliban and female polio vaccinators; Bolivian miners rescued; Peru landslide.",
+  "fetched_at": "2026-12-28T08:00:00+08:00",
+  "notes": "Monday 28 Dec 2026 world issue (Taipei ~08:00). Window: Fri 25 Dec evening to Mon 28 Dec morning (US/Europe/Asia/Africa/Latin America/Middle East). Economy: BHV Marais closes; China completes US trade barrier probes; Ford to end car production in Germany; risks for the world economy in 2027. Tech (US): Trump lets chip export bill become law without signing; New York AI safety law; deep-sea mining; backlash against big tech. Politics: Serbia presidential election; US threats toward Cuba; Israeli strikes in Lebanon; Pakistan closes Al Jazeera bureau. Literature (US): US publishing year in review; Abby Jimenez and blind-date books; Copyright Office leadership; Washington Independent Review of Books weekly reviews. Society: Congo Ebola outbreak; Bolivia heatwave and floods; Cameroon concert crush; Nigeria food distribution crush.",
   "stories": [
     {
       "id": "wd-fin-1",
       "section": "world",
       "category": "economy",
-      "headline": "US stocks close higher in a short Christmas Eve session, and Trump says he will sign the AI chip export bill",
-      "dek": "The Dow rose 0.86% to 50,539. US markets are closed on Christmas Day.",
-      "caveman": "US stocks went up on Thursday, 24 December, in a session that ended early at 1 p.m. New York time for Christmas. The Dow Jones Industrial Average rose 432.69 points, or 0.86%, to 50,539.15. The S&P 500 rose 0.71% to 7,430.93, and the Nasdaq Composite rose 0.63% to 25,187.15. Thursday was the first day of the \"Santa Claus rally\" period, when stocks often rise in the last five trading days of the year and the first two of January. Tech stocks such as Nvidia, Oracle and Microsoft were higher. Earlier in the week, chip stocks fell after Congress passed new limits on AI chip exports. On Thursday, President Trump told NBC News he would sign the bill and would not veto it.",
-      "why_it_matters": "US stock markets affect savings and pensions around the world. The chip export bill matters for chip companies in the US and Asia, including Taiwan.",
-      "camps": "Some investors hope for a year-end rally. The Stock Trader's Almanac notes that the Santa rally did not happen in the last three years. Trump said the chip bill \"can cause lots of problems\" but that he would sign it. China has warned it will respond to the new limits.",
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
-      "published": "2026-12-24",
+      "headline": "Paris department store BHV Marais closes after 170 years",
+      "dek": "The famous store and its suburban branch shut on Sunday after the company ran out of money and found no suitable buyer.",
+      "caveman": "BHV Marais, one of the best-known department stores in Paris, closed permanently on Sunday, 27 December. Its branch in the nearby town of Le Chesnay-Rocquencourt closed too. Other regional BHV stores, run by a different company, remain open. BHV opened in 1856, founded by Xavier Ruel, who had worked as a street seller. It started with tools and hardware and later sold clothes, furniture and many other goods. The company had struggled for years. In June 2026, its owner sold the two Paris-area stores to several of its executives. Their rescue plan failed because the business lacked cash. A Paris court put the company into restructuring in November, and no takeover offer met the required conditions.",
+      "why_it_matters": "The closure shows how hard it has become for traditional shops to survive. It also ends a familiar part of daily life for many people in Paris.",
+      "camps": "A former regular customer told AFP that part of France was disappearing. BHV also faced controversy in 2025, when a partnership allowed the Chinese fast-fashion company Shein to open its first permanent physical store there.",
+      "source_name": "BBC",
+      "source_url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro",
+      "published": "2026-12-28",
       "image": "images/wd-fin-1.jpg",
-      "image_alt": "Traders and screens on a stock exchange floor",
-      "image_credit": "Photo: Getty Images/AFP (via CNBC)",
+      "image_alt": "The ornate corner building of the BHV Marais department store in Paris",
+      "image_credit": "Photo: AFP via Getty Images",
       "terms": [
         {
-          "term": "Dow Jones Industrial Average",
-          "explain": "A stock index of 30 large US companies.",
+          "term": "Department store",
+          "explain": "A large shop divided into sections that sell many kinds of goods.",
           "aliases": [
-            "Dow"
+            "department stores"
           ]
         },
         {
-          "term": "S&P 500",
-          "explain": "A stock index of 500 large US companies, widely used to measure the US market.",
+          "term": "Restructuring",
+          "explain": "A legal process that tries to reorganize a company that cannot pay its debts.",
           "aliases": []
         },
         {
-          "term": "Nasdaq Composite",
-          "explain": "A US stock index with many technology companies.",
+          "term": "Takeover",
+          "explain": "When another person or company buys control of a business.",
+          "aliases": []
+        },
+        {
+          "term": "Cash flow",
+          "explain": "The money coming into and going out of a business.",
           "aliases": [
-            "Nasdaq"
+            "cash"
           ]
         },
         {
-          "term": "Santa Claus rally",
-          "explain": "A tendency for stocks to rise around the end of the year.",
-          "aliases": []
-        },
-        {
-          "term": "veto",
-          "explain": "When a president rejects a bill passed by Congress.",
-          "aliases": []
-        },
-        {
-          "term": "shortened session",
-          "explain": "A trading day that ends earlier than usual.",
+          "term": "Fast fashion",
+          "explain": "Cheap clothing made quickly to follow new trends.",
           "aliases": []
         }
       ]
@@ -59,41 +54,47 @@
       "id": "wd-fin-2",
       "section": "world",
       "category": "economy",
-      "headline": "Tobacco giant Imperial Brands is \"minded to recommend\" a £30.2bn takeover offer from Altria and Japan Tobacco",
-      "dek": "Imperial had rejected four earlier offers. The deadline for a firm offer is now 15 January.",
-      "caveman": "Imperial Brands, a British tobacco company, says it is likely to recommend the fifth takeover offer from its rivals Altria and Japan Tobacco. The deal would value Imperial at £30.2bn. Imperial owns Davidoff cigarettes and Blu vapes. Altria, the US maker of Marlboro, and Japan Tobacco offered £40 a share in cash on Wednesday. That was more than their earlier offers of £38.50 and £36.40 a share. They also added more dividend payments for Imperial shareholders until 2028. Imperial shares rose 5% on Thursday morning to £38.38. Imperial was one of the first members of the FTSE 100 index in 1984. If the deal happens, it would be another big company leaving the London stock market.",
-      "why_it_matters": "The deal would reshape the global tobacco industry. It also adds to worries that fewer big companies are listed on the UK stock market.",
-      "camps": "Imperial chair John Rishton said the board \"would be minded to recommend\" the offer if a firm bid is made, but still needs to check other conditions. Some investors say the price is too low. One investor said £52 a share would be \"minimum reasonable value\". The bank Jefferies expects shareholders to accept a firm offer.",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse",
-      "published": "2026-12-24",
+      "headline": "China finishes two investigations into US trade barriers but keeps its findings secret",
+      "dek": "The two countries recently extended their trade truce, but a new US law on AI chips could bring fresh conflict.",
+      "caveman": "China said on Sunday, 27 December, that it had finished two investigations into US trade practices. It did not say what it found. China's Commerce Ministry said the US practices disrupt global supply chains and make it harder to trade green products. The ministry said it would announce its conclusions at a suitable time. China opened the investigations on 27 March, after the US started its own investigations into China and other trading partners. China and the US recently extended their trade truce by six months, until 10 July. Even so, China may respond to a new US law that limits its access to advanced AI chips.",
+      "why_it_matters": "The US and China are the world's two largest economies. New trade restrictions between them can raise prices and disrupt factories in many other countries.",
+      "camps": "China says the US measures unfairly block trade. The US had opened its investigations over concerns about excess industrial production and forced labour. The truce has reduced tension, but it has not removed the risk of another dispute.",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/27/china-completes-us-trade-barrier-probes-holds-back-findings.html",
+      "published": "2026-12-27",
       "image": "images/wd-fin-2.jpg",
-      "image_alt": "Cigarette packs, including Davidoff, displayed for sale",
-      "image_credit": "Photo: Dado Ruvić/Reuters (via The Guardian)",
+      "image_alt": "Aerial view of many shipping containers at Longtan port in Nanjing, China",
+      "image_credit": "Photo: Str/AFP/Getty Images",
       "terms": [
         {
-          "term": "takeover",
-          "explain": "When one company buys another company.",
+          "term": "Trade barrier",
+          "explain": "A rule, tax or other measure that makes it harder for foreign goods to enter a market.",
+          "aliases": [
+            "trade barriers"
+          ]
+        },
+        {
+          "term": "Trade truce",
+          "explain": "An agreement by countries to pause new trade attacks against each other.",
+          "aliases": [
+            "truce"
+          ]
+        },
+        {
+          "term": "Supply chain",
+          "explain": "All the steps and companies involved in making a product and delivering it.",
+          "aliases": [
+            "supply chains"
+          ]
+        },
+        {
+          "term": "Section 301",
+          "explain": "A US trade law that lets the government investigate and act against foreign trade practices it considers unfair.",
           "aliases": []
         },
         {
-          "term": "offer",
-          "explain": "A proposed price to buy a company or its shares.",
-          "aliases": []
-        },
-        {
-          "term": "dividend",
-          "explain": "A payment a company makes to its shareholders from its profits.",
-          "aliases": []
-        },
-        {
-          "term": "FTSE 100",
-          "explain": "An index of the 100 largest companies on the London Stock Exchange.",
-          "aliases": []
-        },
-        {
-          "term": "shareholder",
-          "explain": "A person or group that owns shares in a company.",
+          "term": "AI chips",
+          "explain": "Computer chips designed to run artificial intelligence systems.",
           "aliases": []
         }
       ]
@@ -102,43 +103,48 @@
       "id": "wd-fin-3",
       "section": "world",
       "category": "economy",
-      "headline": "Western oil companies may make more than $200bn in profit this year because of the Iran war",
-      "dek": "Eight big listed oil firms are expected to report about $218bn, more than double last year.",
-      "caveman": "Western oil companies are expected to make more than $200bn in profit in 2026, because oil and gas prices rose during the war with Iran. An analysis by the investment firm AJ Bell looked at eight listed oil companies, including Shell and ExxonMobil. They are likely to report profits of about $218bn for 2026, compared with $104bn in 2025. The war caused very big disruption to energy supplies. The benchmark oil price rose from an average of $69 a barrel in 2025 to a peak of just above $138 in April. Brent crude has averaged about $96 a barrel in 2026. ExxonMobil is expected to report about $56.5bn in profit, up from just over $30bn in 2025. Shell is expected to report about $36.5bn.",
-      "why_it_matters": "High oil company profits come at the same time as high fuel and energy costs for families and businesses. The issue often leads to debate about taxes on windfall profits.",
-      "camps": "AJ Bell's Dan Coatsworth said the sector had \"bumper earnings\" because of supply disruptions from the Middle East conflict. He also said earnings are expected to be lower than in 2022, and that 2026 may be a peak for this cycle as energy prices ease. The companies will publish full results in early February.",
+      "headline": "Ford will stop making cars in Cologne in 2028, ending 100 years of Ford car production in Germany",
+      "dek": "The US carmaker's decision will cost 2,300 jobs. Workers and the city's mayor blame different causes than Ford does.",
+      "caveman": "Ford plans to stop all vehicle production at its factory in Cologne-Niehl, Germany, in June 2028. About 2,300 jobs will be lost, and the closure will cost Ford €2 billion. Ford began producing cars in Germany in 1926. The Cologne factory made the popular Ford Fiesta from 1976 to 2023. In 2022, Ford invested €2 billion to modernize the plant, which made workers hope it would stay open. Ford Europe president Jim Baumbick said Germany has high costs for workers, energy, materials and paperwork. He also said Chinese rivals can build a car for about €10,000 less, and that demand for Ford's electric Explorer and Capri models has been weak.",
+      "why_it_matters": "Car factories support many families and local businesses. The closure is part of a wider crisis in Germany's car industry as Chinese competition grows.",
+      "camps": "Ford says many of the pressures are beyond its control. Cologne's mayor, Torsten Burmester, blamed poor decisions by company leaders and said workers should not have to pay for them. The head of the workers' council said representatives had tried, without success, to bring a new electric car to the factory.",
       "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices",
-      "published": "2026-12-24",
+      "source_url": "https://www.theguardian.com/business/2026/dec/26/factory-closure-ford-cologne-niehl-germany",
+      "published": "2026-12-26",
       "image": "images/wd-fin-3.jpg",
-      "image_alt": "An oil company facility",
-      "image_credit": "Photo: Ken Cedeno/Reuters (via The Guardian)",
+      "image_alt": "The Ford factory in Cologne at dusk, with many cars parked outside",
+      "image_credit": "Photo: Dpa Picture Alliance/Alamy",
       "terms": [
         {
-          "term": "benchmark oil price",
-          "explain": "A standard oil price, such as Brent crude, used to compare prices around the world.",
+          "term": "Electric vehicle",
+          "explain": "A car powered by electricity stored in a battery.",
           "aliases": [
-            "Brent crude"
+            "electric",
+            "EV"
           ]
         },
         {
-          "term": "barrel",
-          "explain": "A unit for measuring oil, about 159 litres.",
+          "term": "Works council",
+          "explain": "A group of elected workers who represent employees when talking with company management.",
+          "aliases": [
+            "workers' council"
+          ]
+        },
+        {
+          "term": "Severance",
+          "explain": "Money a company pays to workers when they lose their jobs.",
           "aliases": []
         },
         {
-          "term": "listed company",
-          "explain": "A company whose shares are traded on a stock exchange.",
-          "aliases": []
+          "term": "Bureaucracy",
+          "explain": "Official rules and paperwork that businesses or people must deal with.",
+          "aliases": [
+            "paperwork"
+          ]
         },
         {
-          "term": "windfall",
-          "explain": "A large profit that comes suddenly, often from events outside the company's control.",
-          "aliases": []
-        },
-        {
-          "term": "net income",
-          "explain": "A company's profit after costs and taxes.",
+          "term": "Combustion engine",
+          "explain": "An engine that burns fuel such as petrol or diesel.",
           "aliases": []
         }
       ]
@@ -147,42 +153,51 @@
       "id": "wd-fin-4",
       "section": "world",
       "category": "economy",
-      "headline": "Demand for cash jumps in Canada after the government told people to keep some cash in case of a cyber-attack",
-      "dek": "The Bank of Canada says cash demand rose beyond normal holiday levels, and some branches ran short.",
-      "caveman": "Some people in Canada had trouble withdrawing money this week. The government had told people to keep a \"modest\" amount of cash at home in case a cyber-attack stopped online banking. The Bank of Canada said demand for cash rose \"over and above regular holiday demand\", so some bank branches ran short of cash. It said it is working to meet the demand. Canadian media reported that some people could not withdraw the amounts they wanted, or were told there were not enough small notes. A series of cyber-attacks and outages in recent weeks had raised worries about the safety of financial accounts.",
-      "why_it_matters": "The story shows how warnings about cyber-attacks can change people's behaviour, and how much people still depend on cash when digital systems feel unsafe.",
-      "camps": "Banks say they can handle changes in demand. The Canadian Bankers Association said banks plan for cash needs and keep branches and ATMs stocked. A cash machine operator said this is \"not a bank run\" but \"a logistics issue\", because many people wanted small bills at the same time. An economist criticised an earlier statement by the deposit insurance agency for causing confusion; the agency later apologised.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
-      "published": "2026-12-24",
+      "headline": "Five risks for the world economy in 2027: an AI slump, oil prices, France, food and cyber-attacks",
+      "dek": "The world economy did better than feared in 2026, but analysts warn that several problems could upset it next year.",
+      "caveman": "The Guardian looked at five questions for the world economy in 2027. First, spending on AI helped growth, but tech shares have fallen since October. Most big investment banks expect US shares to rise, while Capital Economics thinks the S&P 500 could fall to about 6,000 before recovering. Second, the war with Iran pushed up oil and gas prices. Goldman Sachs expects oil to average $88 a barrel next year, but the International Energy Agency warns prices could rise again. Third, France's presidential election in April could worry investors because France already has high debt. Fourth, a strong El Niño could reduce crops and raise food prices. Fifth, criminals using AI could carry out more serious cyber-attacks on banks and other financial systems.",
+      "why_it_matters": "These risks affect everyday costs, jobs and savings. Poorer households are often hit hardest when food and energy become more expensive.",
+      "camps": "Optimists expect continued AI investment and cheaper oil as new pipelines and tankers increase supply. More cautious analysts worry that AI investment will slow, that the Iran conflict will keep energy expensive, and that extreme weather will make food costly.",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+      "published": "2026-12-26",
       "image": "images/wd-fin-4.jpg",
-      "image_alt": "Canadian banknotes",
-      "image_credit": "Photo: Getty Images (via BBC News)",
+      "image_alt": "A trader looks at screens showing stock market charts",
+      "image_credit": "Photo: John Angelillo/UPI/Shutterstock",
       "terms": [
         {
-          "term": "cyber-attack",
-          "explain": "An attack on computer systems, often to steal data or stop services.",
+          "term": "S&P 500",
+          "explain": "An index that tracks the share prices of about 500 large US companies.",
           "aliases": []
         },
         {
-          "term": "cash withdrawal",
-          "explain": "Taking money out of a bank account as notes.",
+          "term": "Inflation",
+          "explain": "A general rise in prices, which means money buys less.",
           "aliases": []
         },
         {
-          "term": "bank run",
-          "explain": "When many customers rush to take out their money because they fear a bank may fail.",
+          "term": "El Niño",
+          "explain": "A periodic warming of parts of the Pacific Ocean that changes weather around the world.",
           "aliases": []
         },
         {
-          "term": "central bank",
-          "explain": "A country's main bank, which manages money supply. In Canada it is the Bank of Canada.",
+          "term": "Interest rates",
+          "explain": "The cost of borrowing money. Central banks raise rates to slow rising prices.",
           "aliases": []
         },
         {
-          "term": "deposit insurance",
-          "explain": "A government-backed promise to protect savings up to a limit if a bank fails.",
-          "aliases": []
+          "term": "Debt-to-GDP",
+          "explain": "A measure comparing a country's debt with the size of its economy.",
+          "aliases": [
+            "debt"
+          ]
+        },
+        {
+          "term": "Cyber-attack",
+          "explain": "An attack through computers or networks to steal data or disrupt services.",
+          "aliases": [
+            "cyber-attacks"
+          ]
         }
       ]
     },
@@ -190,43 +205,45 @@
       "id": "wd-tech-1",
       "section": "world",
       "category": "tech",
-      "headline": "Trump says he will sign new limits on Chinese access to advanced AI chips",
-      "dek": "Congress passed the bill unanimously. China says it will respond, and US allies may also be affected.",
-      "caveman": "President Donald Trump said on Thursday, 24 December, that he will sign new US limits on exports of AI chips and chipmaking equipment. He told NBC News: \"I think it's a bill that can cause lots of problems but I'm going to sign it,\" and \"I'm not going to do a veto.\" Congress approved the restrictions unanimously. The Guardian said they were prompted by a scandal involving Nvidia CEO Jensen Huang. The law gives Congress power over advanced chip exports and adds rules for companies to track their chips to fight smuggling. It also asks US allies to limit more sales of chipmaking equipment, because China was able to get banned American products through other countries. In the same interview, Trump said he would decide in the \"next couple of weeks\" whether to take military action against Cuba.",
-      "why_it_matters": "Chip export rules affect the global tech supply chain, including chipmakers and equipment makers in Taiwan, the Netherlands and Japan. They are also part of the wider US-China rivalry.",
-      "camps": "China accused the US of abusing export controls and said it will take \"resolute measures\" to protect its interests. The EU said it shares the goal of stopping technology leakage, but called the US approach not \"appropriate\" between partners. Some analysts warn the law could increase tensions with Beijing and the EU.",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
-      "published": "2026-12-24",
+      "headline": "Trump refuses to sign AI chip export bill but will let it become law anyway",
+      "dek": "Trump now calls the bill \"bad and dangerous\", a change from last week, when he said he would sign it.",
+      "caveman": "US President Donald Trump said on Sunday, 27 December, that he will not sign a new bill limiting exports of advanced AI chips. He wrote that the bill is unnecessary and seriously damages the US relationship with China. However, he said he would allow it to become law without his signature. Under US rules, a bill automatically becomes law if the president neither signs nor vetoes it within 10 days of receiving it. The bill bans sales of Nvidia's more advanced Blackwell chips to China. It also requires exported chips to have location checks or other ways to stop them going to the wrong place, raises penalties for violations, and requires the government to tell Congress about certain approved chip sales to China.",
+      "why_it_matters": "Advanced AI chips are important for both business and military power. The rules affect chip companies and supply chains, including those in Taiwan.",
+      "camps": "Lawmakers from both major parties supported the bill after anger over how Nvidia technology reached China. Trump says the bill could harm relations with China and earlier warned of a trade war. China has threatened to respond, and was reportedly considering wider limits on exports of rare earths.",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+      "published": "2026-12-28",
       "image": "images/wd-tech-1.jpg",
-      "image_alt": "Donald Trump speaking at his Mar-a-Lago resort in Florida",
-      "image_credit": "Photo: Saul Loeb/AFP/Getty Images (via The Guardian)",
+      "image_alt": "Donald Trump standing in front of a large US flag",
+      "image_credit": "Photo: Chip Somodevilla/Getty Images",
       "terms": [
         {
-          "term": "export controls",
-          "explain": "Government rules that limit which products can be sold to other countries.",
+          "term": "Export controls",
+          "explain": "Government rules limiting what products can be sold or sent to other countries.",
           "aliases": [
-            "export limits"
+            "exports"
           ]
         },
         {
-          "term": "AI chip",
-          "explain": "A powerful computer chip used to train and run artificial intelligence.",
+          "term": "Veto",
+          "explain": "When a president rejects a bill passed by Congress.",
+          "aliases": [
+            "vetoes"
+          ]
+        },
+        {
+          "term": "Bipartisan",
+          "explain": "Supported by members of both major political parties.",
           "aliases": []
         },
         {
-          "term": "chipmaking equipment",
-          "explain": "Machines used to manufacture computer chips.",
+          "term": "Blackwell",
+          "explain": "A family of advanced AI chips made by the US company Nvidia.",
           "aliases": []
         },
         {
-          "term": "smuggling",
-          "explain": "Moving goods secretly and illegally.",
-          "aliases": []
-        },
-        {
-          "term": "allies",
-          "explain": "Countries that cooperate closely, such as the US and its partners.",
+          "term": "Rare earths",
+          "explain": "Minerals used in electronics, magnets and military equipment. China is a major producer.",
           "aliases": []
         }
       ]
@@ -235,43 +252,47 @@
       "id": "wd-tech-2",
       "section": "world",
       "category": "tech",
-      "headline": "Dutch court bans sales of Meta smart glasses in the Netherlands over privacy fears",
-      "dek": "The court said the camera glasses can lead to \"large-scale and structural\" privacy breaches. Meta will appeal.",
-      "caveman": "A court in Amsterdam on Thursday ordered an immediate ban on sales of Meta glasses in the Netherlands. The smart glasses have built-in cameras. The court said it is \"sufficiently plausible\" that people use them to record others without being noticed, which can lead to \"large-scale and structural\" invasions of privacy. The court said people may now worry that any normal-looking glasses could be Meta glasses, so they can no longer act freely. The ruling also tells Meta not to use recordings of people living in the Netherlands to train AI models. If Meta does not comply, it faces fines of €100,000 a day from 18 January, up to €10m. More than 7m of the AI-powered glasses were sold last year.",
-      "why_it_matters": "Smart glasses are becoming popular. The case tests how privacy laws apply to devices that can record people in secret, and other countries may watch the result.",
-      "camps": "Meta said it \"fundamentally\" disagrees and will appeal. It said the glasses have privacy safeguards \"that go way beyond what any smartphone offers\" and follow EU privacy rules. Dutch privacy and consumer groups that brought the case welcomed the ruling, saying tech companies are \"not above the law\".",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
-      "published": "2026-12-24",
+      "headline": "New York's AI safety law starts on 1 January: big AI companies must report serious incidents within 72 hours",
+      "dek": "Supporters call it a first step. One expert says the law does not go far enough because companies mostly check themselves.",
+      "caveman": "A New York law called the RAISE Act takes effect on 1 January 2027. Governor Kathy Hochul signed it in 2025. It requires companies building the most advanced AI systems to publish information about their safety rules, the risks they see and how they reduce those risks. They must tell state officials about incidents of serious harm within 72 hours. Companies that fail to report properly or make false statements can be fined $1 million for a first offence and $3 million for later ones. Hochul said when signing the law that New York was leading the country in setting strong and sensible AI safety standards.",
+      "why_it_matters": "AI systems are becoming more powerful, and there are few US rules controlling them. New York's law may influence how other states regulate AI.",
+      "camps": "Chinmayi Sharma, a Fordham University law professor, said she was excited about the law. Julia Stoyanovich of New York University supports it as a first step but called much of it a show of transparency. She noted that companies do not have to report near misses, and no independent body checks their safety claims.",
+      "source_name": "Gothamist",
+      "source_url": "https://gothamist.com/news/ny-law-aimed-at-closing-regulatory-void-in-ai-takes-effect-jan-1",
+      "published": "2026-12-26",
       "image": "images/wd-tech-2.jpg",
-      "image_alt": "Meta chief executive Mark Zuckerberg trying on Meta Ray-Ban smart glasses",
-      "image_credit": "Photo: Carlos Barría/Reuters (via The Guardian)",
+      "image_alt": "New York Governor Kathy Hochul speaks at a podium about AI safety",
+      "image_credit": "Photo: Michael M. Santiago/Getty Images",
       "terms": [
         {
-          "term": "smart glasses",
-          "explain": "Glasses with computers, cameras or speakers built in.",
-          "aliases": []
-        },
-        {
-          "term": "privacy breach",
-          "explain": "When someone's private life or personal data is invaded or exposed.",
-          "aliases": []
-        },
-        {
-          "term": "appeal",
-          "explain": "Asking a higher court to review a decision.",
-          "aliases": []
-        },
-        {
-          "term": "GDPR",
-          "explain": "The European Union's main data protection law.",
+          "term": "Frontier model",
+          "explain": "One of the most advanced and powerful AI systems.",
           "aliases": [
-            "General Data Protection Regulation"
+            "most advanced AI systems"
           ]
         },
         {
-          "term": "train AI models",
-          "explain": "Using data, such as images, to teach artificial intelligence systems.",
+          "term": "Transparency",
+          "explain": "Making information available so the public can see what an organization is doing.",
+          "aliases": []
+        },
+        {
+          "term": "Civil penalty",
+          "explain": "A fine or other punishment that does not involve a criminal trial.",
+          "aliases": [
+            "fined"
+          ]
+        },
+        {
+          "term": "Near miss",
+          "explain": "An event that could have caused harm but did not.",
+          "aliases": [
+            "near misses"
+          ]
+        },
+        {
+          "term": "AI agent",
+          "explain": "An AI system that can take actions on its own to complete tasks.",
           "aliases": []
         }
       ]
@@ -280,44 +301,48 @@
       "id": "wd-tech-3",
       "section": "world",
       "category": "tech",
-      "headline": "OpenAI chief Sam Altman calls for stronger government oversight of AI, saying \"this is an urgent moment\"",
-      "dek": "Altman again proposes a federal agency to regulate the most advanced AI systems.",
-      "caveman": "OpenAI CEO Sam Altman is again calling for stronger oversight of artificial intelligence by the US federal government. In a social media post on Wednesday, he wrote: \"This is an urgent moment for AI.\" He said AI models \"are now smarter than people in some important ways\", and that this change \"requires the attention of the federal government\". Altman repeated his idea of a federal agency to help regulate AI. He said the agency should protect people from serious harms and make sure everyone can use the technology and its benefits. He also said it should put limits on \"how smart AI can be relative to people\" so that people stay in control. Altman said OpenAI has slowed the speed of its capability improvements to focus on safety, and that its commitment to safety does not depend on government rules.",
-      "why_it_matters": "AI is developing quickly. How governments regulate it will affect safety, jobs, and competition between the US and China.",
-      "camps": "Altman, Anthropic CEO Dario Amodei and xAI's Elon Musk support government involvement, the Guardian reported. Critics of strong rules often worry that regulation could slow innovation. OpenAI, Anthropic, Google, Meta and others signed an agreement with President Trump on AI regulation in September.",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
-      "published": "2026-12-24",
+      "headline": "The Metals Company says a new US law lets it mine the deep Pacific, but legal experts are unsure",
+      "dek": "The US government has certified the company's plan to collect battery minerals from the seabed between Hawaii and Mexico.",
+      "caveman": "The Trump administration has certified plans by The Metals Company to mine a 65,000-square-kilometre area of the deep Pacific Ocean between Hawaii and Mexico. The seabed there contains rock-like lumps with minerals used in rechargeable batteries. The company still needs an environmental review before it can get a mining permit. It argues that a new law passed by both parties in Congress to speed up big infrastructure projects would make it harder for a future government or a court to cancel such a permit. Legal experts say that is far from certain. The area is outside US territory. Normally, the International Seabed Authority would regulate mining there.",
+      "why_it_matters": "Batteries need minerals, but deep-sea ecosystems are poorly understood. Mining could damage sea life and affect coastal communities.",
+      "camps": "The company and the Trump administration want faster access to important minerals. Dozens of governments have called for a pause on deep-sea mining until international rules exist. Some scientists and conservation groups want a complete ban. Democrats and lawmakers in other countries have criticized the US for acting alone.",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+      "published": "2026-12-26",
       "image": "images/wd-tech-3.jpg",
-      "image_alt": "Sam Altman at a summit in San Francisco",
-      "image_credit": "Photo: Jeff Chiu/AP (via The Guardian)",
+      "image_alt": "Donald Trump holds up a small gold-coloured object at a mining industry meeting",
+      "image_credit": "Photo: Getty Images",
       "terms": [
         {
-          "term": "oversight",
-          "explain": "Watching and checking an activity to make sure it follows rules.",
-          "aliases": []
-        },
-        {
-          "term": "regulate",
-          "explain": "To control an industry with rules.",
+          "term": "Deep-sea mining",
+          "explain": "Removing minerals from the bottom of the ocean.",
           "aliases": [
-            "regulation"
+            "mine"
           ]
         },
         {
-          "term": "federal agency",
-          "explain": "A part of the US national government that handles a specific area.",
+          "term": "Polymetallic nodules",
+          "explain": "Small rock-like lumps on the seabed that contain several useful metals.",
+          "aliases": [
+            "rock-like lumps"
+          ]
+        },
+        {
+          "term": "International Seabed Authority",
+          "explain": "An international organization that regulates mineral activities on the seabed outside national waters.",
           "aliases": []
         },
         {
-          "term": "super-intelligence",
-          "explain": "A term for AI that is more capable than humans.",
+          "term": "Environmental review",
+          "explain": "An official study of how a project could affect nature before it is approved.",
           "aliases": []
         },
         {
-          "term": "OpenAI",
-          "explain": "The US company that makes ChatGPT.",
-          "aliases": []
+          "term": "Moratorium",
+          "explain": "An official pause or delay on an activity.",
+          "aliases": [
+            "pause"
+          ]
         }
       ]
     },
@@ -325,43 +350,45 @@
       "id": "wd-tech-4",
       "section": "world",
       "category": "tech",
-      "headline": "Christmas Eve spacewalk at the International Space Station is disrupted by a \"finicky\" connector",
-      "dek": "Two astronauts could not disconnect a line on a failing pump. NASA plans to try again on Saturday.",
-      "caveman": "A spacewalk on Christmas Eve, 24 December, was meant to replace a faulty pump on the International Space Station (ISS), but a \"finicky\" connector got in the way, NASA said. The BBC reported the story. NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk went outside the station for the urgent job. They could not disconnect one of four ammonia lines on the failing pump, even after trying different tools. About four hours into the spacewalk, flight controllers decided to delay the repair and try again on Saturday, during a second spacewalk that was already planned. NASA said the failed pump is \"in a good safe configuration\" for now. The astronauts did other preparation work during the rest of the walk, which lasted six hours and 20 minutes.",
-      "why_it_matters": "The space station depends on its cooling systems to control temperature and protect equipment. Spacewalks are risky, and repairs in orbit can be delayed by small mechanical problems.",
-      "camps": "NASA said the crew ran into difficulty with a stuck clamp that had to be removed first. The replacement pump, weighing 780lb (353kg), is already on the station. This was the tenth spacewalk of the year and the 287th since the station's assembly began in 1998.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo",
-      "published": "2026-12-24",
+      "headline": "Americans pushed back against big tech in 2026, delaying or blocking at least 148 data centers",
+      "dek": "Local protests, lawsuits and election losses changed the year for US technology companies, The Guardian reports.",
+      "caveman": "The Guardian reviewed how 2026 became a difficult year for large US technology companies. The year began with fast growth in AI and close ties between tech leaders and President Trump. Later, communities protested against data centers because of their energy use, noise and effects on property values. A September Pew Research poll found that only 4% of Americans felt positive about the effect of data centers on their lives or the natural environment. Data Center Watch counted at least 148 data centers, worth about $360 billion, delayed or blocked in the first nine months of 2026. Tech companies also faced many lawsuits. In August, Meta agreed to a settlement worth up to $18 billion in a case brought by 29 states over children's privacy and addictive design.",
+      "why_it_matters": "The backlash could change where data centers are built and lead to stricter rules for social media and AI, especially after Democrats won the midterm elections.",
+      "camps": "Tech leaders have described AI and data centers as essential for US leadership and economic growth. Critics, including local residents and labor activists, want stronger limits and protections. After the midterms, companies are trying to adjust their political relationships as Democrats prepare to regulate the industry.",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real",
+      "published": "2026-12-27",
       "image": "images/wd-tech-4.jpg",
-      "image_alt": "An astronaut holding a tool while working outside the International Space Station, with Earth behind",
-      "image_credit": "Photo: NASA (via BBC News)",
+      "image_alt": "Elon Musk, Greg Brockman, Mark Zuckerberg and Sundar Pichai outside the White House",
+      "image_credit": "Photo: Kevin Dietsch/Getty Images",
       "terms": [
         {
-          "term": "spacewalk",
-          "explain": "When astronauts leave their spacecraft to work outside in space.",
-          "aliases": []
-        },
-        {
-          "term": "International Space Station",
-          "explain": "A large laboratory in orbit around Earth, run by several countries.",
+          "term": "Data center",
+          "explain": "A large building full of computers that store data and run online services and AI.",
           "aliases": [
-            "ISS"
+            "data centers"
           ]
         },
         {
-          "term": "NASA",
-          "explain": "The US space agency.",
+          "term": "Midterm elections",
+          "explain": "US elections held halfway through a president's four-year term.",
+          "aliases": [
+            "midterms"
+          ]
+        },
+        {
+          "term": "Settlement",
+          "explain": "An agreement that ends a legal dispute without a final court judgment.",
           "aliases": []
         },
         {
-          "term": "ammonia",
-          "explain": "A chemical used in the temperature-control system of the station to carry heat away.",
+          "term": "Big tech",
+          "explain": "The largest and most powerful technology companies.",
           "aliases": []
         },
         {
-          "term": "thermal loop",
-          "explain": "A system that moves fluid around to remove heat from equipment.",
+          "term": "Addictive design",
+          "explain": "Features designed to keep people using an app for as long as possible.",
           "aliases": []
         }
       ]
@@ -370,43 +397,41 @@
       "id": "wd-pol-1",
       "section": "world",
       "category": "politics",
-      "headline": "Zelenskyy and European leaders call for a longer Christmas ceasefire, as Russia and Ukraine accuse each other of breaking it",
-      "dek": "The first of three short US-brokered truces began late on Wednesday. Kyiv wants one continuous truce over the holidays.",
-      "caveman": "Ukrainian President Volodymyr Zelenskyy and European leaders have asked for the Christmas ceasefires with Russia to be extended into one truce of about two weeks. The first of three short ceasefires brokered by the US began at 11.01pm Kyiv time on Wednesday and lasts until the end of 25 December. The others are planned for New Year and for Orthodox Christmas on 7 January. Zelenskyy said Ukraine proposed that the ceasefire continue without a break from Christmas until Orthodox Christmas. Leaders of Britain, France, Germany, Italy and Poland, with EU leaders, called for \"a full and continuous ceasefire\" over the holiday period. The Kremlin said it had not discussed extending the ceasefire. Both sides accused each other of breaking the truce. Ukraine said it counted more than 100 Russian violations by Thursday afternoon, while Russia's defence ministry claimed 346 violations by Ukraine.",
-      "why_it_matters": "The war in Ukraine has lasted for years. Even short ceasefires can save lives, but lasting peace depends on agreement between both sides.",
-      "camps": "Zelenskyy said Russia stopped missile strikes and big drone attacks, but still used drones, artillery and small arms near the front line, and that people were killed and wounded. Russia said Ukrainian forces kept firing on its positions. Hours before the truce, Russian strikes killed at least 19 people in Ukraine.",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
-      "published": "2026-12-24",
+      "headline": "Serbia's student-led movement declares presidential election victory for Radomir Saičić",
+      "dek": "Preliminary results show the chemistry professor winning more than 80% of the vote, with low turnout.",
+      "caveman": "Serbia's student-led movement declared victory in Sunday's presidential election. Preliminary results from the pollster CRTA gave its candidate, Radomir Saičić, a 65-year-old chemistry professor, 83.7% of the vote. The movement's own count was 86.6%. Turnout was only 33.2%, according to CRTA. The election chose a replacement for Aleksandar Vučić, the long-time leader whose party lost October's parliamentary election to the Student List. Vučić's party did not put forward a candidate, saying it was being politically persecuted. The campaign followed an explosion at an explosives factory on 12 December that killed 20 people and injured about 1,800. Saičić wants Serbia to join the European Union faster.",
+      "why_it_matters": "The result strengthens a movement that began with protests demanding accountability after a deadly disaster. It could change Serbia's relations with the rest of Europe.",
+      "camps": "Saičić said everyone who voted wanted a better Serbia. Vučić's party boycotted the race in protest. Officials have not ruled out sabotage in the factory explosion. Russia has strongly denied involvement after a US media report suggested US intelligence suspected Russia's military intelligence service.",
+      "source_name": "BBC",
+      "source_url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro",
+      "published": "2026-12-28",
       "image": "images/wd-pol-1.jpg",
-      "image_alt": "Ukrainian rescuers at the site of a Russian strike on a Red Cross building in Kyiv",
-      "image_credit": "Photo: Serhii Dilin/EPA (via The Guardian)",
+      "image_alt": "Radomir Saičić smiles as supporters applaud around him",
+      "image_credit": "Photo: Reuters",
       "terms": [
         {
-          "term": "ceasefire",
-          "explain": "An agreement to stop fighting for a time.",
-          "aliases": [
-            "truce"
-          ]
-        },
-        {
-          "term": "brokered",
-          "explain": "Arranged by a third party who helps two sides reach a deal.",
+          "term": "Preliminary results",
+          "explain": "Early results that are not yet final.",
           "aliases": []
         },
         {
-          "term": "Orthodox Christmas",
-          "explain": "Christmas celebrated on 7 January by some Orthodox Christian churches.",
+          "term": "Turnout",
+          "explain": "The share of eligible voters who actually vote.",
           "aliases": []
         },
         {
-          "term": "front line",
-          "explain": "The area where opposing armies face each other.",
+          "term": "European Union",
+          "explain": "A political and economic union of European countries.",
           "aliases": []
         },
         {
-          "term": "Kremlin",
-          "explain": "The Russian government, named after the fortress in Moscow where it is based.",
+          "term": "Caretaker government",
+          "explain": "A temporary government that runs the country until a new one takes office.",
+          "aliases": []
+        },
+        {
+          "term": "Sabotage",
+          "explain": "Deliberately damaging something to cause harm or disruption.",
           "aliases": []
         }
       ]
@@ -415,43 +440,41 @@
       "id": "wd-pol-2",
       "section": "world",
       "category": "politics",
-      "headline": "Suicide bombing at a funeral in north-west Pakistan kills at least 19 people",
-      "dek": "The funeral was for two people shot the day before. No group has claimed responsibility.",
-      "caveman": "A suicide bombing at a funeral in north-west Pakistan killed at least 19 people and wounded more than 50, officials said. The BBC reported this on Thursday, 24 December. The funeral was in the Bara area of Khyber Pakhtunkhwa province, for two people who had been shot the day before. A witness told AFP that the explosion happened just as the funeral prayer ended, causing \"widespread devastation\". No group has claimed responsibility. Local police blamed the Pakistani Taliban, which they call Fitna al Khawarij. The group denied involvement. Later reports said the death toll rose. Pakistan's President Asif Ali Zardari condemned the attack and said people who target civilians and mourners deserve no leniency.",
-      "why_it_matters": "Attacks on civilians and mourners cause fear and grief. The bombing adds to security concerns in Pakistan's north-west, near the Afghan border.",
-      "camps": "Pakistani leaders condemned the attack and ordered medical care and an investigation. Pakistan often accuses Afghanistan's Taliban rulers of sheltering militant groups, which the Afghan Taliban deny, saying militancy is Pakistan's internal problem.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo",
-      "published": "2026-12-24",
+      "headline": "Trump says the US has \"a chance to free Cuba\" as lawmakers from both parties warn against war",
+      "dek": "Caribbean countries have offered to help the US and Cuba talk, while the US moves military forces into the region.",
+      "caveman": "US President Donald Trump told a Fox News correspondent on Sunday, 27 December, that the US has \"a chance to free Cuba\", according to the correspondent. He also claimed Cuba is building more drones and missiles. The US has moved military forces to southern Florida and to Guantánamo Bay, a US base on Cuba, for exercises. A US military official said the forces were conducting training. The Caribbean Community, a group of regional countries, offered to mediate. It wants to reduce tensions, avoid war and improve the humanitarian situation in Cuba. Cuba has been almost completely cut off from oil supplies since January, after the US seized Venezuela's president, Nicolás Maduro. Venezuela had supplied Cuba with oil.",
+      "why_it_matters": "A US attack on Cuba could cause a wider conflict and worsen conditions for Cubans, who already face severe shortages.",
+      "camps": "Trump's administration says Cuba's government is weak and that the US does not want Cuba to threaten it. Democratic leader Hakeem Jeffries said the US must not launch military action. Republican Senator Jerry Moran said there was no sign that Cuba poses an immediate threat. Cuba's communist government has ruled since 1959.",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
+      "published": "2026-12-28",
       "image": "images/wd-pol-2.jpg",
-      "image_alt": "Emergency workers searching the scene after the bombing",
-      "image_credit": "Photo: Reuters (via BBC News)",
+      "image_alt": "People walking along a street in Havana, Cuba",
+      "image_credit": "Photo: Ernesto Mastrascusa/EPA",
       "terms": [
         {
-          "term": "suicide bombing",
-          "explain": "An attack in which the attacker blows up explosives and dies in the blast.",
+          "term": "Mediate",
+          "explain": "To help two sides in a conflict talk and reach an agreement.",
           "aliases": []
         },
         {
-          "term": "Khyber Pakhtunkhwa",
-          "explain": "A province in north-west Pakistan, near the border with Afghanistan.",
+          "term": "Caribbean Community",
+          "explain": "A group of Caribbean countries and territories that work together, also called Caricom.",
           "aliases": []
         },
         {
-          "term": "Pakistani Taliban",
-          "explain": "A militant group in Pakistan, also called the TTP, separate from the Afghan Taliban.",
-          "aliases": [
-            "TTP"
-          ]
-        },
-        {
-          "term": "claim responsibility",
-          "explain": "When a group says publicly that it carried out an attack.",
+          "term": "Blockade",
+          "explain": "Actions that stop goods, such as fuel, from entering or leaving a place.",
           "aliases": []
         },
         {
-          "term": "militant",
-          "explain": "A person who uses violence for a political or religious cause.",
+          "term": "Guantánamo Bay",
+          "explain": "An area in Cuba leased by the United States and used as a US naval base.",
+          "aliases": []
+        },
+        {
+          "term": "Humanitarian",
+          "explain": "Concerned with protecting people's lives and reducing suffering.",
           "aliases": []
         }
       ]
@@ -460,41 +483,43 @@
       "id": "wd-pol-3",
       "section": "world",
       "category": "politics",
-      "headline": "US defence secretary Pete Hegseth reportedly approves Pentagon help for ICE deportation flights next year",
-      "dek": "A memo reportedly approves 800 flight hours, including free flights inside the US for immigration enforcement.",
-      "caveman": "US Defense Secretary Pete Hegseth has approved Pentagon support for deportation flights run by Immigration and Customs Enforcement (ICE) next year, according to reports on Thursday. The Guardian said an internal Pentagon memo from Monday, obtained by The Hill and the Associated Press, approved 800 flight mission hours. This includes up to six flights a week inside the US for ICE that ICE would not have to pay for, and three paid flights from Harlingen, Texas, to San Pedro Sula in Honduras. In September, the Pentagon approved up to 5,000 National Guard troops to help with paperwork at ICE facilities. Deportation flights mostly use charter airlines hired by ICE, with a smaller share on military planes.",
-      "why_it_matters": "Using the military for immigration enforcement is controversial. It raises questions about the role of the armed forces and the treatment of migrants.",
-      "camps": "Supporters of the Trump administration's deportation policy say military help is needed. Critics question the use of military resources for immigration and raise concerns about conditions on deportation flights. A federal judge on Wednesday temporarily blocked a plan to deport more than 4,400 Somali refugees.",
+      "headline": "Israel launches new airstrikes in eastern Lebanon, a day after killing Hezbollah's military commander",
+      "dek": "Lebanon's president calls the attacks a dangerous escalation and a violation of Lebanon's sovereignty.",
+      "caveman": "Israel carried out a series of airstrikes on Sunday, 27 December, in Lebanon's eastern Bekaa region, where Hezbollah is strong. Before two strikes on a building in the village of Nabi Chit, the Israeli military warned residents to move at least 300 metres away. Israeli officials said the targets included a weapons storage site and parts of a Hezbollah military site once used to make missiles. On Saturday, an Israeli strike south of Beirut killed Mohammed Ali Sharf, Hezbollah's military commander. No strike had come this close to Beirut since the two sides agreed to a ceasefire in June. Lebanon's President Joseph Aoun said the weekend attacks were a dangerous escalation and violated Lebanon's sovereignty.",
+      "why_it_matters": "The fighting puts civilians at risk and weakens the ceasefire. Lebanon is also facing growing conflict inside the country.",
+      "camps": "Israel says it targeted Hezbollah weapons and military facilities. A resident of Nabi Chit asked why Israel was targeting unarmed people living peacefully. Inside Lebanon, Hezbollah supporters have protested after the government sent 11 Hezbollah members to court over explosives. The government wants to bring weapons under state control, while Hezbollah says disarming would threaten its existence.",
       "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/us-news/2026/dec/24/hegseth-pentagon-support-for-ice-deportation-flights",
-      "published": "2026-12-24",
+      "source_url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+      "published": "2026-12-28",
       "image": "images/wd-pol-3.jpg",
-      "image_alt": "Pete Hegseth speaking at an event in Phoenix",
-      "image_credit": "Photo: Jae C Hong/AP (via The Guardian)",
+      "image_alt": "Rubble and damaged buildings after an Israeli strike in Nabi Chit, Lebanon",
+      "image_credit": "Photo: AFP/Getty Images",
       "terms": [
         {
-          "term": "Pentagon",
-          "explain": "The headquarters of the US Department of Defense, often used to mean the department itself.",
+          "term": "Hezbollah",
+          "explain": "A Lebanese political party and armed group, allied with Iran.",
           "aliases": []
         },
         {
-          "term": "ICE",
-          "explain": "US Immigration and Customs Enforcement, the agency that detains and deports immigrants.",
+          "term": "Airstrike",
+          "explain": "An attack carried out by aircraft.",
+          "aliases": [
+            "airstrikes"
+          ]
+        },
+        {
+          "term": "Ceasefire",
+          "explain": "An agreement between fighting sides to stop fighting.",
           "aliases": []
         },
         {
-          "term": "deportation",
-          "explain": "Sending a person out of a country, usually because they have no legal right to stay.",
+          "term": "Sovereignty",
+          "explain": "A country's right to control its own territory and decisions.",
           "aliases": []
         },
         {
-          "term": "National Guard",
-          "explain": "A US military reserve force that can be called up by states or the federal government.",
-          "aliases": []
-        },
-        {
-          "term": "charter airline",
-          "explain": "An airline hired to fly specific trips, rather than running regular public routes.",
+          "term": "Escalation",
+          "explain": "When a conflict becomes more serious or violent.",
           "aliases": []
         }
       ]
@@ -503,41 +528,45 @@
       "id": "wd-pol-4",
       "section": "world",
       "category": "politics",
-      "headline": "Ousted Bangladesh leader Sheikh Hasina plans to return from exile on Saturday, her aide says",
-      "dek": "Hasina was sentenced to death in absentia. Bangladesh's government says she cannot enter without valid travel documents.",
-      "caveman": "Sheikh Hasina, the former prime minister of Bangladesh, plans to return home from exile in India on Saturday by crossing the land border, her political aide said. The aide, Abu Obaidha Arin, told AFP that Hasina had \"expressed her determination\" to come home through the Benapole-Petrapole crossing. He said at least 20 million people would welcome her. Hasina, 79, was sentenced to death in absentia for crimes against humanity over a deadly crackdown on protesters during the 2024 uprising that removed her from power. The UN estimates up to 1,400 people were killed. Hasina has rejected the charges. She fled to India in August 2024 after 15 years in power. At least 26 people have been killed in clashes between rival political groups since November, according to police and rights groups.",
-      "why_it_matters": "Hasina's possible return could increase political tension in Bangladesh and affect its relationship with India, which has sheltered her.",
-      "camps": "Hasina's aide described her return as \"historic\". An assistant to Prime Minister Tarique Rahman said it was \"not possible\" for her to enter without valid travel documents, and that a convicted fugitive cannot get such documents. Bangladesh's government has urged her to seek extradition from India if she is serious about returning.",
+      "headline": "Pakistan shuts down Al Jazeera's office in Islamabad after anger over its reporting",
+      "dek": "The government cites paperwork problems. Al Jazeera says the closure harms press freedom.",
+      "caveman": "Al Jazeera said Pakistan's government has closed its office in the capital, Islamabad. Officials announced the ban on Friday. Al Jazeera later showed CCTV video of security officers walking into its bureau. Pakistan said Al Jazeera had not filed the correct documents to keep its legal permission. Before that, officials were angered by how Al Jazeera reported an assault in Balochistan on the Reko Diq mine. A separatist group claimed responsibility for the attack, in which eight hostages were killed, including three foreigners. Information Minister Attaullah Tarar said Al Jazeera had played down terrorism by describing the attackers as fighters and separatists.",
+      "why_it_matters": "Closing a news organization limits the information people can receive. In the press freedom ranking by Reporters Without Borders, Pakistan is 153rd; the ranking covers 180 countries.",
+      "camps": "Pakistan's government insists the paperwork issue is separate from its criticism of the reporting. Al Jazeera called the closure a serious escalation that undermines press freedom and demanded that it be reversed immediately.",
       "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home",
-      "published": "2026-12-24",
+      "source_url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
+      "published": "2026-12-26",
       "image": "images/wd-pol-4.jpg",
-      "image_alt": "Former Bangladesh prime minister Sheikh Hasina",
-      "image_credit": "Photo: Daniel Leal-Olivas/POOL AFP/AP (via The Guardian)",
+      "image_alt": "A security guard sits at the reception desk of Al Jazeera's closed office in Islamabad",
+      "image_credit": "Photo: Muhammad Yousuf/AP",
       "terms": [
         {
-          "term": "exile",
-          "explain": "Living outside your home country, often because it is not safe or allowed to return.",
+          "term": "Press freedom",
+          "explain": "The right of journalists to report news without improper government control or punishment.",
           "aliases": []
         },
         {
-          "term": "in absentia",
-          "explain": "When a court tries or sentences someone who is not present.",
+          "term": "Bureau",
+          "explain": "A news organization's office in a particular city or country.",
+          "aliases": [
+            "office"
+          ]
+        },
+        {
+          "term": "Separatist",
+          "explain": "A person or group seeking to separate a region from a country or gain greater independence.",
+          "aliases": [
+            "separatists"
+          ]
+        },
+        {
+          "term": "Balochistan",
+          "explain": "A large province in south-western Pakistan.",
           "aliases": []
         },
         {
-          "term": "crimes against humanity",
-          "explain": "Serious crimes such as murder or persecution committed as part of a widespread attack on civilians.",
-          "aliases": []
-        },
-        {
-          "term": "extradition",
-          "explain": "When one country hands over a person to another country for trial or punishment.",
-          "aliases": []
-        },
-        {
-          "term": "Awami League",
-          "explain": "Sheikh Hasina's political party.",
+          "term": "Reporters Without Borders",
+          "explain": "An international organization that defends journalists and ranks countries on press freedom.",
           "aliases": []
         }
       ]
@@ -546,43 +575,53 @@
       "id": "wd-lit-1",
       "section": "world",
       "category": "literature",
-      "headline": "Who's hot: Quentin Tarantino turns the Cliff Booth sequel into a novel, and a Guardian reviewer calls it \"richly entertaining\"",
-      "dek": "The book is a novel version of the film \"The Further Mis-Adventures of Cliff Booth\", but the two are not exactly the same.",
-      "caveman": "American film-maker Quentin Tarantino has written a novel called \"The Adventures of Cliff Booth\". It is based on the film \"The Further Mis-Adventures of Cliff Booth\", which Tarantino wrote but David Fincher directed. Brad Pitt plays Cliff Booth, a relaxed former Hollywood stuntman. The Guardian reviewed the book on 24 December. In 2021, Tarantino did the same thing with his film \"Once Upon a Time ... in Hollywood\". The story is set in Los Angeles in 1977. Cliff helps powerful Hollywood people who are being blackmailed, but instead of paying, he often attacks the bad guys and keeps the money. The reviewer said the book and film are \"variant texts\" that do not fully match. In the book, Cliff's old friend Rick Dalton, played by Leonardo DiCaprio in the first film, appears in person.",
-      "why_it_matters": "Tarantino is one of the best-known American film-makers. His books show how films and novels can tell the same story in different ways.",
-      "camps": "The reviewer called the book \"a richly entertaining experience\" with a \"structurally daring\" mix of print and film. But the reviewer also said some changes make no sense, and that Cliff seems less charming in the book, where his cynicism and \"old-school sexism\" can be uncomfortable without Brad Pitt's performance.",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/books/2026/dec/24/the-adventures-of-cliff-booth-by-quentin-tarantino-review-spot-the-differences-from-the-film",
-      "published": "2026-12-24",
+      "headline": "Who's hot and who's not in US books in 2026: fantasy, audiobooks and \"Yesteryear\" rise, while nonfiction and Biden's memoir struggle",
+      "dek": "Adult fiction sales rose 8%, adult nonfiction print sales fell 7%, and AI caused both settlements and panic.",
+      "caveman": "A New York Times review of the US book year, republished by West Hawaii Today on 27 December, looked at the winners and losers of 2026. Fantasy books about fairies and dragons again led bestseller lists. Fans held about 2,000 midnight parties for Sarah J. Maas's new book, \"A Court of Splintered Harmony\". \"Yesteryear\", Caro Claire Burke's first novel about a social media influencer living a traditional wife lifestyle, became a hit and has a film adaptation planned. Belle Burden's divorce memoir \"Strangers\" sold about 282,000 print copies. Not everything sold well: Joe Biden's memoir \"Promise Me, America\" sold only about 20,700 print copies in its first week. Adult fiction sales rose 8% through early December, while adult nonfiction print sales fell 7%. Audiobook revenue rose 12.8% in the first ten months.",
+      "why_it_matters": "These trends show what American readers are choosing and how technology is changing the way writers earn money.",
+      "camps": "Publishers and agents said it is getting harder to reach distracted readers. AI was a major source of tension: Anthropic settled for $1.5 billion with writers and publishers whose pirated books it had downloaded for AI training, but many authors considered the $3,000 payments small. Some observers think AI chatbots and a tiring news cycle may be reducing demand for nonfiction.",
+      "source_name": "West Hawaii Today (New York Times News Service)",
+      "source_url": "https://www.westhawaiitoday.com/2026/12/27/opinion/ai-and-trad-wives-made-their-mark-on-a-momentous-year-for-books/",
+      "published": "2026-12-27",
       "image": "images/wd-lit-1.jpg",
-      "image_alt": "Brad Pitt as Cliff Booth in the film The Further Mis-Adventures of Cliff Booth",
-      "image_credit": "Photo: Netflix/PA (via The Guardian)",
+      "image_alt": "A person reads on the floor beside stacks of books at the Strand bookstore in New York",
+      "image_credit": "Photo: Michelle V. Agins/The New York Times",
       "terms": [
         {
-          "term": "novelisation",
-          "explain": "A novel based on a film or TV story.",
+          "term": "Bestseller",
+          "explain": "A book that sells a very large number of copies.",
           "aliases": [
-            "novelization"
+            "bestseller lists"
           ]
         },
         {
-          "term": "stuntman",
-          "explain": "A person who performs dangerous actions in films in place of an actor.",
+          "term": "Nonfiction",
+          "explain": "Books about real people, events or facts.",
           "aliases": []
         },
         {
-          "term": "sequel",
-          "explain": "A film or book that continues an earlier story.",
+          "term": "Memoir",
+          "explain": "A book in which an author writes about their own life.",
           "aliases": []
         },
         {
-          "term": "variant texts",
-          "explain": "Different versions of the same story.",
-          "aliases": []
+          "term": "Audiobook",
+          "explain": "A recording of a book being read aloud.",
+          "aliases": [
+            "Audiobook",
+            "audiobooks"
+          ]
         },
         {
-          "term": "blackmail",
-          "explain": "Forcing someone to pay money by threatening to reveal secrets.",
+          "term": "Trad wife",
+          "explain": "Short for \"traditional wife\", often used for influencers who promote a traditional role of homemaking.",
+          "aliases": [
+            "traditional wife"
+          ]
+        },
+        {
+          "term": "BookScan",
+          "explain": "A service that tracks most print book sales in the United States.",
           "aliases": []
         }
       ]
@@ -591,45 +630,45 @@
       "id": "wd-lit-2",
       "section": "world",
       "category": "literature",
-      "headline": "Not hot: Roxane Gay defends her literary magazine The Rumpus against claims that it published AI writing",
-      "dek": "Gay says only writers of colour have been accused. A computer scientist says an AI detector flagged several Rumpus articles.",
-      "caveman": "The Boston Globe reported on 23 December about a fight in the US literary world over artificial intelligence. Roxane Gay, a well-known writer and editor, defended her online literary magazine, The Rumpus, against accusations that it published writing made by AI. On 15 December, Gay posted on Threads: \"To date only writers of color have been accused and the accusers have all been white women. I hate AI but I hate witch hunts even more.\" A fiction writer later said she had sent Gay an email raising concerns about a writer. Over the weekend, a computer scientist at Stony Brook University wrote that an AI detector called Pangram had identified several Rumpus articles as written by AI. Gay said The Rumpus bans AI use in submissions, but its editors do not use AI detectors because they are \"not yet particularly consistent, reliable, or infallible\".",
-      "why_it_matters": "The debate shows growing worry about AI in writing, and questions about whether AI detectors are accurate or fair.",
-      "camps": "Gay says accusations without real evidence are harmful, and she points to racial patterns in who gets accused. Critics worry that magazines may publish AI writing. Experts have questioned how reliable AI detectors are.",
-      "source_name": "The Boston Globe",
-      "source_url": "https://www.bostonglobe.com/2026/12/23/arts/roxane-gay-literary-magazine-ai-use/",
-      "published": "2026-12-23",
+      "headline": "Who's hot: Romance writer Abby Jimenez shares her new holiday novel as New Hampshire bookstores sell \"blind date\" books",
+      "dek": "NHPR's holiday book show also featured recommendations from authors and local booksellers.",
+      "caveman": "New Hampshire Public Radio published its holiday book recommendations on 26 December. The programme spoke with Abby Jimenez, a popular romance author, about \"A Married Little Christmas\", her latest book. Jimenez said people want to curl up with a hot drink by the fire and read a holiday book to feel the season. Rachel Kanter, founder and owner of Lovestruck Books, said shoppers are also buying wrapped books without knowing the title. The wrapping gives hints about the kind of book inside. This is called a \"blind date with a book\". She said the books are already wrapped, which makes them easy holiday gifts. Other recommendations included books about Jimmy Carter, children who become online influencers, and a fantasy novel by Kimberly Lemming.",
+      "why_it_matters": "Holiday gifts are an important time for authors and small bookstores. New ways of selling books can help independent shops attract customers.",
+      "camps": "The recommendations came from several kinds of readers: authors who had appeared on the show and local booksellers. They included well-known books as well as less famous ones.",
+      "source_name": "NHPR",
+      "source_url": "https://www.nhpr.org/show/check-this-out/2026-12-26/check-this-out-our-favorite-books-of-2026-for-holiday-gifting-and-reading",
+      "published": "2026-12-26",
       "image": "images/wd-lit-2.jpg",
-      "image_alt": "Writer and editor Roxane Gay",
-      "image_credit": "Photo: Philip Cheung/The New York Times (via The Boston Globe)",
+      "image_alt": "A smiling woman in a radio studio holds up two books, including one by Abby Jimenez",
+      "image_credit": "Photo: Jessica Hunt/NHPR",
       "terms": [
         {
-          "term": "literary magazine",
-          "explain": "A magazine that publishes fiction, poetry and essays.",
+          "term": "Romance novel",
+          "explain": "A story mainly about people falling in love.",
           "aliases": [
-            "literary journal"
+            "romance"
           ]
         },
         {
-          "term": "AI detector",
-          "explain": "A tool that tries to tell whether text was written by artificial intelligence. It can be wrong.",
+          "term": "Blind date with a book",
+          "explain": "A wrapped book sold with only a few hints, so the buyer discovers the title after opening it.",
           "aliases": []
         },
         {
-          "term": "witch hunt",
-          "explain": "An unfair campaign to find and punish people, often based on weak evidence.",
+          "term": "Public radio",
+          "explain": "Radio stations that serve the public and are often supported by listeners, donors and public funding.",
           "aliases": []
         },
         {
-          "term": "writers of color",
-          "explain": "Writers who are not white.",
+          "term": "Influencer",
+          "explain": "A person who has many followers on social media and can affect what they buy or think.",
           "aliases": [
-            "writers of colour"
+            "influencers"
           ]
         },
         {
-          "term": "submission",
-          "explain": "A piece of writing sent to a magazine or publisher.",
+          "term": "NHPR",
+          "explain": "New Hampshire Public Radio, a public radio station in the US state of New Hampshire.",
           "aliases": []
         }
       ]
@@ -638,36 +677,48 @@
       "id": "wd-lit-3",
       "section": "world",
       "category": "literature",
-      "headline": "A rare first edition of \"Moby-Dick\" turns up nearly a century after it was stolen from the New York Public Library",
-      "dek": "A Long Island couple found the long-lost book. The library wants it back.",
-      "caveman": "A rare first edition of Herman Melville's novel \"Moby-Dick\" has appeared again, almost 100 years after it was stolen. The New York Times reported on 24 December that a couple from Long Island, near New York City, came across the long-lost book. The New York Public Library wants the book back. Gothamist, a New York news site, said the book was stolen in a 1931 heist. \"Moby-Dick\", published in 1851, is one of the most famous American novels. It tells the story of Captain Ahab, who hunts a white whale.",
-      "why_it_matters": "Rare first editions are important cultural objects. This case raises questions about who owns stolen books when they reappear many years later.",
-      "camps": "The library wants the book returned because it was stolen from its collection. The reports available do not give the couple's side in detail.",
-      "source_name": "Gothamist",
-      "source_url": "https://gothamist.com/news/early-addition-the-nypls-white-whale-getting-back-its-1st-edition-of-moby-dick",
-      "published": "2026-12-24",
+      "headline": "US president will now choose the head of the Copyright Office, raising concerns for authors and AI rules",
+      "dek": "The change was included in a recent government funding bill. The Senate must still confirm the president's choice.",
+      "caveman": "NPR reported on 27 December that the US president will now directly choose who leads the US Copyright Office. The change was part of a temporary funding bill that prevented a government shutdown a few weeks ago. Congress will now appoint the Librarian of Congress, who leads the Library of Congress, where the Copyright Office is based. In 2025, President Trump fired Librarian of Congress Carla Hayden. A few days later he tried to fire Shira Perlmutter, the head of the Copyright Office. This happened shortly after her office released a report suggesting that some ways of training generative AI could violate copyright. Perlmutter sued and, for now, got her job back.",
+      "why_it_matters": "The Copyright Office advises lawmakers on rules that affect writers, musicians and AI companies. Who leads it could influence how authors' work is protected.",
+      "camps": "Copyright lawyer Eric Schwartz worries the office could become political and lose its objectivity. Keith Kupferschmid of the Copyright Alliance, which represents authors and music publishers, said Senate confirmation provides a check against choosing someone strongly biased toward AI companies. NPR said it had contacted the White House for comment.",
+      "source_name": "NPR",
+      "source_url": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office",
+      "published": "2026-12-27",
       "image": "images/wd-lit-3.jpg",
-      "image_alt": "People walking past the New York Public Library building on Fifth Avenue",
-      "image_credit": "Photo: Gary Hershorn/Getty Images (via Gothamist)",
+      "image_alt": "Shira Perlmutter speaks at a hearing",
+      "image_credit": "Photo: Mariam Zuhaib/AP",
       "terms": [
         {
-          "term": "first edition",
-          "explain": "The first printed version of a book, often valuable if rare.",
+          "term": "Copyright",
+          "explain": "The legal right of creators to control how their books, music, art and other works are copied and used.",
+          "aliases": [
+            "Copyright Office"
+          ]
+        },
+        {
+          "term": "US Copyright Office",
+          "explain": "The US government office that registers copyrights and advises on copyright law.",
           "aliases": []
         },
         {
-          "term": "heist",
-          "explain": "A robbery, especially a carefully planned one.",
+          "term": "Generative AI",
+          "explain": "Artificial intelligence that creates new text, images, music or other content after learning from large amounts of data.",
           "aliases": []
         },
         {
-          "term": "Moby-Dick",
-          "explain": "A novel by Herman Melville about a captain hunting a white whale.",
+          "term": "Fair use",
+          "explain": "A US legal rule that allows limited use of copyrighted material without permission in some situations.",
           "aliases": []
         },
         {
-          "term": "rare book",
-          "explain": "An old or unusual book that is hard to find and often valuable.",
+          "term": "Senate",
+          "explain": "One of the two chambers of the US Congress. It approves many presidential appointments.",
+          "aliases": []
+        },
+        {
+          "term": "Government shutdown",
+          "explain": "When parts of the US government stop working because Congress has not approved funding.",
           "aliases": []
         }
       ]
@@ -676,43 +727,46 @@
       "id": "wd-lit-4",
       "section": "world",
       "category": "literature",
-      "headline": "Who's coming: big April 2027 print runs for children's books include Grumpy Monkey, Margaret Rogerson and Oliver Jeffers",
-      "dek": "Publishers Weekly lists new children's and teen books, with first printings of up to 200,000 copies.",
-      "caveman": "Publishers Weekly published its April 2027 on-sale calendar for children's books on 23 December. A print run is the number of copies a publisher prints. A big print run often means the publisher expects strong sales. \"Grumpy Monkey Summer Breakdown\" by Suzanne Lang, with pictures by Max Lang, has a planned printing of 200,000 copies. The paperback of the graphic novel \"Charlie and the Chocolate Factory\" by Roald Dahl has 150,000 copies, plus 50,000 hardcovers. \"Knight Eternal\" by Margaret Rogerson has 175,000 copies. \"The Fox Bride\" deluxe edition by Sasha Peyton Smith and \"Gravespell\" have 150,000 copies each. \"Happy Birthday from the Crayons\" by Drew Daywalt, with pictures by Oliver Jeffers, is also on the list.",
-      "why_it_matters": "Children's books are a big part of US publishing. Large print runs show which authors and series publishers think young readers will want.",
-      "camps": "Print runs are publishers' plans, not sales results. A big printing shows confidence, but it does not guarantee that readers will buy the books.",
-      "source_name": "Publishers Weekly",
-      "source_url": "https://www.publishersweekly.com/pw/by-topic/new-titles/on-sale-calendar/article/102089-the-on-sale-calendar-april-2027-children-s-books.html",
-      "published": "2026-12-23",
+      "headline": "Washington book reviewers highlight five new books, including a critical look at the American Girl doll founder",
+      "dek": "The Washington Independent Review of Books shared excerpts from its latest reviews of fiction and nonfiction.",
+      "caveman": "The Washington Independent Review of Books published its weekly review roundup on 26 December. One review looked at Amanda FitzSimons's \"An American Girl\", about Pleasant Rowland, who founded the American Girl dolls. Reviewer Mary Lisa Gavenas felt the author was too hard on Rowland, describing her as controlling, and asked whether male founders would have been judged the same way. Other featured books included Mohammed Tarazi's novel \"City of the Silenced\", which the reviewer described as a story full of lies and mistrust; Rosa Campbell's book about researcher Shere Hite and her famous report on women's sexual experiences; Niall Williams's novel \"O Now!\", which the reviewer praised; and Sarah Clegg's \"The Dead of Winter\", about frightening Christmas creatures.",
+      "why_it_matters": "Reviews help readers decide what to read and show which new books are getting attention from critics.",
+      "camps": "The excerpts show different reactions. The American Girl review questioned the author's treatment of a female founder, while the review of \"O Now!\" warmly recommended the novel.",
+      "source_name": "Washington Independent Review of Books",
+      "source_url": "https://www.washingtonindependentreviewofbooks.com/features/our-week-in-reviews-12-26-26",
+      "published": "2026-12-26",
       "image": "images/wd-lit-4.jpg",
-      "image_alt": "Cover image for the Publishers Weekly April 2027 children's books on-sale calendar",
-      "image_credit": "Image: Publishers Weekly",
+      "image_alt": "Five book covers featured in the weekly review roundup",
+      "image_credit": "Image: Washington Independent Review of Books",
       "terms": [
         {
-          "term": "print run",
-          "explain": "The number of copies of a book printed at one time.",
-          "aliases": []
-        },
-        {
-          "term": "middle grade",
-          "explain": "Books for children roughly aged 8 to 12.",
-          "aliases": []
-        },
-        {
-          "term": "YA",
-          "explain": "Young adult books, usually for teenagers.",
+          "term": "Book review",
+          "explain": "An article in which a critic describes and judges a book.",
           "aliases": [
-            "young adult"
+            "review",
+            "reviews"
           ]
         },
         {
-          "term": "picture book",
-          "explain": "A book for young children that tells its story mainly through pictures.",
+          "term": "Excerpt",
+          "explain": "A short piece taken from a longer text.",
+          "aliases": [
+            "excerpts"
+          ]
+        },
+        {
+          "term": "American Girl",
+          "explain": "A US brand of dolls, each linked to stories about girls in different times or situations.",
           "aliases": []
         },
         {
-          "term": "graphic novel",
-          "explain": "A long story told in comic-strip form.",
+          "term": "Translation",
+          "explain": "A version of a text rewritten in another language.",
+          "aliases": []
+        },
+        {
+          "term": "Krampus",
+          "explain": "A horned creature from European folklore associated with Christmas.",
           "aliases": []
         }
       ]
@@ -720,42 +774,49 @@
     {
       "id": "wd-soc-1",
       "section": "world",
-      "category": "society",
-      "headline": "\"We had to put three babies in one incubator\": inside a crowded neonatal ward in Gaza",
-      "dek": "Gaza has fewer incubators than before the war, while more babies are born sick or premature.",
-      "caveman": "The Guardian reported on 24 December from a neonatal intensive care unit at al-Sahaba hospital in Gaza, one of the few still working. The unit has nine incubators and only one ventilator. On the day of the visit, every bed was full. A newborn girl with breathing problems had to wait in an incubator in a corridor because intensive care was full. Before the war, Gaza had eight neonatal units with 178 incubators. At least three key hospital units were destroyed during the war. Unicef data shows there are now 134 incubators, and only 51 are equipped for high-level intensive care. Medical Aid for Palestinians says the number of babies admitted to neonatal units rose 49% compared with a year earlier, driven by sepsis and breathing problems. A doctor said staff sometimes had to put two or three babies in one incubator.",
-      "why_it_matters": "Newborn babies need special care to survive. The shortage of equipment shows the strain on Gaza's health system and the risks to the youngest patients.",
-      "camps": "Doctors describe severe overcrowding and staff working around the clock. Aid groups link the rise in sick babies to premature births and poor living conditions, including 1.4 million people living in tents. Israel has said it allows medical supplies into Gaza, while aid groups and the UN have criticised limits on supplies.",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/global-development/2026/dec/24/life-death-hope-on-gaza-neonatal-ward",
-      "published": "2026-12-24",
+      "category": "social",
+      "headline": "Congo's Ebola outbreak passes 14,000 confirmed cases, with 7,066 deaths",
+      "dek": "Violence and mistrust are making it harder for health workers to stop the rare Bundibugyo virus.",
+      "caveman": "Congo's government said on Sunday, 27 December, that confirmed cases in its Ebola outbreak had reached 14,001 since the outbreak was declared in May. Of those, 7,066 people have died. Eight of the country's 26 provinces are affected. The outbreak is caused by the rare Bundibugyo virus. There is no approved vaccine or specific treatment for it, but trials are underway. Ituri province is the center of the outbreak, with more than 8,800 cases. Fighting between government forces and rebel groups in eastern Congo has made the response harder. According to the World Health Organization, health facilities have come under attack more than 130 times since May. In Beni, seven young people were arrested after an attempted attack on a medical center, where a nurse said attackers poured gasoline on her.",
+      "why_it_matters": "This is the second-deadliest Ebola outbreak on record. Attacks on health workers make it even more difficult to care for patients and stop the disease.",
+      "camps": "Health authorities say violence, mistrust and resistance in some communities are blocking efforts to contain the virus. The deadliest Ebola outbreak on record killed more than 11,000 people in West Africa between 2014 and 2016.",
+      "source_name": "NPR",
+      "source_url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+      "published": "2026-12-28",
       "image": "images/wd-soc-1.jpg",
-      "image_alt": "A father in Gaza holding his newborn daughter, who was born with dangerously low haemoglobin",
-      "image_credit": "Photo: Amjed Tantesh/The Guardian",
+      "image_alt": "A health worker wearing blue gloves takes a sample from a patient's finger",
+      "image_credit": "Photo: Dieudonne Dirole/AP",
       "terms": [
         {
-          "term": "neonatal",
-          "explain": "Relating to newborn babies, especially in the first weeks of life.",
+          "term": "Ebola",
+          "explain": "A serious and often deadly viral disease that spreads through contact with the body fluids of infected people or animals.",
           "aliases": []
         },
         {
-          "term": "incubator",
-          "explain": "A heated, protected bed that helps sick or premature babies survive.",
+          "term": "Bundibugyo virus",
+          "explain": "A rare type of Ebola virus.",
           "aliases": []
         },
         {
-          "term": "ventilator",
-          "explain": "A machine that helps a patient breathe.",
+          "term": "Outbreak",
+          "explain": "When many people in an area get the same disease.",
           "aliases": []
         },
         {
-          "term": "premature",
-          "explain": "Born before the normal length of pregnancy.",
+          "term": "Clinical trial",
+          "explain": "A carefully controlled study to test whether a medical treatment or vaccine is safe and works.",
+          "aliases": [
+            "trials"
+          ]
+        },
+        {
+          "term": "World Health Organization",
+          "explain": "The United Nations agency responsible for international public health.",
           "aliases": []
         },
         {
-          "term": "sepsis",
-          "explain": "A dangerous reaction of the body to infection.",
+          "term": "Fatality rate",
+          "explain": "The share of people with a disease who die from it.",
           "aliases": []
         }
       ]
@@ -763,44 +824,42 @@
     {
       "id": "wd-soc-2",
       "section": "world",
-      "category": "society",
-      "headline": "Taliban stop women working as polio vaccinators in Afghanistan, as polio cases rise",
-      "dek": "Women were about 35% of vaccinators. One former vaccinator said: \"I wept for days.\"",
-      "caveman": "The Taliban have stopped women in Afghanistan from working as polio vaccinators, NPR reported on 24 December. In November, female vaccinators across the country were told to go home, health officials said. One young woman, identified only as ZH, worked as a vaccinator for about two years in northern Afghanistan. She said she and her female colleagues were told to leave and, if possible, send a man from their family to do the job. A health official said women made up about 35% of vaccinators. The official said Afghanistan has recorded 50 polio cases so far in 2026, the highest number in the world, up from 21 the year before. The World Health Organization said female health workers are important for reaching homes that male workers may not be able to enter.",
-      "why_it_matters": "Polio can paralyse children. Removing women vaccinators may make it harder to reach children, especially in areas where women cannot easily meet men outside the family.",
-      "camps": "Health officials warned that excluding women will make it harder to reach children and will harm more children, and that cuts in foreign aid make things worse. The WHO said it is looking for ways to reduce disruption. NPR said the Taliban have not published an official decree about the ban.",
-      "source_name": "NPR",
-      "source_url": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
-      "published": "2026-12-24",
+      "category": "social",
+      "headline": "Heatwave kills 13 in southern Bolivia while floods kill nine near La Paz",
+      "dek": "President Rodrigo Paz linked the extreme weather to this year's intense El Niño.",
+      "caveman": "Bolivia's President Rodrigo Paz said 13 people died in a heatwave in the southern region of Tarija, where temperatures reached 40°C. Eight died in Bermejo, including homeless people, and five in Villa Montes, including elderly people with health problems. At the same time, heavy rain in the capital region of La Paz caused rivers to overflow and floods that killed nine people. About 2,000 families in La Paz were affected, and authorities declared a state of disaster. Homes, crops and roads were damaged, leaving some communities cut off. The defence ministry was delivering food, and rescuers were still searching for a missing three-year-old boy. Health officials in Tarija increased services at public hospitals and advised people to drink enough water.",
+      "why_it_matters": "The same weather pattern can cause extreme heat in one place and floods in another. Homeless people, older people and poor communities are especially vulnerable.",
+      "camps": "Scientists explain that unusually warm Pacific waters add heat and moisture to the atmosphere, which can increase both heavy rain and heatwaves. Bolivia's varied geography helps explain why different regions experienced opposite extremes.",
+      "source_name": "BBC",
+      "source_url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko",
+      "published": "2026-12-27",
       "image": "images/wd-soc-2.jpg",
-      "image_alt": "Health workers giving polio drops to a child in Kunduz Province, Afghanistan",
-      "image_credit": "Photo: Getty Images (via NPR)",
+      "image_alt": "Colourful buildings along a street in Bolivia, with a mountain behind them",
+      "image_credit": "Photo: Getty Images (file photo)",
       "terms": [
         {
-          "term": "polio",
-          "explain": "A viral disease that can cause paralysis, especially in children. It can be prevented by vaccine.",
+          "term": "Heatwave",
+          "explain": "A period of unusually hot weather.",
           "aliases": []
         },
         {
-          "term": "vaccinator",
-          "explain": "A health worker who gives vaccines.",
+          "term": "El Niño",
+          "explain": "A periodic warming of parts of the Pacific Ocean that changes weather around the world.",
           "aliases": []
         },
         {
-          "term": "Taliban",
-          "explain": "The Islamist movement that rules Afghanistan.",
+          "term": "State of disaster",
+          "explain": "An official declaration that allows authorities to organize an emergency response.",
           "aliases": []
         },
         {
-          "term": "WHO",
-          "explain": "The World Health Organization, the United Nations agency for public health.",
-          "aliases": [
-            "World Health Organization"
-          ]
+          "term": "Vulnerable",
+          "explain": "More likely to be harmed.",
+          "aliases": []
         },
         {
-          "term": "decree",
-          "explain": "An official order made by a ruler or government.",
+          "term": "Hydrated",
+          "explain": "Having enough water in the body.",
           "aliases": []
         }
       ]
@@ -808,37 +867,42 @@
     {
       "id": "wd-soc-3",
       "section": "world",
-      "category": "society",
-      "headline": "26 Bolivian miners trapped by El Niño floods are rescued after two days underground; one miner died",
-      "dek": "Military divers went into the flooded tunnel and brought the miners out one by one.",
-      "caveman": "Twenty-six miners were rescued from a gold mine in Bolivia after nearly two days trapped underground by flash floods linked to El Niño, the Guardian reported on 24 December. One miner died. The workers were trapped from early Tuesday at the San Lorenzo de Luriacani mine in Sorata, about 150km north of La Paz. Heavy rain made a river overflow and flood the tunnel, and mud and tree trunks blocked the exit. The miners had no food or water, and oxygen was pumped in through a hose. Rescuers had to walk up to five hours to reach the mine because roads and bridges were damaged. Military divers found the miners on Wednesday evening and helped them out with ropes or ladders. The body of the miner who died was recovered early on Thursday.",
-      "why_it_matters": "El Niño has brought heavy rain, floods and landslides to parts of South America. Miners and rural communities are among those most at risk.",
-      "camps": "Early reports gave different numbers of trapped miners. The Bolivian government later said there were 27 miners, and one died. President Rodrigo Paz spoke to the survivors by video call and the government promised support for the dead miner's family.",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
-      "published": "2026-12-24",
+      "category": "social",
+      "headline": "At least 21 people die in crowd crush before Tiakola concert at stadium in Cameroon",
+      "dek": "Another 31 people were injured. The French rapper's record label cancelled the rest of his Africa tour.",
+      "caveman": "At least 21 people died and 31 were injured in a crowd crush on Saturday night, 26 December, before a concert by French rapper Tiakola in Yaoundé, the capital of Cameroon. Most of those who died were reported to be young women. The government said none of the injured were in life-threatening condition. Cameroon's territorial administration minister said the crush happened at the entrance of the Ngoa-Ekelle military stadium. About 15,000 people were expected, but an unnamed staff member told AFP that more people came. Witnesses said people began pushing to get inside at around 7 p.m. Tiakola's record label, M3LO World, called off the rest of his African concerts, citing respect for those who died and their families.",
+      "why_it_matters": "Large events need safe crowd management. When too many people try to enter through one place, people can be crushed or unable to breathe.",
+      "camps": "The minister described what happened at the entrance. Witnesses said some people ignored instructions to form a line. The incident came days after a crowd surge at Tiakola's concert in Ivory Coast caused several people to faint.",
+      "source_name": "BBC",
+      "source_url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro",
+      "published": "2026-12-27",
       "image": "images/wd-soc-3.jpg",
-      "image_alt": "Firefighters and local people searching a landslide site near Sorata, Bolivia",
-      "image_credit": "Photo: Claudia Morales/Reuters (via The Guardian)",
+      "image_alt": "People gather at night near the stadium, with shoes and belongings scattered on the ground",
+      "image_credit": "Photo: AFP via Getty Images",
       "terms": [
         {
-          "term": "El Niño",
-          "explain": "A warming of the Pacific Ocean that changes weather patterns around the world and can cause heavy rain or drought.",
+          "term": "Crowd crush",
+          "explain": "A dangerous situation in which a tightly packed crowd pushes together and people cannot move freely.",
           "aliases": []
         },
         {
-          "term": "flash flood",
-          "explain": "A sudden flood caused by heavy rain.",
+          "term": "Record label",
+          "explain": "A company that produces and sells musicians' recordings.",
           "aliases": []
         },
         {
-          "term": "Sorata",
-          "explain": "A town in the mountains of western Bolivia.",
+          "term": "Yaoundé",
+          "explain": "The capital city of Cameroon, a country in Central Africa.",
           "aliases": []
         },
         {
-          "term": "military divers",
-          "explain": "Divers from the armed forces, trained to work underwater.",
+          "term": "Sold out",
+          "explain": "When all available tickets have been sold.",
+          "aliases": []
+        },
+        {
+          "term": "Asthma",
+          "explain": "A health condition that can make breathing difficult.",
           "aliases": []
         }
       ]
@@ -846,44 +910,42 @@
     {
       "id": "wd-soc-4",
       "section": "world",
-      "category": "society",
-      "headline": "Peru landslide death toll rises to at least 54, with 60 people missing, as El Niño brings heavy rain",
-      "dek": "The landslide buried vehicles, including two buses, and destroyed part of a highway in southern Peru.",
-      "caveman": "At least 54 people have been killed and 60 more are missing after a landslide in southern Peru buried vehicles and destroyed part of a highway, the BBC reported. The landslide hit the Puno region on Monday after heavy rains linked to El Niño. Regional authorities updated the death toll on Wednesday. Families of the missing used picks and shovels to search among crushed vehicles in a riverbed filled with rocks and mud. The landslide destroyed 19 homes and a 2km stretch of highway, about 1,400km south-east of Lima. It hit vehicles including two buses carrying dozens of passengers. The mayor of nearby San Gabán said 31 bodies had been recovered, including six children. Last week, another landslide killed 25 people in Huancavelica in central Peru.",
-      "why_it_matters": "Landslides after heavy rain can kill many people quickly. The disaster shows the human cost of extreme weather linked to El Niño in the Andes.",
-      "camps": "Local emergency officials described the situation as \"very critical\" and said rescue units were being sent. President Keiko Fujimori said she would cancel an upcoming trip to the US to lead the response herself.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo",
-      "published": "2026-12-24",
+      "category": "social",
+      "headline": "At least 21 people die waiting for food and Christmas gifts in northern Nigeria",
+      "dek": "Amnesty International linked the crush partly to worsening poverty and rising food prices.",
+      "caveman": "At least 21 people were killed and several others injured on Saturday, 26 December, at the government house in Bauchi state, northern Nigeria. Thousands had gathered to collect food and Christmas gifts. Police said the crowd rushed in through the gate, causing people to fall and be trampled. Many of those killed were women and children, according to Reverend John Hayab of the Christian Association of Nigeria. He said the yearly gift distribution should have been organized through religious groups instead of asking huge crowds to gather at the governor's residence. Police ordered an investigation. The day before, at least 19 people died in two crushes in Calabar, in southern Nigeria.",
+      "why_it_matters": "When people struggle to afford basic food, large free distributions can attract desperate crowds. Safe planning is needed to protect those receiving help.",
+      "camps": "Amnesty International blamed the tragedy partly on poverty, rising food prices, corruption and poor management, and called for an investigation. Police expressed sorrow and said they would establish what happened and confirm the number of victims.",
+      "source_name": "BBC",
+      "source_url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o",
+      "published": "2026-12-27",
       "image": "images/wd-soc-4.jpg",
-      "image_alt": "The area covered by the mudslide in southern Peru",
-      "image_credit": "Photo: Getty Images (via BBC News)",
+      "image_alt": "Police vehicles and officers outside the Bauchi State Government House in Nigeria",
+      "image_credit": "Photo: Bauchi State Police Command",
       "terms": [
         {
-          "term": "landslide",
-          "explain": "A mass of rock, earth or mud sliding down a slope.",
-          "aliases": [
-            "mudslide"
-          ]
-        },
-        {
-          "term": "death toll",
-          "explain": "The number of people killed in an event.",
+          "term": "Amnesty International",
+          "explain": "An international organization that campaigns for human rights.",
           "aliases": []
         },
         {
-          "term": "Puno",
-          "explain": "A region in southern Peru, near Lake Titicaca.",
+          "term": "State government house",
+          "explain": "The official residence or office of a state governor.",
           "aliases": []
         },
         {
-          "term": "El Niño",
-          "explain": "A warming of the Pacific Ocean that changes weather and can bring heavy rain to parts of South America.",
+          "term": "Corruption",
+          "explain": "Dishonest use of power or public money for personal benefit.",
           "aliases": []
         },
         {
-          "term": "Andes",
-          "explain": "The long mountain range along the western side of South America.",
+          "term": "Beneficiary",
+          "explain": "A person who receives help or benefits.",
+          "aliases": []
+        },
+        {
+          "term": "Casualties",
+          "explain": "People killed or injured in an accident, disaster or conflict.",
           "aliases": []
         }
       ]
