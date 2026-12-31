@@ -1,55 +1,65 @@
 {
   "paper_name": "Field Notes",
-  "fetched_at": "2026-12-30T08:00:00+08:00",
-  "notes": "Wednesday 30 Dec 2026 world issue (Taipei ~08:00). Window: Tue 29 Dec morning to Wed 30 Dec morning. Economy: Chinese stocks; US soybeans; Gupta steel; UK electric car chargers. Tech (US): Google breach; Anthropic privacy test; congressional AI hearing; Meta AI chief. Politics: UN and Cuba; Mongolia Buddhist leader; Truth Social ruling; Polymarket bets. Literature (US): 2026 publishing review; Book Riot queer favourites; short books; speculative short story collections. Social: Sudan; US winter storm; Gaza; US homelessness funding.",
+  "fetched_at": "2026-12-31T08:00:00+08:00",
+  "notes": "Thursday 31 Dec 2026 world issue (Taipei ~08:00). Window: Wed 30 Dec morning to Thu 31 Dec morning. Economy: US interest rates; US restaurant bankruptcies; UK homes; Kering. Tech (US): Snap settlement; Oracle and OpenAI chips; SpaceX and Anthropic; Kalshi. Politics: Ukraine ceasefire; US-Cuba talks; South China Sea; Tulsa memorial. Literature (US): library favourites; California bestsellers; graphic memoirs; young adult books. Social: South Korean adoptions; California storm; UK workers' rights; UK IVF study.",
   "stories": [
     {
       "id": "wd-fin-1",
       "section": "world",
       "category": "economy",
-      "headline": "China's stock market is heading for its worst year since 2022",
-      "dek": "China makes more advanced technology, but many Chinese companies are still not earning more money for their investors.",
-      "caveman": "A widely used index of Chinese company shares, MSCI China, has fallen 22.2% this year. If it ends the year there, 2026 will be its worst year since 2022. Tech shares in Hong Kong have dropped even more, by 36%. Meanwhile, stock markets in Taiwan and South Korea have risen, helped by AI. China sells a lot of electric cars and robots to other countries. But at home, the housing market has been weak for six years. Many families have lost wealth because their homes are worth less, so they spend less.",
-      "why_it_matters": "China is the world's second-largest economy. What happens there affects jobs and trade in many other countries.",
-      "camps": "Some investors think Chinese AI still has a bright future, but only a few companies will make good profits. The Chinese government has tried to support the market. One analyst at Lombard Odier said those steps are not enough by themselves, though more support could help stocks recover in early 2027.",
+      "headline": "US central bank officials expect to raise interest rates again",
+      "dek": "Prices are still rising faster than officials want, and some officials considered a bigger rate increase.",
+      "caveman": "The US Federal Reserve released notes on Wednesday from its 8–9 December meeting. At that meeting, all voting members agreed to raise the main interest rate by a quarter of a percentage point, to between 4% and 4.25%. Almost all participants thought more increases would probably be needed. A couple had seen reasons to raise rates by half a point instead. Officials said prices remain high partly because building AI data centres increases demand for materials, and because of expensive energy and tariffs.",
+      "why_it_matters": "Higher interest rates make loans, mortgages and credit cards more expensive. They also affect stock markets and currencies around the world.",
+      "camps": "Most officials felt that progress in bringing inflation down to the 2% goal had stopped. A few noted that keeping rates high enough to control prices could weaken the job market. Traders see a strong chance of another small increase at the next meeting on 26–27 January.",
       "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
-      "published": "2026-12-30",
+      "source_url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+      "published": "2026-12-31",
       "image": "images/wd-fin-1.jpg",
-      "image_alt": "A person holding both hands over their face in front of computer screens showing stock prices",
-      "image_credit": "Photo: Costfoto / Nurphoto / Getty Images",
+      "image_alt": "US Federal Reserve Chair Kevin Warsh speaking at a press conference in front of American flags",
+      "image_credit": "Photo: AFP / Getty Images, via CNBC",
       "terms": [
         {
-          "term": "Stock market",
-          "explain": "A place where people buy and sell small pieces of ownership in companies.",
+          "term": "Federal Reserve",
+          "explain": "The central bank of the United States, which sets important interest rates.",
           "aliases": [
-            "stocks",
-            "stock markets"
+            "US central bank"
           ]
         },
         {
-          "term": "Index",
-          "explain": "A single number that tracks how a group of shares is doing.",
+          "term": "Interest rate",
+          "explain": "The cost of borrowing money, shown as a percentage.",
           "aliases": [
-            "MSCI China"
+            "interest rates",
+            "interest rate",
+            "rates",
+            "main interest rate"
           ]
         },
         {
-          "term": "AI",
-          "explain": "Artificial intelligence: computer systems that can learn from information and do tasks such as writing or recognising images.",
+          "term": "Inflation",
+          "explain": "A general rise in the prices of goods and services over time.",
           "aliases": []
         },
         {
-          "term": "Housing market",
-          "explain": "The buying, selling and building of homes.",
-          "aliases": []
-        },
-        {
-          "term": "Shares",
-          "explain": "Small pieces of ownership in a company.",
+          "term": "Tariffs",
+          "explain": "Taxes a government puts on goods coming from other countries.",
           "aliases": [
-            "company shares",
-            "Tech shares"
+            "tariffs"
+          ]
+        },
+        {
+          "term": "Data centre",
+          "explain": "A building full of computers that store information and run online services and AI.",
+          "aliases": [
+            "data centres"
+          ]
+        },
+        {
+          "term": "Mortgage",
+          "explain": "A loan used to buy a home.",
+          "aliases": [
+            "mortgages"
           ]
         }
       ]
@@ -58,50 +68,53 @@
       "id": "wd-fin-2",
       "section": "world",
       "category": "economy",
-      "headline": "China bought more than 700,000 tons of US soybeans",
-      "dek": "The purchase helps calm fears that a fight over computer chips would stop China from buying American crops.",
-      "caveman": "Three traders said on Tuesday that China had bought over 700,000 metric tons of soybeans from the US. Soybeans are used to make food and animal feed. China promised in October 2025 to buy 25 million tons a year. Before this deal, it had already bought about 22.5 to 23 million tons for the period ending in August 2027. The new soybeans are due to be shipped between January and April.",
-      "why_it_matters": "US farmers depend on China as a big customer. When the two countries argue, farm prices can rise or fall quickly.",
-      "camps": "Under export controls, the US recently passed a law limiting China's access to advanced AI chips. President Donald Trump let the law go ahead but said it could hurt American farmers. China has warned it may respond. China's commerce and agriculture ministries did not immediately answer requests for comment.",
+      "headline": "A record number of US restaurant businesses went bankrupt in 2026",
+      "dek": "Customers are eating out less, while food, worker and loan costs have gone up.",
+      "caveman": "At least 790 US restaurant businesses had filed for bankruptcy protection by 16 December 2026, according to BankruptcyData. That is 20% more than the 656 filings in all of 2025, and the highest number since the company started counting in 2018. Nearly 7,600 restaurant locations closed permanently in the first half of the year. Several large companies that run many KFC, Wendy's or Popeyes restaurants were among those filing. People watching their spending ate out less often, while restaurants paid more for workers and food.",
+      "why_it_matters": "Restaurants employ many people. When they close, workers lose jobs and neighbourhoods lose places where people meet.",
+      "camps": "BankruptcyData said large operators are now failing more often, and that restaurants are squeezed between fewer customers and higher costs. The head of the International Franchise Association said franchise chains can help operators by lowering costs. A TD Bank analyst said some parent companies cannot easily reduce their fees because those fees are tied to their own debts.",
       "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/29/china-reportedly-scoops-up-us-soybeans-nears-25-million-ton-purchase-target.html",
-      "published": "2026-12-29",
+      "source_url": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
+      "published": "2026-12-30",
       "image": "images/wd-fin-2.jpg",
-      "image_alt": "Soybeans pouring from machinery onto a metal surface",
-      "image_credit": "Photo: Dane Rhys / Reuters",
+      "image_alt": "Inside a True Food Kitchen restaurant, with stools along a long counter",
+      "image_credit": "Photo: Getty Images, via CNBC",
       "terms": [
         {
-          "term": "Soybeans",
-          "explain": "Beans grown mostly to feed animals and to make oil and foods such as tofu.",
-          "aliases": []
-        },
-        {
-          "term": "Metric ton",
-          "explain": "A unit of weight equal to 1,000 kilograms.",
+          "term": "Bankruptcy",
+          "explain": "A legal process for a person or business that cannot pay its debts.",
           "aliases": [
-            "tons",
-            "metric tons"
+            "bankrupt",
+            "bankruptcy protection"
           ]
         },
         {
-          "term": "AI chips",
-          "explain": "Special computer parts used to build and run artificial intelligence.",
+          "term": "Franchise",
+          "explain": "A business that pays to operate under a well-known brand and follow its rules.",
           "aliases": [
-            "computer chips"
+            "franchise chains",
+            "franchises"
           ]
         },
         {
-          "term": "Trader",
-          "explain": "A person who buys and sells goods or investments for a business or for themselves.",
+          "term": "Borrowing costs",
+          "explain": "The interest a business pays when it borrows money.",
           "aliases": [
-            "traders"
+            "loan costs"
           ]
         },
         {
-          "term": "Export controls",
-          "explain": "Rules that limit what a country allows companies to sell to other countries.",
+          "term": "Debt",
+          "explain": "Money that a person or company owes.",
           "aliases": [
-            "Under export controls"
+            "debts"
+          ]
+        },
+        {
+          "term": "Parent company",
+          "explain": "A company that owns or controls other companies.",
+          "aliases": [
+            "parent companies"
           ]
         }
       ]
@@ -110,43 +123,46 @@
       "id": "wd-fin-3",
       "section": "world",
       "category": "economy",
-      "headline": "Steel businessman Sanjeev Gupta's company empire is falling apart",
-      "dek": "Gupta was once praised for saving struggling factories. Now many workers fear losing their jobs.",
-      "caveman": "Sanjeev Gupta bought metal factories that were in trouble in Britain, Australia and other places. His group once had up to 35,000 workers. Now several remaining factories face closure or money problems. A steel mill in Newport, Wales, has closed, and 145 jobs are gone. In Whyalla, Australia, shutting the main furnaces for good cost 600 jobs. Workers at factories in Scotland are also worried.",
-      "why_it_matters": "When large factories close, whole towns can lose jobs, and local businesses that depend on those workers suffer too.",
-      "camps": "Gupta's company group says it invested more than £2 billion in Britain since 2013 and saved thousands of jobs. It blames weak markets and too much steel being produced worldwide. A critic in Scotland said the government had been misled. Britain's Serious Fraud Office has investigated suspected fraud at the group since 2021. The group denies wrongdoing.",
+      "headline": "UK house prices fell for the fourth month in a row",
+      "dek": "The war in Iran pushed up prices and interest rates, making home loans more expensive.",
+      "caveman": "The average British home cost £270,693 in December, according to Nationwide, the UK's biggest home-loan lender. That was 0.4% less than in November. The housing market had its weakest performance since January 2024. After the US-Israel war on Iran began in late February, prices for goods rose and the Bank of England raised interest rates. Nationwide counted about 65,000 approved home loans in April and about 54,500 in October.",
+      "why_it_matters": "Falling prices and fewer sales affect people who want to buy a first home, families hoping to move, and the wider economy.",
+      "camps": "Many households are being careful with money and putting off buying. Nationwide believes the slowdown is only a pause and expects prices to grow by a small 1% in 2027. It expects cheaper areas to do better than more expensive ones.",
       "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/business/2026/dec/29/sanjeev-gupta-steel-saviour-empire-collapsing",
-      "published": "2026-12-29",
+      "source_url": "https://www.theguardian.com/business/2026/dec/30/uk-house-price-growth-flatlined-iran-war-borrowing-costs",
+      "published": "2026-12-30",
       "image": "images/wd-fin-3.jpg",
-      "image_alt": "Sanjeev Gupta wearing glasses, a white hard hat and a yellow safety vest",
-      "image_credit": "Photo: Jeremy Sutton-Hibbert / Alamy",
+      "image_alt": "A row of brightly painted terraced houses in Brighton, England",
+      "image_credit": "Photo: scenicireland.com / Christopher Hill Photographic / Alamy",
       "terms": [
         {
-          "term": "Steel",
-          "explain": "A strong metal made mainly from iron, used for buildings, cars and machines.",
-          "aliases": []
-        },
-        {
-          "term": "Empire",
-          "explain": "Here, a large group of businesses controlled by one person or family.",
-          "aliases": []
-        },
-        {
-          "term": "Furnace",
-          "explain": "A very hot industrial oven used to make or melt metal.",
+          "term": "Mortgage",
+          "explain": "A loan used to buy a house or flat, paid back over many years.",
           "aliases": [
-            "furnaces"
+            "home loans",
+            "home-loan"
           ]
         },
         {
-          "term": "Serious Fraud Office",
-          "explain": "A British government agency that investigates major fraud and corruption.",
+          "term": "Bank of England",
+          "explain": "The central bank of the United Kingdom, which sets its main interest rate.",
           "aliases": []
         },
         {
-          "term": "Fraud",
-          "explain": "Dishonest behaviour meant to get money or another benefit illegally.",
+          "term": "interest rates",
+          "explain": "The cost of borrowing money.",
+          "aliases": []
+        },
+        {
+          "term": "First-time buyer",
+          "explain": "A person buying a home for the first time.",
+          "aliases": [
+            "first home"
+          ]
+        },
+        {
+          "term": "Housing market",
+          "explain": "The buying and selling of homes.",
           "aliases": []
         }
       ]
@@ -155,47 +171,49 @@
       "id": "wd-fin-4",
       "section": "world",
       "category": "economy",
-      "headline": "Britain added electric car chargers more slowly again in 2026",
-      "dek": "Charging companies are unsure how many electric cars will be on British roads in the coming years.",
-      "caveman": "Britain gained 13,200 public chargers for electric cars in 2026, bringing the total to 129,400. That is an 11% increase, a little less than last year's 13%. It is the second year in a row that growth slowed. Companies prefer to put chargers where they can earn the most money. At the same time, Britain added a record number of very fast chargers, nearly 4,400.",
-      "why_it_matters": "People are less likely to buy an electric car if they cannot easily charge it, especially in places far from big cities.",
-      "camps": "Current rules say 80% of new cars sold in 2030 must be electric. The Labour government has discussed lowering that target to as little as 53%, which has upset charging companies. Scotland's government also opposes weakening the target. Zapmap, which collects data on chargers, says the industry is now focusing more on using the chargers it already has.",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/environment/2026/dec/29/uk-electric-car-charger-rollout-ev-sales-targets",
-      "published": "2026-12-29",
+      "headline": "Boss of Gucci's owner apologises for mocking the brand's richest customers",
+      "dek": "Luca de Meo said sorry on video after a recording of his remarks to staff spread online.",
+      "caveman": "Luca de Meo leads Kering, the French luxury group that owns Gucci. On Tuesday, a former Gucci manager posted a video from a staff meeting earlier this month. In it, de Meo spoke disrespectfully about Gucci customers who spend the most, comparing them to animals that could be milked for money. On Wednesday he posted a two-minute apology saying some of his words were wrong. Kering's shares fell more than 3% early on Wednesday, then recovered some of the loss.",
+      "why_it_matters": "Luxury brands depend on loyal customers who spend a lot. Gucci's sales have been falling for three years, and Kering's shares have lost half their value this year.",
+      "camps": "De Meo said he had gone too far during a difficult conversation. The Pinault family, which controls Kering, said it still trusts him. An investment manager at GAM said Kering's situation was getting worse by the day.",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/30/kering-ceo-de-meo-apologizes-after-calling-guccis-top-clients-crazies.html",
+      "published": "2026-12-31",
       "image": "images/wd-fin-4.jpg",
-      "image_alt": "A black charging cable plugged into the back of a car at a charging station",
-      "image_credit": "Photo: Christopher Furlong / Getty Images",
+      "image_alt": "People walking past a Gucci store with the brand's name above the entrance",
+      "image_credit": "Photo: Kevin Carter / Getty Images News / Getty Images",
       "terms": [
         {
-          "term": "Electric car",
-          "explain": "A car that runs on electricity stored in a battery instead of petrol or diesel.",
+          "term": "Kering",
+          "explain": "A French company that owns luxury fashion brands, including Gucci.",
+          "aliases": []
+        },
+        {
+          "term": "Luxury",
+          "explain": "Very expensive goods, often sold under famous designer brands.",
           "aliases": [
-            "electric cars"
+            "luxury brands"
           ]
         },
         {
-          "term": "Charger",
-          "explain": "A machine that puts electricity into an electric car's battery.",
+          "term": "Shares",
+          "explain": "Small pieces of ownership in a company that people can buy and sell.",
+          "aliases": []
+        },
+        {
+          "term": "Apologise",
+          "explain": "To say sorry for something.",
           "aliases": [
-            "chargers",
-            "public chargers"
+            "apologises",
+            "apology"
           ]
         },
         {
-          "term": "Labour government",
-          "explain": "The current British national government, led by the Labour Party.",
-          "aliases": []
-        },
-        {
-          "term": "Target",
-          "explain": "A goal that a government or company plans to reach by a certain time.",
-          "aliases": []
-        },
-        {
-          "term": "Zapmap",
-          "explain": "A company that tracks and maps electric vehicle charging points in Britain.",
-          "aliases": []
+          "term": "CEO",
+          "explain": "Chief executive officer, the person who runs a company.",
+          "aliases": [
+            "Boss"
+          ]
         }
       ]
     },
@@ -203,49 +221,46 @@
       "id": "wd-tech-1",
       "section": "world",
       "category": "tech",
-      "headline": "Google says a hacker stole code from two Gemini AI models",
-      "dek": "Google says it sees no sign that customer information was taken.",
-      "caveman": "Google told US financial regulators that an attacker broke into an online testing system on 24 and 25 December. The attacker used a weakness linked to an employee's login details. They copied code from versions of two AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. Google blocked the attacker and is working with police to find out who it was.",
-      "why_it_matters": "AI companies keep their model code secret because it is valuable. If stolen, it could help competitors or criminals.",
-      "camps": "Google says there is no sign that its models were changed, that an employee helped the attacker, or that user data was accessed. It also says its services are working normally. Shares in Google's parent company, Alphabet, fell 1.6% on Tuesday.",
+      "headline": "Snapchat's owner will pay up to $500 million to settle US case over young users",
+      "dek": "Snap also agreed to change how teen accounts work and give parents more control.",
+      "caveman": "Snap, the US company behind Snapchat, agreed to a settlement with government lawyers from many US states over how children and teenagers use the app. About $350 million will go to 38 states and territories and Washington, D.C., paid over eight years, if courts approve. The total could reach $500 million if more states join. For teen users, chats will be kept for seven days instead of the usual 24 hours. Photos that may show nudity will be blurred automatically. The agreement starts on 1 February.",
+      "why_it_matters": "Parents and governments worry that social media can harm young people's safety and mental health. Snap's deal follows a much larger settlement by Meta in August.",
+      "camps": "New York Attorney General Letitia James said companies like Snap made huge profits by designing addictive apps and ignoring harm. Snap's top lawyer said the agreement gives teenagers stronger protection and parents more control. States can spend the money on youth mental health and similar programmes.",
       "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
-      "published": "2026-12-30",
+      "source_url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+      "published": "2026-12-31",
       "image": "images/wd-tech-1.jpg",
-      "image_alt": "A phone showing the Gemini logo and star symbol, resting on a green circuit board",
-      "image_credit": "Photo: Getty Images via CNBC",
+      "image_alt": "Snap CEO Evan Spiegel holding a microphone while speaking on stage",
+      "image_credit": "Photo: Michael Nagle / Bloomberg / Getty Images",
       "terms": [
         {
-          "term": "AI model",
-          "explain": "A computer system trained on large amounts of information to produce answers, text or other results.",
-          "aliases": [
-            "AI models",
-            "models",
-            "Gemini"
-          ]
-        },
-        {
-          "term": "Code",
-          "explain": "Written instructions that tell a computer what to do.",
+          "term": "Snapchat",
+          "explain": "A messaging app, popular with young people, known for messages and photos that disappear.",
           "aliases": []
         },
         {
-          "term": "Hacker",
-          "explain": "A person who breaks into computer systems. Some hackers also test systems to find weaknesses.",
+          "term": "Settlement",
+          "explain": "An agreement that ends a legal dispute without continuing the court case.",
           "aliases": [
-            "attacker"
+            "settle",
+            "agreement"
           ]
         },
         {
-          "term": "Testing system",
-          "explain": "A separate computer environment where a company tries things before releasing them to the public.",
+          "term": "Attorney general",
+          "explain": "The top government lawyer of a US state or of the federal government.",
           "aliases": [
-            "online testing system"
+            "Attorney General"
           ]
         },
         {
-          "term": "Alphabet",
-          "explain": "The company that owns Google.",
+          "term": "more control",
+          "explain": "Parents will have additional settings to manage how teenagers use Snapchat.",
+          "aliases": []
+        },
+        {
+          "term": "teen accounts",
+          "explain": "Social media accounts belonging to teenage users, which often have special safety settings.",
           "aliases": []
         }
       ]
@@ -254,39 +269,57 @@
       "id": "wd-tech-2",
       "section": "world",
       "category": "tech",
-      "headline": "Anthropic will delete data after users complained about a privacy test",
-      "dek": "The AI company says the test on some computers was meant to stop fraud.",
-      "caveman": "Anthropic, the company behind the AI chatbot Claude, ran a test from 15 to 27 December on the Claude app for computers. It collected some information from fewer than 10% of personal user accounts. Anthropic says the tool did not read chats, documents or anything people typed. The company wanted to stop people from reselling access to banned users or places where Claude is not offered. On Tuesday, it said it would delete the data.",
-      "why_it_matters": "People install apps on their own computers and expect to know what those apps collect.",
-      "camps": "Some users and security experts criticised the test. The head of cybersecurity company CrowdStrike warned that trust is hard to earn and easy to lose. Anthropic said it will be more open with users if it runs similar tests in the future. Business accounts were not part of the test.",
+      "headline": "Report: Broadcom may lend Oracle $15.7 billion for OpenAI's AI chips",
+      "dek": "The chips are designed by OpenAI and could give Nvidia more competition.",
+      "caveman": "The news site The Information reported that Broadcom had agreed to lend Oracle as much as $15.7 billion. Oracle would use the money to buy Jalapeño chips, which were designed for OpenAI, and could rent the chips to OpenAI. Oracle and Broadcom filed matching loan details with US regulators but did not name each other or the chips. Oracle said the loan's interest rate is fixed at 5.5% a year. CNBC asked all three companies for comment.",
+      "why_it_matters": "Building AI systems costs enormous amounts of money. The deal shows how a few large tech companies are financing one another's growth.",
+      "camps": "An analyst at Yole Group said Jalapeño could challenge Nvidia, which dominates advanced AI chips. Oracle's finance chief said earlier this month that Oracle has secured the funding it needs through fiscal 2030, partly through customer payments and loans from suppliers.",
       "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
-      "published": "2026-12-29",
+      "source_url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+      "published": "2026-12-30",
       "image": "images/wd-tech-2.jpg",
-      "image_alt": "Anthropic chief executive Dario Amodei speaking at a podium while holding papers",
-      "image_credit": "Photo: Michael Nagle / Bloomberg / Getty Images",
+      "image_alt": "Oracle CEO Clay Magouyrk speaking into a microphone in front of an Oracle sign",
+      "image_credit": "Photo: Shelby Tauber / Pool / Reuters",
       "terms": [
         {
-          "term": "Anthropic",
-          "explain": "An American AI company that makes Claude.",
+          "term": "Oracle",
+          "explain": "A large US technology company that sells software and runs data centres.",
           "aliases": []
         },
         {
-          "term": "Chatbot",
-          "explain": "A computer program that talks with people by answering their messages.",
+          "term": "Broadcom",
+          "explain": "A US company that designs computer chips and networking equipment.",
+          "aliases": []
+        },
+        {
+          "term": "OpenAI",
+          "explain": "A US company that develops AI systems, including ChatGPT.",
+          "aliases": []
+        },
+        {
+          "term": "Chip",
+          "explain": "A small electronic part that processes information inside computers.",
           "aliases": [
-            "Claude"
+            "chips",
+            "Jalapeño chips"
           ]
         },
         {
-          "term": "Privacy",
-          "explain": "A person's right to control their personal information.",
+          "term": "Interest rate",
+          "explain": "The extra amount paid for borrowing money, as a percentage of the loan.",
           "aliases": []
         },
         {
-          "term": "Fraud",
-          "explain": "Tricking people or breaking rules to get money or access dishonestly.",
+          "term": "regulators",
+          "explain": "Government bodies that check whether companies follow financial and other rules.",
           "aliases": []
+        },
+        {
+          "term": "Lease",
+          "explain": "To rent something for a period of time.",
+          "aliases": [
+            "rent"
+          ]
         }
       ]
     },
@@ -294,51 +327,52 @@
       "id": "wd-tech-3",
       "section": "world",
       "category": "tech",
-      "headline": "Five big tech bosses will face questions from US lawmakers in February",
-      "dek": "Democrats taking control of Congress want stronger rules for artificial intelligence.",
-      "caveman": "The leaders of OpenAI, Meta, Google, Anthropic and xAI are set to answer questions in the US House of Representatives on 9 February. They include Sam Altman, Mark Zuckerberg, Sundar Pichai, Dario Amodei and Elon Musk. Frank Pallone, the Democrat who will lead the committee, announced the hearing on Tuesday. Lawmakers have suggested independent safety checks, protections for workers and customers, and rules against AI-assisted cyberattacks.",
-      "why_it_matters": "New rules could change how AI is built and how companies use data, electricity and water.",
-      "camps": "Democrats say people want firm rules that the government can enforce. Many communities also oppose large data centres because of their effect on power prices and water. President Trump's government has generally preferred faster AI development and fewer required safety rules.",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
-      "published": "2026-12-30",
+      "headline": "Elon Musk disputes report that SpaceX secretly used Anthropic AI to train Grok",
+      "dek": "SpaceX shares fell after The New York Times published its report.",
+      "caveman": "The New York Times reported that SpaceX secretly used AI models from Anthropic to help train its own chatbot, Grok, and that Anthropic then stopped SpaceX from using them. Elon Musk responded on X that he was the one who ended the use at SpaceX and Tesla, because of what he called tainted data. He also raised concerns about intellectual property. Musk said the disagreement was resolved quickly and access returned within days. SpaceX shares fell on Wednesday.",
+      "why_it_matters": "AI companies invest huge sums in their models and often restrict competitors from using those models to build rival systems.",
+      "camps": "The Times described Anthropic as cutting off access after undisclosed use. Musk described himself as the one who stopped using Anthropic's technology. The CNBC article said the writers did not see the temporary loss of access as their biggest concern about SpaceX.",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/investingclub/2026/12/30/elon-musk-disputes-a-new-york-times-article-thats-pressuring-spacex-stock.html",
+      "published": "2026-12-31",
       "image": "images/wd-tech-3.jpg",
-      "image_alt": "Combined portrait of Elon Musk, Dario Amodei and Sam Altman",
-      "image_credit": "Composite: Getty Images",
+      "image_alt": "Elon Musk appearing on a large screen above the Nasdaq MarketSite, with the SpaceX logo",
+      "image_credit": "Photo: AFP / Getty Images, via CNBC",
       "terms": [
         {
-          "term": "Congress",
-          "explain": "The US national lawmaking body, made up of the Senate and the House of Representatives.",
+          "term": "SpaceX",
+          "explain": "Elon Musk's space and technology company.",
           "aliases": []
         },
         {
-          "term": "House of Representatives",
-          "explain": "One of the two parts of the US Congress.",
+          "term": "Anthropic",
+          "explain": "A US AI company that makes the Claude chatbot.",
           "aliases": []
         },
         {
-          "term": "Hearing",
-          "explain": "A formal meeting where lawmakers question people and collect information.",
+          "term": "Chatbot",
+          "explain": "A computer program that can have conversations with people.",
           "aliases": []
         },
         {
-          "term": "Democrats",
-          "explain": "One of the two main US political parties, generally more supportive of government regulation and social programs.",
+          "term": "Grok",
+          "explain": "An AI chatbot associated with Elon Musk's companies.",
           "aliases": []
         },
         {
-          "term": "Data centres",
-          "explain": "Large buildings full of computers that store and process information, including for AI.",
-          "aliases": [
-            "data centers"
-          ]
+          "term": "Train",
+          "explain": "To teach an AI system by showing it large amounts of data.",
+          "aliases": []
         },
         {
-          "term": "Artificial intelligence",
-          "explain": "Computer systems that can learn from data and perform tasks such as writing or making decisions.",
-          "aliases": [
-            "AI"
-          ]
+          "term": "Intellectual property",
+          "explain": "Creations of the mind, such as inventions, software and writing, that the law protects.",
+          "aliases": []
+        },
+        {
+          "term": "Tainted data",
+          "explain": "Data that is considered spoiled or unreliable.",
+          "aliases": []
         }
       ]
     },
@@ -346,43 +380,51 @@
       "id": "wd-tech-4",
       "section": "world",
       "category": "tech",
-      "headline": "Meta's AI chief apologised for private remarks about AI and humans",
-      "dek": "A recording shows Alexandr Wang describing a darker future than Meta usually presents in public.",
-      "caveman": "The New York Times obtained a recording of Alexandr Wang, Meta's chief AI officer, speaking to startup founders last summer. TechCrunch reported on Tuesday about his remarks. Wang said AI would build businesses better than people and that giant tech companies could weaken the economy. He also predicted governments would share out the wealth AI creates. He used insulting words to describe humans.",
-      "why_it_matters": "Millions of workers use products from Meta and other tech companies, and many worry about what AI will mean for their jobs.",
-      "camps": "Wang apologised for his language but said the quotes were taken out of context. He said AI risks are serious but can be reduced. The investor who interviewed him said he had pushed Wang to explore uncomfortable ideas. Meta chief Mark Zuckerberg has publicly said AI should help workers rather than replace them.",
+      "headline": "Report questions whether ordinary users get a fair chance on betting platform Kalshi",
+      "dek": "Large trading firms can avoid bets against users who often win, The Wall Street Journal found.",
+      "caveman": "Kalshi is a US website where people put money on whether future events will happen. The Wall Street Journal reported that big trading firms can recognise users who are good at winning combined bets and refuse to bet against them. Six firms told the newspaper they do this. Kalshi also gives some large traders very fast college sports data for free. Ordinary users have lost at least $1.5 billion on these combined bets over the past year, according to the report.",
+      "why_it_matters": "Prediction markets are growing quickly, and lawmakers are arguing about whether they are financial trading or gambling that needs stricter rules.",
+      "camps": "Kalshi said no group of traders has a built-in advantage and that anyone can become a market maker. The federal Commodity Futures Trading Commission says it alone controls these markets. Several courts have ruled that states can apply their own gambling laws, at least for now. Some Democrats and Republicans want sports removed from these platforms.",
       "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-      "published": "2026-12-30",
+      "source_url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+      "published": "2026-12-31",
       "image": "images/wd-tech-4.jpg",
-      "image_alt": "Alexandr Wang wearing glasses, a dark suit and a red tie at an event",
-      "image_credit": "Photo: Ludovic Marin / AFP / Getty Images",
+      "image_alt": "A phone displaying the Kalshi logo, lying on a keyboard",
+      "image_credit": "Photo: Nikolas Kokovlis / NurPhoto / Getty Images",
       "terms": [
         {
-          "term": "Meta",
-          "explain": "The American company that owns Facebook, Instagram and WhatsApp.",
+          "term": "Prediction market",
+          "explain": "A platform where people trade on the outcomes of future events, such as elections or sports.",
+          "aliases": [
+            "prediction markets"
+          ]
+        },
+        {
+          "term": "Parlay",
+          "explain": "A single bet that combines several predictions; all of them usually must come true to win.",
+          "aliases": [
+            "combined bets"
+          ]
+        },
+        {
+          "term": "Market maker",
+          "explain": "A trader who regularly offers to buy and sell, making it easier for others to trade.",
           "aliases": []
         },
         {
-          "term": "Chief AI officer",
-          "explain": "The senior executive responsible for a company's artificial intelligence work.",
-          "aliases": [
-            "AI chief"
-          ]
+          "term": "Commodity Futures Trading Commission",
+          "explain": "The US federal agency that regulates markets for futures and similar financial contracts.",
+          "aliases": []
         },
         {
-          "term": "Startup",
-          "explain": "A new company, often one developing a new product or technology.",
-          "aliases": [
-            "startup founders"
-          ]
+          "term": "Federal",
+          "explain": "Belonging to the national government of the United States, rather than one state.",
+          "aliases": []
         },
         {
-          "term": "Out of context",
-          "explain": "When a quote leaves out surrounding words that change its meaning.",
-          "aliases": [
-            "taken out of context"
-          ]
+          "term": "Gambling",
+          "explain": "Risking money on an uncertain result in the hope of winning more.",
+          "aliases": []
         }
       ]
     },
@@ -390,423 +432,46 @@
       "id": "wd-pol-1",
       "section": "world",
       "category": "politics",
-      "headline": "Many countries criticised the US at the UN over its attack on Cuba",
-      "dek": "The US defended the strike, saying Cuba was preparing weapons that threatened America.",
-      "caveman": "The UN Security Council held an emergency meeting on Tuesday about the US bombing of a naval shipyard in Havana, Cuba's capital. Russia, China, France and Britain, like many other countries, criticised the attack or raised concerns. UN Secretary-General António Guterres said the strike broke the UN Charter, which limits the use of force against other countries. The meeting ended without a formal decision.",
-      "why_it_matters": "The dispute affects people in Cuba and the relationship between the US and its allies. More attacks remain possible.",
-      "camps": "US ambassador Mike Waltz said President Trump acted to protect Americans from Cuban drones and other weapons. Critics, including allies, want the US to show evidence for that claim. US refuelling planes were still flying near Cuba after the strike. The US also told its citizens to reconsider travelling to Cuba.",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
-      "published": "2026-12-30",
+      "headline": "Russia and Ukraine begin another two-day ceasefire after deadly attacks",
+      "dek": "The two countries also exchanged 700 prisoners in the first part of a larger swap.",
+      "caveman": "A ceasefire between Russia and Ukraine began at 21:00 GMT on Wednesday, which is 05:00 on Thursday in Taipei, and should continue until 1 January evening. Before it started, both sides carried out attacks. The governor of Russia's Kursk region said a Ukrainian drone strike on Lgov killed 18 people, including a four-year-old child. A Russian attack killed one person in Kyiv and cut power and water for thousands. The first 700 prisoners were exchanged in Belarus, with 700 more expected on Thursday.",
+      "why_it_matters": "Short pauses give civilians some rest, but millions of Ukrainians are still living with power cuts in winter.",
+      "camps": "Russia says Vladimir Putin thanked Donald Trump for his efforts, and the two discussed possible talks in January. Ukrainian President Volodymyr Zelensky rejected Trump's suggestion that Putin wants to end the war. Some Ukrainians told the BBC that brief ceasefires bring little relief, while others hoped this one could be a small step towards peace.",
+      "source_name": "BBC",
+      "source_url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
+      "published": "2026-12-31",
       "image": "images/wd-pol-1.jpg",
-      "image_alt": "US ambassador Mike Waltz raising both hands at the United States desk during a UN meeting",
-      "image_credit": "Photo: Spencer Platt / Getty Images",
+      "image_alt": "Rescue workers on the roof of a heavily damaged apartment building as smoke rises",
+      "image_credit": "Photo: Reuters",
       "terms": [
         {
-          "term": "UN Security Council",
-          "explain": "A group of 15 countries at the United Nations responsible for international peace and security.",
-          "aliases": []
+          "term": "Ceasefire",
+          "explain": "An agreement between fighting sides to stop attacking for a period of time.",
+          "aliases": [
+            "two-day ceasefire"
+          ]
         },
         {
-          "term": "UN Charter",
-          "explain": "The founding agreement of the United Nations, setting rules for countries.",
-          "aliases": []
+          "term": "Prisoner swap",
+          "explain": "An exchange in which each side in a war returns prisoners held by the other.",
+          "aliases": [
+            "exchanged",
+            "exchanged 700 prisoners"
+          ]
         },
         {
           "term": "Drone",
-          "explain": "An aircraft without a pilot on board. Some drones carry explosives.",
-          "aliases": [
-            "drones"
-          ]
-        },
-        {
-          "term": "Ambassador",
-          "explain": "A country's official representative to another country or to an international organisation.",
-          "aliases": [
-            "US ambassador"
-          ]
-        },
-        {
-          "term": "Naval shipyard",
-          "explain": "A place where military ships are built or repaired.",
-          "aliases": []
-        }
-      ]
-    },
-    {
-      "id": "wd-pol-2",
-      "section": "world",
-      "category": "politics",
-      "headline": "An 11-year-old boy is now Mongolia's Buddhist spiritual leader",
-      "dek": "China criticised the ceremony because the Dalai Lama supported the boy's selection.",
-      "caveman": "On Tuesday, a boy known publicly as A. Altannar became Mongolia's Bogd, the country's main leader of Tibetan Buddhism. He was born in the US. The ceremony took place at a monastery in Ulaanbaatar, the capital, on Mongolia's Independence Day. In this belief, the Bogd is born again after death, and this boy is recognised as the tenth in the line. The Dalai Lama introduced him in 2023.",
-      "why_it_matters": "Mongolia lies between China and Russia. Who chooses Tibetan Buddhist leaders is a long-running dispute between China and the Dalai Lama.",
-      "camps": "China says it has the authority to choose Tibetan Buddhist leaders. A Chinese government spokesperson urged Mongolia to respect China's position and reject outside interference, especially from the Dalai Lama. No Mongolian government officials attended the ceremony, probably to avoid angering China.",
-      "source_name": "NPR",
-      "source_url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
-      "published": "2026-12-30",
-      "image": "images/wd-pol-2.jpg",
-      "image_alt": "A young boy in red and gold robes standing among Buddhist monks during a ceremony",
-      "image_credit": "Photo: AP via NPR",
-      "terms": [
-        {
-          "term": "Tibetan Buddhism",
-          "explain": "A form of Buddhism practised mainly in Tibet and Mongolia.",
+          "explain": "An aircraft without a pilot on board, controlled remotely or by computer.",
           "aliases": []
         },
         {
-          "term": "Dalai Lama",
-          "explain": "The best-known spiritual leader of Tibetan Buddhism, who lives in exile in India.",
+          "term": "Kyiv",
+          "explain": "The capital city of Ukraine.",
           "aliases": []
         },
         {
-          "term": "Monastery",
-          "explain": "A building or community where monks live and pray.",
-          "aliases": []
-        },
-        {
-          "term": "Spiritual leader",
-          "explain": "A person who guides others in religion and belief, rather than running the government.",
-          "aliases": [
-            "Bogd"
-          ]
-        },
-        {
-          "term": "Independence Day",
-          "explain": "A national holiday celebrating a country's freedom to govern itself.",
-          "aliases": []
-        }
-      ]
-    },
-    {
-      "id": "wd-pol-3",
-      "section": "world",
-      "category": "politics",
-      "headline": "US judge says Trump likely broke the constitution by selling early access to posts",
-      "dek": "Financial firms paid as much as $100,000 monthly to see the president's posts slightly before everyone else.",
-      "caveman": "A federal judge in Manhattan said on Tuesday that President Donald Trump is likely violating the US Constitution. Since August, his social media company has run a service called Truth API. It lets paying firms receive his posts a tiny fraction of a second before the public. Those posts can affect financial markets. Trump is the largest shareholder in the company. Two press freedom groups sued to stop the service.",
-      "why_it_matters": "If only rich firms get government news first, they may earn money before other investors and the public can react.",
-      "camps": "The groups that sued welcomed the ruling and called the service corrupt. The president's side argued that the tiny time difference caused little harm, but the judge disagreed. The judge has not yet issued a final order. Lawyers must send more arguments by 15 January. Any order would cover government announcements, not stop Trump from posting entirely.",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
-      "published": "2026-12-30",
-      "image": "images/wd-pol-3.jpg",
-      "image_alt": "Donald Trump clapping, with a large blurred light in the foreground",
-      "image_credit": "Photo: Eric Lee / Reuters",
-      "terms": [
-        {
-          "term": "Constitution",
-          "explain": "The basic laws that set out how a country is governed and what rights people have.",
-          "aliases": [
-            "US Constitution"
-          ]
-        },
-        {
-          "term": "Truth Social",
-          "explain": "The social media platform owned by Trump's media company.",
-          "aliases": [
-            "Truth API"
-          ]
-        },
-        {
-          "term": "Shareholder",
-          "explain": "A person or organisation that owns part of a company.",
-          "aliases": [
-            "largest shareholder"
-          ]
-        },
-        {
-          "term": "Federal judge",
-          "explain": "A judge in the national court system of the United States.",
-          "aliases": []
-        },
-        {
-          "term": "Lawsuit",
-          "explain": "A case in which one side asks a court to settle a dispute.",
-          "aliases": [
-            "sued"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "wd-pol-4",
-      "section": "world",
-      "category": "politics",
-      "headline": "New online betting accounts put money on a US attack before it happened",
-      "dek": "A research firm says 61 new accounts bet on the strike against Cuba, and it wants an investigation.",
-      "caveman": "Polymarket is a website where people bet money on whether future events will happen. A firm called BetInt found that 61 newly created Polymarket accounts bet about $17,000 in total on a US strike against Cuba. If they won, those bets could pay about $143,000. Someone opened one account under two hours before the attack. It placed a single bet of $1,127.",
-      "why_it_matters": "People with secret government information could use it to make money, and unusual bets could also reveal secret plans.",
-      "camps": "BetInt said the pattern looks consistent with using national security secrets, but suspicious timing alone does not prove who placed the bets or what they knew. Some US lawmakers want tighter rules on prediction markets after earlier cases involving military information.",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
-      "published": "2026-12-30",
-      "image": "images/wd-pol-4.jpg",
-      "image_alt": "A sign for Polymarket above a blue screen",
-      "image_credit": "Photo: Theo Marie-Courtois / AFP / Getty Images",
-      "terms": [
-        {
-          "term": "Prediction market",
-          "explain": "A market where people bet on the outcome of future events, such as elections or wars.",
-          "aliases": [
-            "prediction markets",
-            "Polymarket"
-          ]
-        },
-        {
-          "term": "Insider trading",
-          "explain": "Using secret information that the public does not have to make money.",
-          "aliases": [
-            "using national security secrets"
-          ]
-        },
-        {
-          "term": "National security",
-          "explain": "Protecting a country and its people from threats.",
-          "aliases": []
-        },
-        {
-          "term": "Bet",
-          "explain": "Money put on a possible result, with a payment if the guess is correct.",
-          "aliases": [
-            "bets"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "wd-lit-1",
-      "section": "world",
-      "category": "literature",
-      "headline": "Hot and not in US books: fantasy and audiobooks rose, most nonfiction fell",
-      "dek": "A year-end review says American readers bought more novels, while publishers worried about AI.",
-      "caveman": "A New York Times review published by the San Juan Daily Star looks back at 2026 in American publishing. Fantasy stories about fairies and dragons remained popular. Sarah J. Maas released a new book in her famous series, and Caro Claire Burke's first novel, Yesteryear, about a traditional-wife influencer, was a big success. Belle Burden's divorce memoir Strangers sold around 282,000 print copies. Digital audiobook income grew 12.8% in the first ten months. Print sales of adult nonfiction fell 7%. Joe Biden's memoir sold only about 20,700 print copies in its first week.",
-      "why_it_matters": "What people read affects which writers get paid and which kinds of books publishers choose to print.",
-      "camps": "Some observers think AI chatbots and constant news have reduced interest in nonfiction. Publishers were also worried about books possibly written with AI. After using pirated books, Anthropic settled with writers and publishing companies, agreeing to pay them $1.5 billion. though many authors felt their individual payments were too small.",
-      "source_name": "The New York Times via San Juan Daily Star",
-      "source_url": "https://www.sanjuandailystar.com/post/ai-and-trad-wives-made-their-mark-on-a-momentous-year-for-books",
-      "published": "2026-12-29",
-      "image": "images/wd-lit-1.jpg",
-      "image_alt": "A person sitting on the floor reading among full bookshelves at Strand Bookstore in New York",
-      "image_credit": "Photo: Michelle V. Agins / The New York Times",
-      "terms": [
-        {
-          "term": "Nonfiction",
-          "explain": "Books about real people, events or facts.",
-          "aliases": [
-            "adult nonfiction"
-          ]
-        },
-        {
-          "term": "Memoir",
-          "explain": "A book in which an author writes about part of their own life.",
-          "aliases": [
-            "divorce memoir"
-          ]
-        },
-        {
-          "term": "Audiobook",
-          "explain": "A recording of a book that people listen to.",
-          "aliases": [
-            "audiobooks",
-            "Digital audiobook",
-            "Audiobooks"
-          ]
-        },
-        {
-          "term": "Publishing",
-          "explain": "The business of preparing books and selling them to readers.",
-          "aliases": [
-            "publishers"
-          ]
-        },
-        {
-          "term": "Pirated books",
-          "explain": "Books copied and shared without permission from the people who own the rights.",
-          "aliases": []
-        },
-        {
-          "term": "Traditional wife",
-          "explain": "A social media term for a woman who presents herself as focusing on home and traditional family roles.",
-          "aliases": [
-            "traditional-wife"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "wd-lit-2",
-      "section": "world",
-      "category": "literature",
-      "headline": "Book Riot readers chose Becky Chambers' novel as a favourite queer book of 2026",
-      "dek": "The winning science fiction story follows humans who must leave a ruined Earth.",
-      "caveman": "Book Riot, an American website about books, asked its readers for their favourite LGBTQ+ books of 2026. As You Wake, Break the Shell by Becky Chambers received the most mentions, with eight. It is a hopeful science fiction novel about humanity leaving Earth, and it includes a love story between women. Second was Star Shipped by Cat Sebastian, a romance between two actors, with six mentions. Marlon James's The Disappearers received an honourable mention.",
-      "why_it_matters": "Reader polls show which books people enjoyed, which can differ from lists based on sales or critics' reviews.",
-      "camps": "This was a small survey of Book Riot's own readers, so it does not represent all American readers. One of the books that received three mentions also deals with arguments over what libraries should offer.",
-      "source_name": "Book Riot",
-      "source_url": "https://bookriot.com/your-favorite-queer-books-of-2026/",
-      "published": "2026-12-29",
-      "image": "images/wd-lit-2.jpg",
-      "image_alt": "Three book covers displayed on white stands behind ropes, with a rainbow on the wall",
-      "image_credit": "Illustration: Book Riot",
-      "terms": [
-        {
-          "term": "LGBTQ+",
-          "explain": "Lesbian, gay, bisexual, transgender and queer people, and others outside traditional ideas of gender and sexuality.",
-          "aliases": [
-            "queer"
-          ]
-        },
-        {
-          "term": "Science fiction",
-          "explain": "Stories set in imagined futures or involving imagined science and technology.",
-          "aliases": [
-            "science fiction novel"
-          ]
-        },
-        {
-          "term": "Honourable mention",
-          "explain": "Recognition for something that did well but was not among the main winners.",
-          "aliases": []
-        },
-        {
-          "term": "Survey",
-          "explain": "A set of questions used to learn what a group of people thinks.",
-          "aliases": [
-            "Reader polls"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "wd-lit-3",
-      "section": "world",
-      "category": "literature",
-      "headline": "Very short books are becoming a popular choice for busy US readers",
-      "dek": "NPR asked publishers to recommend small books that can be read quickly.",
-      "caveman": "NPR reports that short story collections can be hard to sell, even though many people feel they have little time. Publishers are now selling more single stories and very short books on their own, often placing them near shop checkout counters. Examples include Elizabeth McCracken's Seven Stories About Tammy, about a family reacting to a young man's girlfriend. Another is Alice Elliott Dark's In the Gloaming, first published in 1993, about a mother and her dying son.",
-      "why_it_matters": "Short books can make reading feel easier for people with busy lives, and they give writers another way to publish shorter work.",
-      "camps": "One publisher said a single story gives readers a chance to finish something and think about it. NPR notes that some of these books include previously published stories, and that being short does not mean a book has less to say.",
-      "source_name": "NPR",
-      "source_url": "https://www.npr.org/2026/12/29/nx-s1-6088005/short-books-novellas",
-      "published": "2026-12-30",
-      "image": "images/wd-lit-3.jpg",
-      "image_alt": "Illustration of a lone person walking along a snowy path beside buildings",
-      "image_credit": "Illustration: Other Press via NPR",
-      "terms": [
-        {
-          "term": "Novella",
-          "explain": "A work of fiction longer than a short story but shorter than a novel.",
-          "aliases": [
-            "very short books"
-          ]
-        },
-        {
-          "term": "Short story",
-          "explain": "A brief piece of fiction, usually read in one or a few sittings.",
-          "aliases": [
-            "single stories",
-            "Short story collections",
-            "short story collections"
-          ]
-        },
-        {
-          "term": "NPR",
-          "explain": "A US public radio network that reports news and covers culture.",
-          "aliases": []
-        },
-        {
-          "term": "Publisher",
-          "explain": "A company that prepares and distributes books.",
-          "aliases": [
-            "publishers"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "wd-lit-4",
-      "section": "world",
-      "category": "literature",
-      "headline": "Book Riot picks nine short story collections about imagined worlds",
-      "dek": "The list includes science fiction, fantasy and horror by writers such as Ken Liu and Alix E. Harrow.",
-      "caveman": "Book Riot recommended nine recent collections of science fiction, fantasy and horror stories. They include The Passing of the Dragon and Other Stories by Ken Liu, whose stories draw on Chinese history and folklore as well as science fiction. Alix E. Harrow's The Slantwise Histories and Other Stories retells fairy tales. The Book of the Dead, edited by Jonathan Strahan, gathers stories about death and what may come after it.",
-      "why_it_matters": "Collections let readers try different writers and styles without committing to a long book.",
-      "camps": "The writer of the article says short story collections are often underrated. They are useful for travel or for readers who have lost interest in reading, because each story can be read on its own. The list is the writer's personal recommendation, not a ranking based on sales.",
-      "source_name": "Book Riot",
-      "source_url": "https://bookriot.com/new-sff-short-story-collections/",
-      "published": "2026-12-29",
-      "image": "images/wd-lit-4.jpg",
-      "image_alt": "Illustration of a red figure with raised arms in front of a large pale circle",
-      "image_credit": "Illustration: Galen Dara / Book Riot",
-      "terms": [
-        {
-          "term": "Collection",
-          "explain": "A book containing several separate stories.",
-          "aliases": [
-            "collections"
-          ]
-        },
-        {
-          "term": "Fantasy",
-          "explain": "Stories with magic or other things that cannot happen in the real world.",
-          "aliases": []
-        },
-        {
-          "term": "Horror",
-          "explain": "Stories meant to frighten or disturb the reader.",
-          "aliases": []
-        },
-        {
-          "term": "Folklore",
-          "explain": "Traditional stories, beliefs and customs passed down among people.",
-          "aliases": []
-        },
-        {
-          "term": "Editor",
-          "explain": "A person who chooses and prepares writing for publication.",
-          "aliases": [
-            "edited by"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "wd-soc-1",
-      "section": "world",
-      "category": "social",
-      "headline": "UN warns that fighting in eastern Sudan could spread across the border",
-      "dek": "Thousands of people are fleeing the Gedaref region near Ethiopia.",
-      "caveman": "The United Nations says it has received alarming reports of civilians being hurt and people fleeing fighting in Gedaref, eastern Sudan. Many people had earlier moved there to escape Sudan's civil war, which began in 2023. Gedaref was already sheltering over 55,000 refugees and more than 150,000 displaced people. The UN humanitarian chief said these groups are now in danger. He warned that aid services there are already under extreme pressure.",
-      "why_it_matters": "If the war spreads into neighbouring countries, even more civilians could lose their homes, food and access to help.",
-      "camps": "Sudan's army says fighters from the rival Rapid Support Forces crossed into Sudan from Ethiopia. Sudan called Ethiopia an aggressor and recalled its ambassador. Ethiopia denies supporting those fighters. The UN secretary-general has called for cross-border attacks to stop immediately.",
-      "source_name": "BBC",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro",
-      "published": "2026-12-29",
-      "image": "images/wd-soc-1.jpg",
-      "image_alt": "People travelling on trucks and on foot as residents leave Gedaref in eastern Sudan",
-      "image_credit": "Photo: AFP via Getty Images",
-      "terms": [
-        {
-          "term": "Civil war",
-          "explain": "A war between groups within the same country.",
-          "aliases": []
-        },
-        {
-          "term": "Refugee",
-          "explain": "A person who flees their own country to escape war or danger.",
-          "aliases": [
-            "refugees"
-          ]
-        },
-        {
-          "term": "Displaced people",
-          "explain": "People forced to leave their homes, often remaining inside their own country.",
-          "aliases": []
-        },
-        {
-          "term": "Rapid Support Forces",
-          "explain": "A Sudanese armed group fighting against Sudan's national army.",
+          "term": "GMT",
+          "explain": "Greenwich Mean Time. Taipei is eight hours ahead of GMT.",
           "aliases": []
         },
         {
@@ -815,12 +480,433 @@
           "aliases": [
             "civilians"
           ]
+        }
+      ]
+    },
+    {
+      "id": "wd-pol-2",
+      "section": "world",
+      "category": "politics",
+      "headline": "Trump says US talks with unnamed Cuban officials are going very well",
+      "dek": "He also warned that his patience with Cuba is limited, days after US strikes on the island.",
+      "caveman": "Donald Trump said that US Secretary of State Marco Rubio was having very good talks with officials in Cuba. The talks follow Monday's US airstrikes on a military facility in Havana. Trump made these remarks during a dinner attended by over twelve leaders from Latin America and the Caribbean. He warned that his patience was not unlimited. Rubio refused to say who he was talking to. According to The New York Times, Rubio spoke briefly by phone with a grandson of former Cuban leader Raúl Castro.",
+      "why_it_matters": "The talks could lead to a negotiated agreement, or tensions could grow if the US carries out more attacks.",
+      "camps": "The US government says it wants Cubans to be able to choose their own leaders. Cuban President Miguel Díaz-Canel said Cuba would not surrender to the US. Some Republicans who want the US to focus on problems at home have criticised the administration for getting involved in foreign conflicts.",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks",
+      "published": "2026-12-31",
+      "image": "images/wd-pol-2.jpg",
+      "image_alt": "Marco Rubio standing in front of another man at a meeting in Florida",
+      "image_credit": "Photo: Tasos Katopodis / Getty Images",
+      "terms": [
+        {
+          "term": "Secretary of State",
+          "explain": "The US government official mainly responsible for relations with other countries.",
+          "aliases": []
         },
         {
-          "term": "Humanitarian aid",
-          "explain": "Help such as food, water, shelter and medical care for people in crisis.",
+          "term": "Airstrike",
+          "explain": "An attack carried out by aircraft or weapons launched from the air.",
           "aliases": [
-            "aid services"
+            "airstrikes",
+            "strikes"
+          ]
+        },
+        {
+          "term": "Havana",
+          "explain": "The capital city of Cuba.",
+          "aliases": []
+        },
+        {
+          "term": "administration",
+          "explain": "The president and the officials who run the US executive government.",
+          "aliases": []
+        },
+        {
+          "term": "negotiated agreement",
+          "explain": "A deal reached through discussions between sides.",
+          "aliases": []
+        },
+        {
+          "term": "Republican",
+          "explain": "A member of one of the two main US political parties; Donald Trump belongs to this party.",
+          "aliases": [
+            "Republicans"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wd-pol-3",
+      "section": "world",
+      "category": "politics",
+      "headline": "China is close to finishing a military runway on a disputed island near Vietnam",
+      "dek": "Experts say the runway could let China put more pressure on its neighbours in the South China Sea.",
+      "caveman": "Satellite images show China building a large base on Antelope Reef in the South China Sea, less than 200 miles from Vietnam. A runway almost two miles long could be finished in 2027. It could receive fighter jets, bombers and surveillance planes. China claims most of the South China Sea, although a 2016 international ruling found no legal basis for that claim. Vietnam, the Philippines and other countries also have claims in the area.",
+      "why_it_matters": "The South China Sea is an important route for trade and a rich fishing area. Clashes there could draw in other countries, including the United States.",
+      "camps": "Gregory Poling, who leads the Asia Maritime Transparency Initiative in Washington, expects more confrontations with Vietnamese boats when the base is complete. China has long said its activities are mainly for civilian purposes, and its foreign ministry says it has the right to protect its territory and keep the sea peaceful.",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/dec/30/china-nearing-completion-military-runway-disputed-south-china-sea",
+      "published": "2026-12-30",
+      "image": "images/wd-pol-3.jpg",
+      "image_alt": "Satellite view of Antelope Reef, surrounded by blue and turquoise water",
+      "image_credit": "Photo: CSIS Asia Maritime Transparency Initiative / Vantor",
+      "terms": [
+        {
+          "term": "South China Sea",
+          "explain": "A sea between China, Vietnam, the Philippines and other Southeast Asian countries.",
+          "aliases": []
+        },
+        {
+          "term": "Reef",
+          "explain": "A ridge of rock or coral near the surface of the sea.",
+          "aliases": [
+            "Antelope Reef"
+          ]
+        },
+        {
+          "term": "Runway",
+          "explain": "A long strip of ground where aircraft take off and land.",
+          "aliases": []
+        },
+        {
+          "term": "claims",
+          "explain": "Statements by a country that an area belongs to it.",
+          "aliases": []
+        },
+        {
+          "term": "foreign ministry",
+          "explain": "The government department responsible for relations with other countries.",
+          "aliases": []
+        },
+        {
+          "term": "Surveillance",
+          "explain": "Watching an area or people closely to gather information.",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "id": "wd-pol-4",
+      "section": "world",
+      "category": "politics",
+      "headline": "Trump makes the site of the 1921 Tulsa race massacre a US national monument",
+      "dek": "The historic Black neighbourhood of Greenwood in Oklahoma will now be protected by the National Park Service.",
+      "caveman": "US President Donald Trump signed a law creating the Historic Greenwood District-Black Wall Street National Monument in Tulsa, Oklahoma. Greenwood was a successful Black neighbourhood known as Black Wall Street. On 31 May and 1 June 1921, white mobs attacked it, burning more than 35 city blocks and driving out about 11,000 Black residents. The official death toll at the time was 36, but many historians estimate that 75 to 300 people died.",
+      "why_it_matters": "Protecting the site helps preserve the history of racial violence and of the Black community that lived there.",
+      "camps": "The law was sponsored by Republican Senator James Lankford and Democratic Senator Cory Booker. Lessie Benningfield Randle, the last living survivor, said at age 112 that she was joyful the history would be preserved. Tiffany Crutcher, a descendant of survivors, welcomed the decision but said the community's fight for justice and repair continues.",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/us-news/2026/dec/30/trump-tulsa-race-massacre-site-national-monument",
+      "published": "2026-12-31",
+      "image": "images/wd-pol-4.jpg",
+      "image_alt": "Historical photograph of buildings burning during the 1921 Tulsa race massacre",
+      "image_credit": "Photo: Universal History Archive / Universal Images Group / Getty Images",
+      "terms": [
+        {
+          "term": "National monument",
+          "explain": "A place protected by the US government because of its historical, cultural or natural importance.",
+          "aliases": []
+        },
+        {
+          "term": "Massacre",
+          "explain": "The killing of many people, usually people who cannot defend themselves.",
+          "aliases": []
+        },
+        {
+          "term": "National Park Service",
+          "explain": "The US government agency that looks after national parks and many historic sites.",
+          "aliases": []
+        },
+        {
+          "term": "Mob",
+          "explain": "A large, disorderly crowd, often violent.",
+          "aliases": [
+            "mobs"
+          ]
+        },
+        {
+          "term": "driving out",
+          "explain": "Forcing people to leave a place.",
+          "aliases": []
+        },
+        {
+          "term": "Senator",
+          "explain": "A member of the Senate, one of the two houses of the US Congress.",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "id": "wd-lit-1",
+      "section": "world",
+      "category": "literature",
+      "headline": "Hot in US libraries: a quiet novel about an older woman writing letters",
+      "dek": "Virginia Evans's The Correspondent was among the most borrowed books at libraries across the country in 2026.",
+      "caveman": "NPR reports that The Correspondent, the first novel by Virginia Evans, was one of the most popular library books of 2026 in New York, Los Angeles, Houston and other places. The story is told through letters written by Sybil, a woman in her seventies. In New York City, Rachel Reid's romance Heated Rivalry was also borrowed extremely often, helped by a television version. In Maricopa County, Arizona, only John Grisham's The Widow was borrowed more often among adult fiction print books. Los Angeles readers' favourite physical books were mostly Dav Pilkey's Dog Man children's series.",
+      "why_it_matters": "Library loans show what people read when they do not have to buy a book. They can differ from lists of bestselling books.",
+      "camps": "A library spokesperson in Arizona said readers are looking for emotional stories centred on people. The New York Public Library's chief librarian said digital books and audiobooks make up more than half of its loans, and digital copies let libraries respond quickly when a book suddenly becomes popular. Print copies cannot be added as quickly.",
+      "source_name": "NPR",
+      "source_url": "https://www.npr.org/2026/12/30/nx-s1-6073206/in-the-battle-for-top-library-checkouts-its-the-correspondent-vs-everyone-else",
+      "published": "2026-12-31",
+      "image": "images/wd-lit-1.jpg",
+      "image_alt": "A long library reading room lined with bookshelves, with people reading at tables",
+      "image_credit": "Photo: Dominick Reuter / AFP",
+      "terms": [
+        {
+          "term": "Checkout",
+          "explain": "When a library lends a book to a reader.",
+          "aliases": [
+            "borrowed",
+            "loans"
+          ]
+        },
+        {
+          "term": "Novel",
+          "explain": "A long invented story.",
+          "aliases": []
+        },
+        {
+          "term": "letters",
+          "explain": "Written messages sent from one person to another.",
+          "aliases": []
+        },
+        {
+          "term": "Audiobook",
+          "explain": "A recording of someone reading a book aloud.",
+          "aliases": [
+            "audiobooks"
+          ]
+        },
+        {
+          "term": "Debut",
+          "explain": "An author's first published work.",
+          "aliases": [
+            "first novel"
+          ]
+        },
+        {
+          "term": "adult fiction",
+          "explain": "Invented stories written mainly for grown-up readers.",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "id": "wd-lit-2",
+      "section": "world",
+      "category": "literature",
+      "headline": "Hot in California's independent bookshops: Min Jin Lee's American Hagwon tops fiction",
+      "dek": "Patrick Radden Keefe's London Falling leads the nonfiction list from Southern California booksellers.",
+      "caveman": "The Los Angeles Times published the latest bestseller lists from the California Independent Booksellers Alliance. In hardcover fiction, Min Jin Lee's American Hagwon, about a Korean family facing money problems and moving, is first. Ann Patchett's Whistler is second, and Barbara Kingsolver's Partita is third. In hardcover nonfiction, Patrick Radden Keefe's London Falling ranks first, followed by Bob Woodward's Secrets. Matt Dinniman's Dungeon Crawler Carl leads paperback fiction, and Patti Smith's Bread of Angels leads paperback nonfiction.",
+      "why_it_matters": "Independent bookshops often reflect different tastes from large chains. Their lists help readers discover both new releases and older books.",
+      "camps": "The lists show a mix of new and older titles. Older classics such as John Steinbeck's East of Eden are still selling well in paperback. The published list gives rankings and short descriptions, but it does not include sales numbers or explain why other books are not on it.",
+      "source_name": "Los Angeles Times",
+      "source_url": "https://www.latimes.com/entertainment-arts/books/story/2026-12-30/the-weeks-bestselling-books-january-3",
+      "published": "2026-12-30",
+      "image": "images/wd-lit-2.jpg",
+      "image_alt": "Graphic showing colourful books around the words Southern California Bestsellers",
+      "image_credit": "Image: Los Angeles Times",
+      "terms": [
+        {
+          "term": "Bestseller",
+          "explain": "A book that sells more copies than most other books during a certain period.",
+          "aliases": [
+            "bestseller lists"
+          ]
+        },
+        {
+          "term": "Independent bookshop",
+          "explain": "A bookstore that is not part of a large chain.",
+          "aliases": [
+            "independent bookshops",
+            "Independent bookshops"
+          ]
+        },
+        {
+          "term": "Hardcover",
+          "explain": "A book with a stiff, hard cover.",
+          "aliases": []
+        },
+        {
+          "term": "Paperback",
+          "explain": "A book with a flexible paper cover, usually cheaper than a hardcover.",
+          "aliases": []
+        },
+        {
+          "term": "Fiction",
+          "explain": "Stories that are invented by the author.",
+          "aliases": []
+        },
+        {
+          "term": "Nonfiction",
+          "explain": "Books about real events, people or subjects.",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "id": "wd-lit-3",
+      "section": "world",
+      "category": "literature",
+      "headline": "Hot for young US readers: comic books that mix real life with invented stories",
+      "dek": "Author Huda Fahmy explains why teenagers enjoy graphic novels based on authors' own experiences.",
+      "caveman": "In a guest article for the US website Book Riot, Huda Fahmy writes about the growing popularity of graphic novels for young adults that are based partly on the author's life. Fahmy, who draws her books in a Houston suburb, has a new book in her Huda F series about a young Muslim looking for love. She also recommends works by Malaka Gharib, Robin Ha and Jarrett Krosoczka. Fahmy says young readers want to see themselves and feel less alone.",
+      "why_it_matters": "These books can help teenagers who come from different backgrounds feel represented in stories.",
+      "camps": "Fahmy argues that realistic, personal stories give readers a sense of belonging, especially when society pressures people to fit in. She adds that fantasy comics, which let readers escape into imaginary worlds, are still very popular. Her article is a personal view and also promotes her own new book.",
+      "source_name": "Book Riot",
+      "source_url": "https://bookriot.com/fictionalized-graphic-memoirs-for-teens/",
+      "published": "2026-12-30",
+      "image": "images/wd-lit-3.jpg",
+      "image_alt": "Huda Fahmy between two copies of the cover of her graphic novel Huda F Would Love You?",
+      "image_credit": "Image: Book Riot",
+      "terms": [
+        {
+          "term": "Graphic novel",
+          "explain": "A book-length story told mainly through comic-style pictures.",
+          "aliases": [
+            "graphic novels",
+            "comic books"
+          ]
+        },
+        {
+          "term": "author's life",
+          "explain": "The real experiences of the person who wrote the book.",
+          "aliases": []
+        },
+        {
+          "term": "invented stories",
+          "explain": "Stories made up by the author rather than reports of real events.",
+          "aliases": []
+        },
+        {
+          "term": "Young adult",
+          "explain": "Books written mainly for teenagers.",
+          "aliases": [
+            "young adults"
+          ]
+        },
+        {
+          "term": "Muslim",
+          "explain": "A person who follows the religion of Islam.",
+          "aliases": []
+        },
+        {
+          "term": "Fantasy",
+          "explain": "Stories that include magic or imaginary worlds.",
+          "aliases": [
+            "fantasy comics"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wd-lit-4",
+      "section": "world",
+      "category": "literature",
+      "headline": "Book Riot adds more teenage favourites to its best books of the century",
+      "dek": "The US book site highlights science fiction, comics, romance and horror for young readers, including The Hunger Games.",
+      "caveman": "Book Riot spent 2026 choosing what it considers the best books of this century so far. In its latest article, the site collected young adult books that appeared on its lists for particular genres. Examples include Suzanne Collins's The Hunger Games, Malinda Lo's Adaptation and M. T. Anderson's Feed, a 2002 novel about people with internet implants in their brains. The article also mentions comics such as Nimona and Heartstopper, and Angie Thomas's The Hate U Give.",
+      "why_it_matters": "Older books can remain important to new generations of readers. Such lists give readers a starting point for finding them.",
+      "camps": "Book Riot's writers made these selections through nominations, debate and voting during the year. The site also published a separate list of underrated books from 2026. These are the views of one publication, not a measure of sales or of every reader's taste.",
+      "source_name": "Book Riot",
+      "source_url": "https://bookriot.com/the-rest-of-the-best-of-the-century-ya-edition/",
+      "published": "2026-12-30",
+      "image": "images/wd-lit-4.jpg",
+      "image_alt": "Collage of young adult book covers arranged in oval frames",
+      "image_credit": "Image: Book Riot",
+      "terms": [
+        {
+          "term": "Young adult",
+          "explain": "Books written mainly for readers in their teenage years.",
+          "aliases": [
+            "teenage",
+            "young readers"
+          ]
+        },
+        {
+          "term": "Genre",
+          "explain": "A category of books, such as romance, horror or science fiction.",
+          "aliases": [
+            "genres"
+          ]
+        },
+        {
+          "term": "Science fiction",
+          "explain": "Stories about imagined science and technology, often set in the future.",
+          "aliases": []
+        },
+        {
+          "term": "internet implants",
+          "explain": "In the novel Feed, devices placed in the brain that connect people to the internet.",
+          "aliases": []
+        },
+        {
+          "term": "Underrated",
+          "explain": "Not given as much praise or attention as something deserves.",
+          "aliases": []
+        },
+        {
+          "term": "Implant",
+          "explain": "A device placed inside the body.",
+          "aliases": [
+            "implants"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wd-soc-1",
+      "section": "world",
+      "category": "social",
+      "headline": "South Korea is set to finish 2026 without sending any children overseas for adoption",
+      "dek": "It would be the first such year in more than 70 years, after investigations found serious abuses.",
+      "caveman": "A South Korean health ministry official told the BBC that the country has approved no overseas adoptions this year. After the Korean War in the 1950s, about 170,000 South Korean children were sent to adoptive families abroad, many of them in the US. Last year, an independent investigation found that governments had failed to supervise private agencies, which falsified records and sometimes took children without their mothers' proper consent. The government took over adoptions in July 2025 and plans to end overseas adoption by 2029.",
+      "why_it_matters": "The change affects birth families, adopted people and children who need care. It is part of South Korea's response to past abuses.",
+      "camps": "President Lee Jae Myung apologised to overseas adoptees for the pain the system caused. One case is still being processed: a child's aunt in the US wants to adopt the child, but final permission has not been given. Official figures will be released in 2027.",
+      "source_name": "BBC",
+      "source_url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro",
+      "published": "2026-12-30",
+      "image": "images/wd-soc-1.jpg",
+      "image_alt": "A sleeping baby lying on a pale blue blanket",
+      "image_credit": "Photo: Getty Images",
+      "terms": [
+        {
+          "term": "Adoption",
+          "explain": "A legal process in which adults become the permanent parents of a child.",
+          "aliases": [
+            "adoptions",
+            "adopt"
+          ]
+        },
+        {
+          "term": "Adoptee",
+          "explain": "A person who was adopted.",
+          "aliases": [
+            "adoptees"
+          ]
+        },
+        {
+          "term": "Consent",
+          "explain": "Permission given freely by someone who understands what they are agreeing to.",
+          "aliases": []
+        },
+        {
+          "term": "Korean War",
+          "explain": "A war fought from 1950 to 1953 between North Korea and South Korea and their allies.",
+          "aliases": []
+        },
+        {
+          "term": "Private agency",
+          "explain": "A company or organisation, not run by the government, that provides a service.",
+          "aliases": [
+            "private agencies"
+          ]
+        },
+        {
+          "term": "Ministry",
+          "explain": "A department of a national government.",
+          "aliases": [
+            "health ministry"
           ]
         }
       ]
@@ -829,41 +915,52 @@
       "id": "wd-soc-2",
       "section": "world",
       "category": "social",
-      "headline": "Winter storm killed at least four people in the eastern US",
-      "dek": "More than 600,000 customers lost power, and more heavy rain is forecast for the West Coast.",
-      "caveman": "A powerful winter storm brought wind, rain and snow to the eastern United States. At least four people died, all after trees fell. More than 600,000 customers in the region were without electricity. Snowfall exceeded 61 centimetres in parts of Virginia and West Virginia, and several major roads closed. Virginia's governor declared a state of emergency. It is now losing strength while crossing New England.",
-      "why_it_matters": "Losing electricity during very cold weather can leave people without heat, and closed roads make it harder for emergency workers to reach them.",
-      "camps": "Weather officials say the storm was stronger than forecasts suggested. West Virginia sent more emergency crews to clear roads. California and other western areas are now preparing for long periods of heavy rain and snow.",
+      "headline": "Powerful storm floods California and puts New Year's Day Rose Parade in doubt",
+      "dek": "More than 1,100 emergency workers have been sent out as heavy rain and snow continue.",
+      "caveman": "A long storm is bringing heavy rain, strong winds and snow to California. Parts of the San Francisco Bay Area have already flooded. The US National Weather Service warned that the storm would continue with few breaks into the start of 2027. California has sent more than 1,100 emergency personnel and 30 search and rescue teams. Los Angeles is opening shelters and clearing drains. The organisers of the Rose Parade in Pasadena are considering whether the 1 January event can go ahead.",
+      "why_it_matters": "Floods and mudslides can endanger homes, especially in areas burned by earlier wildfires. The storm also disrupts holiday travel.",
+      "camps": "Weather officials advised people in Los Angeles to change or cancel outdoor and travel plans for New Year's Eve and New Year's Day. Los Angeles Mayor Nithya Raman issued evacuation warnings for vulnerable areas, including about 200 properties considered particularly at risk. The Rose Parade organisers said they are monitoring the weather.",
       "source_name": "BBC",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o",
-      "published": "2026-12-30",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
+      "published": "2026-12-31",
       "image": "images/wd-soc-2.jpg",
-      "image_alt": "Floodwater covering a street in Paterson, New Jersey, with several cars partly underwater",
-      "image_credit": "Photo: Getty Images via BBC",
+      "image_alt": "Rescue workers and a red boat on a flooded street at night in Kentfield, California",
+      "image_credit": "Photo: Getty Images",
       "terms": [
         {
-          "term": "Winter storm",
-          "explain": "A storm that can bring snow, ice, strong winds and heavy rain.",
+          "term": "storm",
+          "explain": "A period of severe weather, such as heavy rain, snow or strong wind.",
+          "aliases": []
+        },
+        {
+          "term": "National Weather Service",
+          "explain": "The US government agency that forecasts weather and issues warnings.",
           "aliases": [
-            "storm"
+            "Weather officials"
           ]
         },
         {
-          "term": "State of emergency",
-          "explain": "An official declaration that allows the government to use extra powers and resources in a crisis.",
-          "aliases": []
-        },
-        {
-          "term": "Customers",
-          "explain": "Here, homes and businesses that receive electricity from a power company.",
-          "aliases": []
-        },
-        {
-          "term": "Forecast",
-          "explain": "A prediction of what the weather will be like.",
+          "term": "Mudslide",
+          "explain": "A mass of wet earth and rock that slides quickly downhill.",
           "aliases": [
-            "forecasts",
-            "forecast for"
+            "mudslides"
+          ]
+        },
+        {
+          "term": "Evacuation",
+          "explain": "Moving people away from a dangerous place to keep them safe.",
+          "aliases": []
+        },
+        {
+          "term": "Rose Parade",
+          "explain": "A famous parade with flower-covered floats held in Pasadena, California, every 1 January.",
+          "aliases": []
+        },
+        {
+          "term": "Shelter",
+          "explain": "A safe place where people who cannot stay at home can stay temporarily.",
+          "aliases": [
+            "shelters"
           ]
         }
       ]
@@ -872,43 +969,53 @@
       "id": "wd-soc-3",
       "section": "world",
       "category": "social",
-      "headline": "Gaza death toll passes 75,000 as violence continues despite ceasefire",
-      "dek": "Health officials say a 10-year-old girl was killed by gunfire in northern Gaza.",
-      "caveman": "Since 2023, the number of Palestinians who have died in Gaza has gone above 75,000. Around 85 of those deaths happened after Gadi Eisenkot became Israel's prime minister on 10 December. On Tuesday, hospital staff reported that a 10-year-old girl had died after being shot by Israeli soldiers in Beit Lahia. Israel's armed forces said they had no information about her death. A ceasefire began in October 2025, but the Palestinian death count has still risen by over 1,700 since that agreement.",
-      "why_it_matters": "Around 2.3 million Palestinians live in crowded and difficult conditions, and continued violence makes it hard for families to rebuild their lives.",
-      "camps": "In another recent killing, a Palestinian nurse died near the line separating areas held by Israeli troops. Israel's military said its soldiers shot a suspect who had crossed that line and was acting suspiciously. Most violent incidents involve Israeli forces, while some involve fighting among Palestinian armed groups, according to a conflict monitor.",
+      "headline": "Nearly six million British workers gain stronger protection against unfair firing tomorrow",
+      "dek": "From 1 January, employees can challenge an unfair dismissal after six months in a job instead of two years.",
+      "caveman": "Starting Friday, 1 January 2027, workers in Great Britain will get the right to claim unfair dismissal after six months of employment. Until now, most had to wait two years. A limit on compensation, previously £123,543 or 52 weeks of pay, will also be removed. The changes are part of the Labour government's Employment Rights Act. About one in five workers will benefit, including almost half of workers aged 16 to 24. The changes do not apply to Northern Ireland.",
+      "why_it_matters": "The rules change the balance between workers' job security and employers' ability to manage new staff.",
+      "camps": "The Trades Union Congress, a group of labour unions, says millions will benefit after years of insecure work, and that employers can still dismiss people fairly. The government's business secretary said the changes would help create good jobs. Business leaders and the Conservative Party oppose much of the package, warning that it could raise costs and make companies less willing to hire.",
       "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
-      "published": "2026-12-30",
+      "source_url": "https://www.theguardian.com/law/2026/dec/31/millions-of-workers-to-gain-stronger-unfair-dismissal-rights-from-friday",
+      "published": "2026-12-31",
       "image": "images/wd-soc-3.jpg",
-      "image_alt": "Mourners carrying a covered body away from an ambulance in Beit Lahia, Gaza",
-      "image_credit": "Photo: Omar Ashtawy / HL / Getty Images",
+      "image_alt": "A large crowd of people walking through a busy indoor public space",
+      "image_credit": "Photo: Ian Shaw / Alamy",
       "terms": [
         {
-          "term": "Gaza",
-          "explain": "A small Palestinian territory on the Mediterranean Sea, beside Israel and Egypt.",
-          "aliases": []
-        },
-        {
-          "term": "Ceasefire",
-          "explain": "An agreement between fighting sides to stop fighting.",
-          "aliases": []
-        },
-        {
-          "term": "Palestinians",
-          "explain": "The people whose homeland includes Gaza and the West Bank.",
+          "term": "Unfair dismissal",
+          "explain": "When an employer fires a worker without a fair reason or without following a fair process.",
           "aliases": [
-            "Palestinian"
+            "unfair firing"
           ]
         },
         {
-          "term": "Death toll",
-          "explain": "The number of people who have died in a war, disaster or other event.",
+          "term": "Compensation",
+          "explain": "Money paid to someone for a loss or unfair treatment.",
           "aliases": []
         },
         {
-          "term": "Prime minister",
-          "explain": "The head of government in countries such as Israel.",
+          "term": "Labour Party",
+          "explain": "The centre-left political party that leads the UK government.",
+          "aliases": [
+            "Labour"
+          ]
+        },
+        {
+          "term": "Conservative Party",
+          "explain": "The main centre-right political party in the UK.",
+          "aliases": []
+        },
+        {
+          "term": "Labour union",
+          "explain": "An organisation of workers that protects their rights and negotiates with employers.",
+          "aliases": [
+            "labour unions",
+            "Trades Union Congress"
+          ]
+        },
+        {
+          "term": "claim unfair dismissal",
+          "explain": "To formally argue that an employer fired a worker without a fair reason or process.",
           "aliases": []
         }
       ]
@@ -917,46 +1024,54 @@
       "id": "wd-soc-4",
       "section": "world",
       "category": "social",
-      "headline": "Trump asks US Supreme Court to let him change homeless funding",
-      "dek": "The government wants to move about $1.3 billion from permanent housing to temporary housing and treatment.",
-      "caveman": "The US government is asking the Supreme Court to allow a change to a program that spends more than $4 billion to help homeless people. The Department of Housing and Urban Development wants to move roughly $1.3 billion into temporary housing and treatment for addiction and mental illness. Last month, a lower court said it could not take that money away from permanent housing. The government wants a decision by 4 January.",
-      "why_it_matters": "The decision will affect shelters, charities and local governments, as well as people who need a place to live.",
-      "camps": "Housing Secretary Scott Turner says the current approach, which gives people permanent homes without requiring them to find work or enter treatment, has failed to solve the causes of homelessness. At least 20 states and several charities sued. They argue that the change is unlawful.",
+      "headline": "UK study finds IVF is less often successful for Black and Asian women",
+      "dek": "The gap remained even when researchers compared women of similar age, health and income.",
+      "caveman": "Researchers at Imperial College London studied about 360,000 cycles of IVF treatment from 2008 to 2024, plus 55,000 cycles at nine fertility clinics. After an embryo transfer, Black women's chance of having a baby was 48% lower than white women's, and Asian women's was 28% lower. The differences remained after taking age, body weight and economic situation into account. In the UK, about one in every 32 births now results from IVF.",
+      "why_it_matters": "The findings raise questions about fairness in medical care for people trying to have children.",
+      "camps": "Lead researcher Ali Abbara said the size of the gap was extremely shocking and that biological differences in how embryos attach to the womb might play a role, but more research is needed. Katie Rollings of the charity Fertility Action said the health system has a responsibility to understand the causes and act.",
       "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/us-news/2026/dec/29/trump-administration-supreme-court-homelessness-program",
-      "published": "2026-12-30",
+      "source_url": "https://www.theguardian.com/society/2026/dec/30/black-and-asian-women-ivf-study",
+      "published": "2026-12-31",
       "image": "images/wd-soc-4.jpg",
-      "image_alt": "Tents and belongings at a homeless camp, with a person partly visible in the foreground",
-      "image_credit": "Photo: Patrick T Fallon / AFP / Getty Images",
+      "image_alt": "A pregnant woman holding an ultrasound image while another person places a hand on her belly",
+      "image_credit": "Photo: POCSTOCK, Inc / Alamy",
       "terms": [
         {
-          "term": "Supreme Court",
-          "explain": "The highest court in the United States.",
+          "term": "IVF",
+          "explain": "In vitro fertilisation: a medical treatment in which an egg is fertilised outside the body and placed into the womb.",
           "aliases": []
         },
         {
-          "term": "Permanent housing",
-          "explain": "A stable home where a person can live for a long time.",
+          "term": "Embryo",
+          "explain": "The earliest stage of development after an egg is fertilised.",
           "aliases": [
-            "permanent homes"
+            "embryo transfer",
+            "embryos"
           ]
         },
         {
-          "term": "Homeless",
-          "explain": "Without a safe and permanent place to live.",
+          "term": "Fertility clinic",
+          "explain": "A medical clinic that helps people who have difficulty having a baby.",
           "aliases": [
-            "homeless people",
-            "homelessness"
+            "fertility clinics"
           ]
         },
         {
-          "term": "Addiction",
-          "explain": "A condition in which a person has great difficulty stopping harmful use of drugs, alcohol or other things.",
+          "term": "womb",
+          "explain": "The organ inside the body where a baby grows during pregnancy.",
           "aliases": []
         },
         {
-          "term": "Lower court",
-          "explain": "A court whose decisions can be reviewed by a higher court.",
+          "term": "Disparity",
+          "explain": "An unfair or noticeable difference between groups.",
+          "aliases": [
+            "gap",
+            "differences"
+          ]
+        },
+        {
+          "term": "Charity",
+          "explain": "An organisation that helps people or supports a cause without aiming to make a profit.",
           "aliases": []
         }
       ]
